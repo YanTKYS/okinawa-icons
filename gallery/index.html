@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>沖縄・糸満アイコン ギャラリー（開発検証用）</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="notice"><strong>正式公開前の開発検証用です。</strong>ライセンスは決まっていません。コピーやダウンロードができても、再利用の許諾を意味しません。</p>
+
+<header>
+  <h1>沖縄・糸満アイコン</h1>
+  <p>沖縄県と糸満市を題材にしたSVGアイコンの一覧です。自治体や団体の公式素材ではありません。</p>
+</header>
+
+<main id="app" hidden>
+  <form id="controls" role="search" aria-label="アイコンの検索と表示設定">
+    <div class="bar">
+      <div class="search">
+        <label for="q">検索</label>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="例：シーサー、sanshin">
+      </div>
+      <fieldset class="seg" id="style">
+        <legend>スタイル</legend>
+        <label><input type="radio" name="style" value="outline"><span>Outline</span></label>
+        <label><input type="radio" name="style" value="solid"><span>Solid</span></label>
+        <label><input type="radio" name="style" value="color" checked><span>Color</span></label>
+        <label><input type="radio" name="style" value="all"><span>並べて比較</span></label>
+      </fieldset>
+    </div>
+
+    <fieldset class="chips" id="category">
+      <legend>カテゴリ</legend>
+    </fieldset>
+
+    <details class="view" id="view" open>
+      <summary>表示設定</summary>
+      <div class="view-row">
+        <div class="field">
+          <label for="size">サイズ</label>
+          <input id="size" type="range" min="16" max="128" step="8" value="64">
+          <output id="size-out" for="size">64px</output>
+        </div>
+        <fieldset class="seg" id="bg">
+          <legend>背景</legend>
+          <label><input type="radio" name="bg" value="light" checked><span>明るい</span></label>
+          <label><input type="radio" name="bg" value="dark"><span>暗い</span></label>
+        </fieldset>
+        <div class="field">
+          <label for="ink">Outline・Solidの色</label>
+          <input id="ink" type="color" value="#1b2a33">
+          <button type="button" id="ink-reset" disabled>色を戻す</button>
+        </div>
+      </div>
+      <p class="hint" id="hint"></p>
+    </details>
+  </form>
+
+  <div class="status">
+    <p id="count" role="status"></p>
+    <button type="button" id="clear" hidden>条件を解除</button>
+  </div>
+
+  <ul id="grid" class="grid"></ul>
+  <div id="empty" class="empty" hidden>
+    <p>条件に合うアイコンはありません。</p>
+    <p>言葉を短くするか、カテゴリを「すべて」にしてください。</p>
+  </div>
+  <p id="held" class="held"></p>
+</main>
+
+<p id="error" class="error" role="alert" hidden>アイコンのデータを読み込めません。リポジトリの最上位で <code>python3 tools/build_gallery.py</code> を実行し、<code>gallery</code> フォルダの <code>data.js</code> があることを確認してください。</p>
+<noscript><p class="error">このページの表示には JavaScript が必要です。SVGファイルは <code>icons</code> フォルダにあります。</p></noscript>
+
+<dialog id="detail" aria-labelledby="d-name">
+  <div class="d-head">
+    <div>
+      <h2 id="d-name"></h2>
+      <p id="d-sub"></p>
+    </div>
+    <button type="button" id="d-close">閉じる</button>
+  </div>
+
+  <fieldset class="pick" id="d-style">
+    <legend>スタイル</legend>
+  </fieldset>
+
+  <div class="sizes" id="d-sizes"></div>
+  <p class="hint" id="d-hint"></p>
+
+  <fieldset class="export" id="d-export">
+    <legend>書き出す色</legend>
+    <label><input type="radio" name="export" value="original" checked> 原本のまま（文字色に追従）</label>
+    <label><input type="radio" name="export" value="custom"> 指定した色に固定 <input type="color" id="d-ink" aria-label="固定する色" value="#1b2a33"> <code id="d-ink-out"></code></label>
+  </fieldset>
+
+  <div class="actions">
+    <button type="button" class="primary" id="d-copy">SVGをコピー</button>
+    <button type="button" class="primary" id="d-save">SVGをダウンロード</button>
+    <code id="d-file"></code>
+  </div>
+  <p id="d-msg" class="msg" role="status"></p>
+  <p class="d-license">開発検証用です。再利用の許諾は示していません。</p>
+  <p class="d-license" id="d-attr" hidden></p>
+
+  <details id="d-source">
+    <summary>SVGのソース</summary>
+    <textarea id="d-code" readonly rows="8" spellcheck="false" aria-label="SVGのソース"></textarea>
+    <button type="button" id="d-select">ソースをすべて選択</button>
+  </details>
+
+  <details id="d-notes">
+    <summary>参考資料と未確認事項</summary>
+    <h3>参考資料</h3>
+    <ul id="d-refs"></ul>
+    <h3>未確認事項・図案上の解釈</h3>
+    <ul id="d-unverified"></ul>
+  </details>
+</dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

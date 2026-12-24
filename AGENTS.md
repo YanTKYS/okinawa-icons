@@ -9,6 +9,7 @@
 ## 基本ルール
 
 - `icons/` を変えたら `python3 tools/validate.py` を実行し、見え方も目視で確認する。
+- `icons/` を変えたら `python3 tools/build_gallery.py` も実行し、`gallery/data.js` を一緒にコミットする。
 - `prototypes/` は制作の記録。Issueやユーザーの指示なしに変更・削除しない。
 - ライセンスを独断で決めない。`LICENSE` の追加や「公開済み」「自由に利用可」といった表示は、ユーザーの承認を得てから行う。
 - 保留中（`held`）の題材を `icons/` に置かない。
