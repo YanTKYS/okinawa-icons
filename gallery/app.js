@@ -219,6 +219,7 @@
     // 出典表示が必要な素材だけに出す
     const a = icon.attribution;
     $("d-attr").hidden = !a;
+    $("d-cc0").hidden = Boolean(a); // 出典が必要な素材は CC0 の対象ではない
     // PNG には出典(desc)を残せないため、出典が必要な素材は SVG だけにする
     $("d-png-on").hidden = Boolean(a);
     $("d-png-off").hidden = !a;

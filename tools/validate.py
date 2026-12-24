@@ -6,6 +6,7 @@
 
 余白・はみ出し・見え方は対象外。docs/design-guidelines.md の手順で目視確認する。
 """
+import html
 import json
 import re
 import sys
@@ -108,7 +109,14 @@ def main():
         if p.is_file() and p.name != "metadata.json":
             check(p in expected, f"{p.relative_to(ROOT)}: metadata.json の収録対象にない")
 
-    for md in [ROOT / "README.md", ROOT / "AGENTS.md", *sorted((ROOT / "docs").glob("*.md"))]:
+    # ギャラリーに載せたライセンス全文が、LICENSES/ と食い違わないようにする
+    page = (ROOT / "gallery/license.html").read_text(encoding="utf-8")
+    for name in ("CC0-1.0", "MIT"):
+        shown = re.search(rf'<pre id="{re.escape(name)}">(.*?)</pre>', page, re.S)
+        full = (ROOT / "LICENSES" / f"{name}.txt").read_text(encoding="utf-8")
+        check(shown and html.unescape(shown[1]) == full, f"gallery/license.html: {name} の全文が LICENSES/ と一致しない")
+
+    for md in [ROOT / "README.md", ROOT / "AGENTS.md", ROOT / "LICENSE.md", *sorted((ROOT / "docs").glob("*.md"))]:
         for link in re.findall(r"\]\(([^)#\s]+)[^)]*\)", md.read_text(encoding="utf-8")):
             if not re.match(r"[a-z]+:", link):
                 check((md.parent / link).exists(), f"{md.relative_to(ROOT)}: リンク切れ {link}")
