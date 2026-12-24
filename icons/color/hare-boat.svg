@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>ハーレー舟</title>
+  <g transform="translate(0 -2.5)">
+  <path stroke="#B06E38" stroke-width="1.5" stroke-linecap="round" d="M11.5 17.5 2.5 39.5"/>
+  <g transform="translate(6.5 24.5)">
+    <path fill="#3F6FA3" d="M-2.5 3C-2.5-2-1.5-6-.5-8.5L4-8C4.5-4 3.5 0 3.5 3Z"/>
+    <circle fill="#C08050" cx="2.5" cy="-11" r="2.9"/>
+    <path fill="#3F6FA3" d="M-.4-11.4a2.95 2.95 0 0 1 5.7-1Z"/><path stroke="#FBF3E3" stroke-width="1" d="M-.4-11.1 5.2-12.1"/>
+    <path stroke="#C08050" stroke-width="1.7" stroke-linecap="round" d="M2-6.5 4.2-4.5"/>
+  </g>
+  <g transform="translate(15.5 28.8)">
+    <path fill="#3F6FA3" d="M-3.2 3.5C-3.2-1-.5-5.5 2.5-7.5L6-5.5C5-2 3.5 1 3.2 3.5Z"/>
+    <circle fill="#C08050" cx="5.2" cy="-9.3" r="2.7"/>
+    <path fill="#3F6FA3" d="M2.5-9.7a2.75 2.75 0 0 1 5.3-1Z"/><path stroke="#FBF3E3" stroke-width="1" d="M2.5-9.4 7.7-10.4"/>
+  </g>
+  <g transform="translate(24 29.7)">
+    <path fill="#3F6FA3" d="M-3.2 3.5C-3.2-1-.5-5.5 2.5-7.5L6-5.5C5-2 3.5 1 3.2 3.5Z"/>
+    <circle fill="#C08050" cx="5.2" cy="-9.3" r="2.7"/>
+    <path fill="#3F6FA3" d="M2.5-9.7a2.75 2.75 0 0 1 5.3-1Z"/><path stroke="#FBF3E3" stroke-width="1" d="M2.5-9.4 7.7-10.4"/>
+  </g>
+  <g transform="translate(32.5 29)">
+    <path fill="#3F6FA3" d="M-3.2 3.5C-3.2-1-.5-5.5 2.5-7.5L6-5.5C5-2 3.5 1 3.2 3.5Z"/>
+    <circle fill="#C08050" cx="5.2" cy="-9.3" r="2.7"/>
+    <path fill="#3F6FA3" d="M2.5-9.7a2.75 2.75 0 0 1 5.3-1Z"/><path stroke="#FBF3E3" stroke-width="1" d="M2.5-9.4 7.7-10.4"/>
+  </g>
+  <path fill="#B06E38" d="M2.5 24C9 29.5 16 31.5 24.5 31.5S39.5 29.5 46 23.5L42.5 41H9C5.5 36 3.5 30 2.5 24Z"/>
+  <path fill="#7D4926" d="M2.5 24C9 29.5 16 31.5 24.5 31.5S39.5 29.5 46 23.5l-.6 2.6C39.5 31.5 32.5 33.5 24.5 33.5S9 31.7 3 26.8Z"/>
+  <path stroke="#C08050" stroke-width="1.7" stroke-linecap="round" d="M19.3 23.5l3.7 1.6M27.8 24.4l3.7 1.6M36.3 23.7l3.7 1.6"/>
+  <path stroke="#C98A1B" stroke-width="1.5" stroke-linecap="round" d="M24 22.3L16.3 38.8M32.5 23.2L24.8 39.7M41 22.5L33.3 39"/>
+  <path fill="#17899B" d="M2 37c2.5-2 4.5-2 7.3 0 2.7 2 4.7 2 7.4 0s4.7-2 7.3 0c2.7 2 4.7 2 7.3 0 2.7-2 4.7-2 7.4 0 2.8 2 4.8 2 7.3 0V39.5a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4Z"/>
+  <path stroke="#FBF3E3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M6.5 35.6c1 .2 1.8.7 2.8 1.4 2.7 2 4.7 2 7.4 0s4.7-2 7.3 0c2.7 2 4.7 2 7.3 0 2.7-2 4.7-2 7.4 0 1.7 1.2 3 1.7 4.3 1.6"/>
+  </g>
+</svg>
