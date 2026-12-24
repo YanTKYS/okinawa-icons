@@ -48,6 +48,16 @@
 - **Webで色を変える**：OutlineとSolidは、SVGのコードをHTMLに直接書くと、CSSの `color` で色が変わる。`<img>` で読み込むと黒のまま。
 - **名称を添える**：ミーカガンのように、形だけでは伝わりにくい題材がある。
 
+## ギャラリー（開発検証用）
+
+[gallery/index.html](gallery/index.html) をブラウザで開くと、アイコンの検索・比較・コピー・ダウンロードができます。インターネット接続は不要です。リポジトリ全体をダウンロードしてから開いてください。
+
+`icons/` を変えたら、次のコマンドで表示内容を更新します。`gallery/data.js` は直接編集しません。
+
+```bash
+python3 tools/build_gallery.py
+```
+
 ## 文書とフォルダ
 
 | 場所 | 内容 |
@@ -56,6 +66,8 @@
 | [docs/design-guidelines.md](docs/design-guidelines.md) | デザイン仕様 |
 | [docs/licensing.md](docs/licensing.md) | ライセンス候補と地理データの整理 |
 | [AGENTS.md](AGENTS.md) | 実装者向けの案内 |
+| [gallery/](gallery/) | ギャラリー（開発検証用） |
+| [tools/build_gallery.py](tools/build_gallery.py) | ギャラリーの更新（Python標準ライブラリのみ） |
 | [tools/validate.py](tools/validate.py) | SVGとメタデータの検査（Python標準ライブラリのみ） |
 | [prototypes/](prototypes/) | 試作と制作の記録：[単色](prototypes/monochrome/)、[カラー](prototypes/color/)、初稿（[Codex](prototypes/codex/)、[Claude](prototypes/claude/)） |
 
