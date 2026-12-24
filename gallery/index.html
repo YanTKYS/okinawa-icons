@@ -8,22 +8,23 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<p class="notice"><strong>正式公開前の開発検証用です。</strong>ライセンスは決まっていません。コピーやダウンロードができても、再利用の許諾を意味しません。</p>
+<p class="notice"><strong>正式公開前の開発検証用です。</strong>ライセンスは未決定で、取得できても再利用の許諾を意味しません。</p>
 
 <header>
   <h1>沖縄・糸満アイコン</h1>
-  <p>沖縄県と糸満市を題材にしたSVGアイコンの一覧です。自治体や団体の公式素材ではありません。</p>
+  <p>沖縄・糸満を題材にした、非公式の素材です。</p>
 </header>
 
 <main id="app" hidden>
   <form id="controls" role="search" aria-label="アイコンの検索と表示設定">
     <div class="bar">
       <div class="search">
-        <label for="q">検索</label>
-        <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="例：シーサー、sanshin">
+        <label class="sr" for="q">検索</label>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="名前で検索（例：シーサー）">
       </div>
       <fieldset class="seg" id="style">
-        <legend>スタイル</legend>
+        <legend class="sr">スタイル</legend>
         <label><input type="radio" name="style" value="outline"><span>Outline</span></label>
         <label><input type="radio" name="style" value="solid"><span>Solid</span></label>
         <label><input type="radio" name="style" value="color" checked><span>Color</span></label>
@@ -32,41 +33,40 @@
     </div>
 
     <fieldset class="chips" id="category">
-      <legend>カテゴリ</legend>
+      <legend class="sr">カテゴリ</legend>
     </fieldset>
 
-    <details class="view" id="view" open>
-      <summary>表示設定</summary>
-      <div class="view-row">
-        <div class="field">
-          <label for="size">サイズ</label>
-          <input id="size" type="range" min="16" max="128" step="8" value="64">
-          <output id="size-out" for="size">64px</output>
+    <div class="status" id="list-head">
+      <p id="count" role="status"></p>
+      <button type="button" id="clear" hidden>条件を解除</button>
+      <details class="view" id="view" open>
+        <summary>表示設定</summary>
+        <div class="view-row">
+          <div class="field" id="ink-field">
+            <label for="ink">色</label>
+            <input id="ink" type="color" value="#1b2a33" aria-label="Outline・Solidの色">
+            <button type="button" id="ink-reset" disabled>色を戻す</button>
+          </div>
+          <div class="field">
+            <label for="size">サイズ</label>
+            <input id="size" type="range" min="16" max="128" step="8" value="72">
+            <output id="size-out" for="size">72px</output>
+          </div>
+          <fieldset class="seg" id="bg">
+            <legend>背景</legend>
+            <label><input type="radio" name="bg" value="light" checked><span>明るい</span></label>
+            <label><input type="radio" name="bg" value="dark"><span>暗い</span></label>
+          </fieldset>
         </div>
-        <fieldset class="seg" id="bg">
-          <legend>背景</legend>
-          <label><input type="radio" name="bg" value="light" checked><span>明るい</span></label>
-          <label><input type="radio" name="bg" value="dark"><span>暗い</span></label>
-        </fieldset>
-        <div class="field">
-          <label for="ink">Outline・Solidの色</label>
-          <input id="ink" type="color" value="#1b2a33">
-          <button type="button" id="ink-reset" disabled>色を戻す</button>
-        </div>
-      </div>
-      <p class="hint" id="hint"></p>
-    </details>
+      </details>
+    </div>
+    <p class="hint" id="hint"></p>
   </form>
-
-  <div class="status">
-    <p id="count" role="status"></p>
-    <button type="button" id="clear" hidden>条件を解除</button>
-  </div>
 
   <ul id="grid" class="grid"></ul>
   <div id="empty" class="empty" hidden>
-    <p>条件に合うアイコンはありません。</p>
-    <p>言葉を短くするか、カテゴリを「すべて」にしてください。</p>
+    <p><strong id="empty-what"></strong></p>
+    <p>言葉を短くするか、「条件を解除」を押してください。</p>
   </div>
   <p id="held" class="held"></p>
 </main>
@@ -83,53 +83,62 @@
     <button type="button" id="d-close">閉じる</button>
   </div>
 
-  <fieldset class="pick" id="d-style">
-    <legend>スタイル</legend>
-  </fieldset>
-
-  <div class="sizes" id="d-sizes"></div>
-  <p class="hint" id="d-hint"></p>
-
-  <fieldset class="export" id="d-export">
-    <legend>書き出す色</legend>
-    <label><input type="radio" name="export" value="original" checked> 原本のまま</label>
-    <label><input type="radio" name="export" value="custom"> 指定した色に固定 <input type="color" id="d-ink" aria-label="固定する色" value="#1b2a33"> <code id="d-ink-out"></code></label>
-  </fieldset>
-
-  <section class="get" aria-labelledby="get-svg">
-    <h3 id="get-svg">SVG</h3>
-    <div>
-      <p>拡大しても粗くなりません。Webや、後から編集する用途に。<span id="d-svg-color"></span></p>
-      <div class="actions">
-        <button type="button" class="primary" id="d-copy">SVGをコピー</button>
-        <button type="button" class="primary" id="d-save">SVGをダウンロード</button>
-      </div>
-      <code id="d-file"></code>
-      <p id="d-svg-msg" class="msg" role="status"></p>
+  <div class="d-body">
+    <div class="d-look">
+      <div class="stage" id="d-stage"></div>
+      <fieldset class="pick" id="d-style">
+        <legend class="sr">スタイル</legend>
+      </fieldset>
     </div>
-  </section>
 
-  <section class="get" aria-labelledby="get-png">
-    <h3 id="get-png">PNG</h3>
-    <div id="d-png-on">
-      <p>背景が透明な画像です。文書や資料に貼る用途に。<span id="d-png-color"></span></p>
-      <div class="actions">
-        <fieldset class="seg" id="d-png-size">
-          <legend>大きさ</legend>
-          <label><input type="radio" name="png-size" value="64"><span>64px</span></label>
-          <label><input type="radio" name="png-size" value="128"><span>128px</span></label>
-          <label><input type="radio" name="png-size" value="256" checked><span>256px</span></label>
-          <label><input type="radio" name="png-size" value="512"><span>512px</span></label>
-        </fieldset>
-        <button type="button" class="primary" id="d-png">PNGをダウンロード</button>
-      </div>
-      <code id="d-png-file"></code>
-      <p id="d-png-msg" class="msg" role="status"></p>
+    <div class="d-get">
+      <fieldset class="export" id="d-export">
+        <legend>色</legend>
+        <label><input type="radio" name="export" value="original" checked> 原本のまま</label>
+        <label><input type="radio" name="export" value="custom"> 指定する <input type="color" id="d-ink" aria-label="指定する色" value="#1b2a33"> <code id="d-ink-out"></code></label>
+      </fieldset>
+
+      <section class="get" aria-labelledby="get-png">
+        <h3 id="get-png">PNG<small>文書や資料に貼る</small></h3>
+        <div id="d-png-on">
+          <p>背景は透明です。<span id="d-png-color"></span></p>
+          <div class="actions">
+            <fieldset class="seg" id="d-png-size">
+              <legend class="sr">PNGの大きさ</legend>
+              <label><input type="radio" name="png-size" value="64"><span>64px</span></label>
+              <label><input type="radio" name="png-size" value="128"><span>128px</span></label>
+              <label><input type="radio" name="png-size" value="256" checked><span>256px</span></label>
+              <label><input type="radio" name="png-size" value="512"><span>512px</span></label>
+            </fieldset>
+            <button type="button" class="primary" id="d-png">PNGをダウンロード</button>
+          </div>
+          <code id="d-png-file"></code>
+          <p id="d-png-msg" class="msg" role="status"></p>
+        </div>
+        <p id="d-png-off" hidden>この素材は出典の表示が必要です。PNGにすると、SVGの中に書かれた出典が失われるため、PNGでは取得できません。下のSVGを使ってください。</p>
+      </section>
+
+      <section class="get" aria-labelledby="get-svg">
+        <h3 id="get-svg">SVG<small>Webで使う・後から編集する</small></h3>
+        <p>拡大しても粗くなりません。<span id="d-svg-color"></span></p>
+        <div class="actions">
+          <button type="button" class="primary" id="d-save">SVGをダウンロード</button>
+          <button type="button" id="d-copy">SVGをコピー</button>
+        </div>
+        <code id="d-file"></code>
+        <p id="d-svg-msg" class="msg" role="status"></p>
+      </section>
+
+      <p class="d-license">開発検証用です。再利用の許諾は示していません。</p>
+      <p class="d-license" id="d-attr" hidden></p>
     </div>
-    <p id="d-png-off" hidden>この素材は出典の表示が必要です。PNGにすると、SVGの中に書かれた出典が失われるため、PNGでは取得できません。上のSVGを使ってください。</p>
+  </div>
+
+  <section class="d-more" aria-labelledby="d-sizes-h">
+    <h3 id="d-sizes-h">小さく使うときの見え方</h3>
+    <p class="hint" id="d-hint"></p>
+    <div class="sizes" id="d-sizes"></div>
   </section>
-  <p class="d-license">開発検証用です。再利用の許諾は示していません。</p>
-  <p class="d-license" id="d-attr" hidden></p>
 
   <details id="d-source">
     <summary>SVGのソース</summary>

@@ -9,10 +9,10 @@
 
   const LABEL = { outline: "Outline", solid: "Solid", color: "Color" };
   const INK = { light: "#1b2a33", dark: "#f2f5f6" }; // 背景ごとの初期色
-  const SIZES = [16, 24, 32, 48, 64, 96];
+  const SIZES = [16, 24, 32, 48, 64];
   const STYLES = Object.keys(data.styles);
   // ink が null のときは、背景に合わせた初期色を使う
-  const state = { q: "", category: "", style: "color", size: 64, bg: "light", ink: null };
+  const state = { q: "", category: "", style: "color", size: 72, bg: "light", ink: null };
 
   // ---- 部品 ----
   const el = (tag, props = {}, ...children) => {
@@ -93,7 +93,7 @@
       ? el("span", { className: "sample" }, picture(icon.svg[s]), el("small", { textContent: LABEL[s] }))
       : picture(icon.svg[s])));
     const button = el("button", { type: "button", className: "card" }, art,
-      el("span", { className: "name" }, el("b", { textContent: icon.name.ja }), el("small", { textContent: icon.name.en, lang: "en" })));
+      el("span", { className: "name" }, el("b", { textContent: icon.name.ja }), el("small", { textContent: icon.name.en.replace(/\s*\(.*\)$/, ""), lang: "en" })));
     button.dataset.slug = icon.slug;
     button.addEventListener("click", () => openDetail(icon));
     return el("li", {}, button);
@@ -110,6 +110,15 @@
     $("count").textContent = (narrowed ? `${data.icons.length}題材中 ${shown.length}題材` : `${shown.length}題材`) +
       (missing ? `（ほかに ${missing}題材は${LABEL[state.style]}がありません）` : "");
     $("clear").hidden = !narrowed;
+    const q = state.q.trim();
+    const where = state.category ? `「${data.categories[state.category]}」の中に、` : "";
+    $("empty-what").textContent = q ? `${where}「${q}」に合うアイコンはありません。` : `${where}表示できるアイコンはありません。`;
+  };
+
+  // 一覧の途中で絞り込んだときは、結果の先頭が見える位置に戻す
+  const renderFromTop = () => {
+    render();
+    if ($("list-head").getBoundingClientRect().top < 0) $("list-head").scrollIntoView();
   };
 
   // サイズ・背景・色は一覧を作り直さずに反映する
@@ -123,10 +132,9 @@
     $("ink").disabled = state.style === "color";
     $("ink-reset").disabled = state.style === "color" || !state.ink;
     const small = (state.style === "all" ? STYLES : [state.style]).filter((s) => state.size < data.styles[s]);
-    const hints = [];
-    if (state.style === "color") hints.push("Colorは配色が決まっているため、色は変えられません。");
-    if (small.length) hints.push(`推奨サイズより小さい表示です（${small.map((s) => `${LABEL[s]}は${data.styles[s]}px以上`).join("、")}）。`);
-    $("hint").textContent = hints.join("");
+    $("ink-field").hidden = state.style === "color"; // Color は配色が決まっている
+    $("hint").textContent = small.length
+      ? `推奨サイズより小さい表示です（${small.map((s) => `${LABEL[s]}は${data.styles[s]}px以上`).join("、")}）。` : "";
   };
 
   // ---- 詳細 ----
@@ -176,17 +184,20 @@
     $("d-png-file").textContent = png.file;
     $("d-png-color").textContent = png.color;
     $("d-png").disabled = false;
-    $("d-hint").textContent = `${LABEL[style]}の推奨サイズは${data.styles[style]}px以上です。` + (mono ? "" : "配色は固定です。");
-    $("d-sizes").replaceChildren(...["light", "dark"].map((bg) => {
-      const row = el("div", {}, ...SIZES.map((z) => {
-        const svg = picture(text);
-        svg.style.setProperty("--w", `${z}px`);
-        return el("figure", {}, svg, el("figcaption", { textContent: z }));
-      }));
+    $("d-hint").textContent = `${LABEL[style]}の推奨サイズは${data.styles[style]}px以上です。`;
+    // 明暗の背景に、同じ絵を並べる
+    const onBoth = (draw) => ["light", "dark"].map((bg) => {
+      const row = el("div", {}, ...draw());
       row.dataset.bg = bg;
       row.style.setProperty("--icon", custom ? $("d-ink").value : INK[bg]);
       return row;
-    }));
+    });
+    $("d-stage").replaceChildren(...onBoth(() => [picture(text)]));
+    $("d-sizes").replaceChildren(...onBoth(() => SIZES.map((z) => {
+      const svg = picture(text);
+      svg.style.setProperty("--w", `${z}px`);
+      return el("figure", {}, svg, el("figcaption", { textContent: z }));
+    })));
     message();
   };
 
@@ -194,7 +205,7 @@
     const styles = STYLES.filter((s) => icon.svg[s]);
     current = { icon, style: styles.includes(state.style) ? state.style : styles[0] };
     $("d-name").textContent = icon.name.ja;
-    $("d-sub").textContent = `${icon.name.en} ／ ${data.categories[icon.category]} ／ ${icon.slug}`;
+    $("d-sub").replaceChildren(`${icon.name.en} `, el("span", { textContent: `／ ${data.categories[icon.category]}` }));
     $("d-style").replaceChildren($("d-style").querySelector("legend"), ...styles.map((s) => {
       const radio = el("input", { type: "radio", name: "d-style", value: s, checked: s === current.style });
       radio.addEventListener("change", () => { current.style = s; renderDetail(); });
@@ -288,8 +299,12 @@
     ...Object.entries(data.categories).map(([k, v]) => chip(k, v, data.icons.filter((i) => i.category === k).length)));
 
   $("controls").addEventListener("submit", (e) => e.preventDefault());
-  $("q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
-  $("category").addEventListener("change", (e) => { state.category = e.target.value; render(); });
+  $("q").addEventListener("input", (e) => { state.q = e.target.value; renderFromTop(); });
+  $("category").addEventListener("change", (e) => { 
+    state.category = e.target.value;
+    e.target.parentNode.scrollIntoView({ block: "nearest", inline: "nearest" }); // 横に送る一覧で、選んだものを見せる
+    renderFromTop();
+  });
   $("style").addEventListener("change", (e) => { state.style = e.target.value; render(); applyView(); });
   $("bg").addEventListener("change", (e) => { state.bg = e.target.value; applyView(); });
   $("size").addEventListener("input", (e) => { state.size = Number(e.target.value); applyView(); });
@@ -304,7 +319,11 @@
 
   // ブラウザが前回の入力を復元しても、画面と状態がずれないようにする
   $("controls").reset();
-  if (window.matchMedia("(max-width: 620px)").matches) $("view").open = false;
+  // 表示設定は、広い画面では常に出し、狭い画面では畳んでおく
+  const narrow = window.matchMedia("(max-width: 820px)");
+  const fold = () => { $("view").open = !narrow.matches; };
+  narrow.addEventListener("change", fold);
+  fold();
   if (data.held.length) $("held").textContent = `「${data.held.join("」「")}」は、利用条件などの確認が済むまで保留しているため、表示していません。`;
   $("app").hidden = false;
   render();
