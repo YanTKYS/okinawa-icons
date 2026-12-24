@@ -23,6 +23,11 @@
 | エイサー `eisa` | [収録](icons/outline/eisa.svg) | [収録](icons/solid/eisa.svg) | <img src="icons/color/eisa.svg" width="48" alt="Color"> [収録](icons/color/eisa.svg) |
 | 糸満大綱引き `itoman-tug-of-war` | [収録](icons/outline/itoman-tug-of-war.svg) | [収録](icons/solid/itoman-tug-of-war.svg) | <img src="icons/color/itoman-tug-of-war.svg" width="48" alt="Color"> [収録](icons/color/itoman-tug-of-war.svg) |
 | 白銀堂 `hakugindo` | [収録](icons/outline/hakugindo.svg) | [収録](icons/solid/hakugindo.svg) | <img src="icons/color/hakugindo.svg" width="48" alt="Color"> [収録](icons/color/hakugindo.svg) |
+| デイゴ `deigo` | [収録](icons/outline/deigo.svg) | [収録](icons/solid/deigo.svg) | <img src="icons/color/deigo.svg" width="48" alt="Color"> [収録](icons/color/deigo.svg) |
+| サトウキビ `sugarcane` | [収録](icons/outline/sugarcane.svg) | [収録](icons/solid/sugarcane.svg) | <img src="icons/color/sugarcane.svg" width="48" alt="Color"> [収録](icons/color/sugarcane.svg) |
+| サンゴ `coral` | [収録](icons/outline/coral.svg) | [収録](icons/solid/coral.svg) | <img src="icons/color/coral.svg" width="48" alt="Color"> [収録](icons/color/coral.svg) |
+| 琉球ガラス `ryukyu-glass` | [収録](icons/outline/ryukyu-glass.svg) | [収録](icons/solid/ryukyu-glass.svg) | <img src="icons/color/ryukyu-glass.svg" width="48" alt="Color"> [収録](icons/color/ryukyu-glass.svg) |
+| サバニ `sabani` | [収録](icons/outline/sabani.svg) | [収録](icons/solid/sabani.svg) | <img src="icons/color/sabani.svg" width="48" alt="Color"> [収録](icons/color/sabani.svg) |
 | 糸満市の輪郭 `itoman-outline` | 保留 | 保留 | 保留 |
 
 糸満市の輪郭は、地理データの手続きを確認できていないため保留しています（[理由](docs/licensing.md#2-糸満市の輪郭保留)）。題材ごとの参考資料と未確認事項は [metadata.json](icons/metadata.json) にあります。
