@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+  <title>紅型</title>
+  <path fill-rule="evenodd" d="M2 2 C9 5 15 -0.5 22 2 V22 C15 19 9 24.5 2 22Z
+    M9 9 C7 5 14 4 13 9 C18 7 18 14 14 13 C17 17 11 19 11 15 C9 20 4 15 8 13 C3 13 5 7 9 9Z M15 4 Q20 3 20 8 Q17 8 15 4Z M14 19 Q15 15 20 14 Q19 19 14 19Z M4 16 Q8 18 8 20 Q4 21 4 16Z"/>
+  <circle cx="11" cy="11.5" r="1.6"/>
+</svg>

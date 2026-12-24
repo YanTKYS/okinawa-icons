@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>紅いも</title>
+  <path fill="#DD3C41" d="M3 39 C7 31 2 24 14 17 C24 11 32 3 46 4 C40 9 48 19 33 27 C17 37 13 34 3 39Z"/>
+  <path fill="#B02A33" d="M7 33 C10 19 22 21 33 9 Q38 5 42 5 C29 10 31 25 13 30Z"/>
+  <path stroke="#7D4926" stroke-width="2.4" stroke-linecap="round" d="M12 26 L15 23 M22 20 L24 18 M33 11 L35 10"/>
+  <g transform="rotate(32 33 31)">
+    <ellipse fill="#DD3C41" cx="32" cy="31" rx="12.5" ry="14"/>
+    <ellipse fill="#FBF3E3" cx="33" cy="31" rx="11" ry="12.5"/>
+    <ellipse fill="#995098" cx="33" cy="31" rx="10" ry="11.5"/>
+    <path fill="#FBF3E3" d="M27 31 Q27 23 34 23 Q29 25 27 31 M39 31 Q40 38 33 39 Q37 37 39 31"/>
+  </g>
+</svg>

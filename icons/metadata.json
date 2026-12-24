@@ -116,6 +116,11 @@
       "name": "墨",
       "hex": "#24262B",
       "use": "inner"
+    },
+    {
+      "name": "紅いも",
+      "hex": "#995098",
+      "use": "inner"
     }
   ],
   "icons": [
@@ -668,6 +673,129 @@
       ],
       "unverified": [
         "糸満市の資料で細長い木造の船体を、座間味のレースの解説で帆を使う例を確認した。写真の舟とレースの舟が同じ舟型かは未確認。帆の形や区切り、帆柱の傾きは図案上の解釈。"
+      ]
+    },
+    {
+      "slug": "beni-imo",
+      "name": {
+        "ja": "紅いも",
+        "en": "Okinawan purple sweet potato"
+      },
+      "category": "food",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄の農林水産業」令和8年3月、27頁 かんしょ（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/039/512/3.okinawakennnonougyou19-30syuuseibann.pdf"
+        }
+      ],
+      "unverified": [
+        "県育成品種の断面写真を参考に、紫の果肉を明るい縁で皮と分けた。塊根の形と皮の色は簡略化し、品種は特定していない。単色では一般のさつまいもと区別しにくいため名称の併記を推奨。"
+      ]
+    },
+    {
+      "slug": "umi-budo",
+      "name": {
+        "ja": "海ぶどう",
+        "en": "Sea grapes"
+      },
+      "category": "food",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄の農林水産業」令和8年3月、53頁 海ブドウ養殖（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/039/512/5_okinawakennnosuisanngou52-58.pdf"
+        }
+      ],
+      "unverified": [
+        "養殖の写真で緑色の細い房が集まる様子を確認した。枝分かれした茎に沿う粒は拡大し、数を減らした。小枝の付き方や粒の間隔は写真から正確に読み取れない。"
+      ]
+    },
+    {
+      "slug": "awamori",
+      "name": {
+        "ja": "泡盛",
+        "en": "Awamori"
+      },
+      "category": "food",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "国土交通省「沖縄の宝、古酒」仕次ぎの解説",
+          "url": "https://www.mlit.go.jp/tagengo-db/R1-01308.html"
+        },
+        {
+          "title": "沖縄県「沖縄の伝統工芸」焼物の写真",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002688/1002692.html"
+        }
+      ],
+      "unverified": [
+        "仕次ぎに使う貯蔵用の甕に、飲用を表す盃を添えた。器の丸みは県の焼物の写真を参考にした。写真の器の用途は未確認。蓋や口の形、釉薬の色は図案上の解釈で、特定の銘柄や窯元を示さない。"
+      ]
+    },
+    {
+      "slug": "bingata",
+      "name": {
+        "ja": "紅型",
+        "en": "Bingata dyed textile"
+      },
+      "category": "culture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄の伝統工芸」染織物の紅型の写真",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002688/1002692.html"
+        }
+      ],
+      "unverified": [
+        "鮮やかな地色、白い境界、花の内側の濃淡を参考に、波打つ布に一輪の花と葉を独自に配置した。特定の文様名や染色工程は確認していない。単色ではほかの花柄の布とも読めるため名称の併記を推奨。"
+      ]
+    },
+    {
+      "slug": "ryukyu-stone-wall",
+      "name": {
+        "ja": "石垣（琉球石灰岩）",
+        "en": "Ryukyu limestone wall"
+      },
+      "category": "architecture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "国土交通省「正門」識名園の琉球石灰岩の壁",
+          "url": "https://www.mlit.go.jp/tagengo-db/R1-00866.html"
+        },
+        {
+          "title": "国土交通省「外郭（大隅城壁の古写真）」沖縄の城壁の石材と積み方の比較",
+          "url": "https://www.mlit.go.jp/tagengo-db/R1-00837.html"
+        }
+      ],
+      "unverified": [
+        "琉球石灰岩を加工した壁の例と、石を多角形に整えて組み合わせる解説を参照した。大隅郭の石材は古期石灰岩。石の組み方や表面のくぼみ、色は図案上の表現で、特定の史跡や工法は示さない。"
       ]
     },
     {

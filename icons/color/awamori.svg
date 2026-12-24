@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>泡盛</title>
+  <path fill="#B06E38" d="M14 11 H26 C39 17 39 31 28 43 H12 C1 31 1 17 14 11Z"/>
+  <path fill="#7D4926" d="M10 35 Q31 42 31 19 Q38 28 26 41 H14Z"/>
+  <path fill="#C08050" d="M10 12 V6 Q20 1 30 6 V12Z"/>
+  <path fill="#7D4926" d="M14 10 H26 V13 H14Z"/>
+  <path fill="#F0B23A" d="M9 16 Q20 19 31 16 L33 19 Q20 22 7 19Z"/>
+  <path fill="#FBF3E3" d="M9 23 L13 24 Q11 26 11 32 Q8 28 9 23Z"/>
+  <path fill="#3F6FA3" d="M26 29 Q36 25 46 29 Q46 37 40 40 L42 44 H30 L32 40 Q26 37 26 29Z"/>
+  <ellipse fill="#FBF3E3" cx="36" cy="30" rx="8" ry="1.7"/>
+  <path fill="#BFE0E6" d="M29 33 Q36 36 43 33 Q36 43 29 33Z"/>
+</svg>

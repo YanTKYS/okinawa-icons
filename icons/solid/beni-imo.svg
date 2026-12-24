@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+  <title>紅いも</title>
+  <path fill-rule="evenodd" d="M1 21 C5 16 0 13 10 8 Q13 6 16 3 Q20 0 23 2 L22 9 Q13 3 9 16 Q5 17 1 21Z
+    M5 14 L7 11 L8.5 12 L6.5 15Z M12 7 L14 5.5 L14.8 6.5 L13 8Z"/>
+  <path fill-rule="evenodd" transform="rotate(32 16.5 15.5)" d="M22.5 15.5 a6 7 0 1 1-12 0 a6 7 0 1 1 12 0 M20 15.5 a3.5 4.5 0 1 1-7 0 a3.5 4.5 0 1 1 7 0"/>
+</svg>
