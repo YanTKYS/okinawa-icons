@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>沖縄・糸満のかたち ｜ Outline と Solid</title>
+<style>
+  * { box-sizing: border-box }
+  body {
+    margin: 0 auto;
+    width: min(1240px, 93%);
+    background: #f5f3eb;
+    color: #133d41;
+    font: 15px/1.7 system-ui, sans-serif;
+  }
+  header, .toolbar, h2, .examples, .example { display: flex; align-items: center }
+  header, .toolbar, h2 { justify-content: space-between }
+  header { padding: 38px 0 25px; border-bottom: 2px solid }
+  h1 { font: bold clamp(27px, 4.5vw, 50px)/1.35 serif; letter-spacing: .06em; margin: 8px 0 0 }
+  h2 { font-size: 18px; margin: 0 0 10px }
+  .kicker, small, .matrix { font: 12px/1.3 ui-monospace, monospace }
+  .kicker { font-weight: bold; letter-spacing: .13em }
+  small { letter-spacing: .04em; color: #486260 }
+  .toolbar { flex-wrap: wrap; padding: 18px 0 22px; gap: 10px }
+  label { display: flex; align-items: center; cursor: pointer; gap: 8px; font-weight: 600 }
+  input { width: 18px; height: 18px; accent-color: #125860; margin: 0 }
+  main { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 356px), 1fr)); gap: 30px 20px }
+  article { min-width: 0 }
+  .matrix {
+    display: grid;
+    grid-template-columns: minmax(65px, 1.25fr) repeat(3, 1fr) minmax(68px, 1.3fr);
+    grid-template-rows: 22px 70px 70px;
+    align-items: center;
+    justify-items: center;
+    background: white;
+    color: #335756;
+    padding: 10px 10px 8px;
+    border-radius: 12px 12px 0 0;
+  }
+  .dark { background: #103c42; color: #cee7e2; border-radius: 0 0 12px 12px }
+  .dark img { filter: invert(1) }
+  .matrix b { justify-self: start; padding-left: 6px }
+  .matrix span:first-child { grid-column: 2 }
+  .examples { justify-content: space-around; padding-top: 12px; gap: 8px; flex-wrap: wrap }
+  .example { gap: 6px; color: #151f1d }
+  .example:first-child { font-size: 16px }
+  .example:last-child { font-size: 14px }
+  .toolbar:has(:checked) + main :is(h2 span, .examples) { visibility: hidden }
+  .toolbar:has(:checked) + main small { font-size: 0 }
+  .toolbar:has(:checked) + main small::before { content: attr(data-number); font-size: 14px }
+  footer { border-top: 1px solid #91a6a3; margin: 32px 0; padding-top: 16px; font-size: 13px }
+  a { color: inherit; text-underline-offset: 3px }
+  @media (max-width: 640px) {
+    header { padding-top: 24px }
+    header svg { width: 62px }
+    h1 { font-size: clamp(23px, 7.25vw, 29px) }
+    .kicker { font-size: 10px }
+    .toolbar { font-size: 13px }
+  }
+  @media print { body { print-color-adjust: exact } article { break-inside: avoid } }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="kicker">OKINAWA / ITOMAN &nbsp; · &nbsp; MONOCHROME</div>
+    <h1>沖縄・糸満のかたち</h1>
+  </div>
+  <svg width="128" viewBox="0 0 128 78" aria-hidden="true">
+    <path fill="#df5738" d="M32 39a32 32 0 0 1 64 0Z"/>
+    <path stroke="currentColor" stroke-width="4" fill="none"
+      d="M0 46q16 10 32 0t32 0t32 0t32 0 M0 57q16 10 32 0t32 0t32 0t32 0 M0 68q16 10 32 0t32 0t32 0t32 0"/>
+  </svg>
+</header>
+<div class="toolbar">
+  <div>倍率100%で比較できます。各図の下は文字と並べた例です。</div>
+  <label><input type="checkbox">名前と使用例を隠す</label>
+</div>
+<main>
+  <article>
+    <h2><span>シーサー</span><small data-number="01">01 / shisa</small></h2>
+    <div class="matrix" role="group" aria-label="シーサー・白地">
+      <span>16px</span><span>24px</span><span>32px</span><span>64px</span>
+      <b>Outline</b>
+      <img src="outline/shisa.svg" width="16" height="16" alt="シーサー Outline 16px">
+      <img src="outline/shisa.svg" width="24" height="24" alt="シーサー Outline 24px">
+      <img src="outline/shisa.svg" width="32" height="32" alt="シーサー Outline 32px">
+      <img src="outline/shisa.svg" width="64" height="64" alt="シーサー Outline 64px">
+      <b>Solid</b>
+      <img src="solid/shisa.svg" width="16" height="16" alt="シーサー Solid 16px">
+      <img src="solid/shisa.svg" width="24" height="24" alt="シーサー Solid 24px">
+      <img src="solid/shisa.svg" width="32" height="32" alt="シーサー Solid 32px">
+      <img src="solid/shisa.svg" width="64" height="64" alt="シーサー Solid 64px">
+    </div>
+    <div class="matrix dark" role="group" aria-label="シーサー・藍地">
+      <span>16px</span><span>24px</span><span>32px</span><span>64px</span>
+      <b>Outline</b>
+      <img src="outline/shisa.svg" width="16" height="16" alt="シーサー Outline 16px">
+      <img src="outline/shisa.svg" width="24" height="24" alt="シーサー Outline 24px">
+      <img src="outline/shisa.svg" width="32" height="32" alt="シーサー Outline 32px">
+      <img src="outline/shisa.svg" width="64" height="64" alt="シーサー Outline 64px">
+      <b>Solid</b>
+      <img src="solid/shisa.svg" width="16" height="16" alt="シーサー Solid 16px">
+      <img src="solid/shisa.svg" width="24" height="24" alt="シーサー Solid 24px">
+      <img src="solid/shisa.svg" width="32" height="32" alt="シーサー Solid 32px">
+      <img src="solid/shisa.svg" width="64" height="64" alt="シーサー Solid 64px">
+    </div>
+    <div class="examples">
+      <span class="example"><img src="outline/shisa.svg" width="24" height="24" alt="">シーサー</span>
+      <span class="example"><img src="solid/shisa.svg" width="16" height="16" alt="">シーサー</span>
+    </div>
+  </article>
+  <article>
+    <h2><span>三線</span><small data-number="02">02 / sanshin</small></h2>
+    <div class="matrix" role="group" aria-label="三線・白地">
+      <span>16px</span><span>24px</span><span>32px</span><span>64px</span>
+      <b>Outline</b>
+      <img src="outline/sanshin.svg" width="16" height="16" alt="三線 Outline 16px">
+      <img src="outline/sanshin.svg" width="24" height="24" alt="三線 Outline 24px">
+      <img src="outline/sanshin.svg" width="32" height="32" alt="三線 Outline 32px">
+      <img src="outline/sanshin.svg" width="64" height="64" alt="三線 Outline 64px">
+      <b>Solid</b>
+      <img src="solid/sanshin.svg" width="16" height="16" alt="三線 Solid 16px">
+      <img src="solid/sanshin.svg" width="24" height="24" alt="三線 Solid 24px">
+      <img src="solid/sanshin.svg" width="32" height="32" alt="三線 Solid 32px">
+      <img src="solid/sanshin.svg" width="64" height="64" alt="三線 Solid 64px">
+    </div>
+    <div class="matrix dark" role="group" aria-label="三線・藍地">
+      <span>16px</span><span>24px</span><span>32px</span><span>64px</span>
+      <b>Outline</b>
+      <img src="outline/sanshin.svg" width="16" height="16" alt="三線 Outline 16px">
+      <img src="outline/sanshin.svg" width="24" height="24" alt="三線 Outline 24px">
+      <img src="outline/sanshin.svg" width="32" height="32" alt="三線 Outline 32px">
+      <img src="outline/sanshin.svg" width="64" height="64" alt="三線 Outline 64px">
+      <b>Solid</b>
+      <img src="solid/sanshin.svg" width="16" height="16" alt="三線 Solid 16px">
+      <img src="solid/sanshin.svg" width="24" height="24" alt="三線 Solid 24px">
+      <img src="solid/sanshin.svg" width="32" height="32" alt="三線 Solid 32px">
+      <img src="solid/sanshin.svg" width="64" height="64" alt="三線 Solid 64px">
+    </div>
+    <div class="examples">
+      <span class="example"><img src="outline/sanshin.svg" width="24" height="24" alt="">三線</span>
+      <span class="example"><img src="solid/sanshin.svg" width="16" height="16" alt="">三線</span>
+    </div>
+  </article>
+  <article>
+    <h2><span>ハイビスカス</span><small data-number="03">03 / hibiscus</small></h2>
+    <div class="matrix" role="group" aria-label="ハイビスカス・白地">
+      <span>16px</span><span>24px</span><span>32px</span><span>64px</span>
+      <b>Outline</b>
+      <img src="outline/hibiscus.svg" width="16" height="16" alt="ハイビスカス Outline 16px">
+      <img src="outline/hibiscus.svg" width="24" height="24" alt="ハイビスカス Outline 24px">
+      <img src="outline/hibiscus.svg" width="32" height="32" alt="ハイビスカス Outline 32px">
+      <img src="outline/hibiscus.svg" width="64" height="64" alt="ハイビスカス Outline 64px">
+      <b>Solid</b>
+      <img src="solid/hibiscus.svg" width="16" height="16" alt="ハイビスカス Solid 16px">
+      <img src="solid/hibiscus.svg" width="24" height="24" alt="ハイビスカス Solid 24px">
+      <img src="solid/hibiscus.svg" width="32" height="32" alt="ハイビスカス Solid 32px">
+      <img src="solid/hibiscus.svg" width="64" height="64" alt="ハイビスカス Solid 64px">
+    </div>
+    <div class="matrix dark" role="group" aria-label="ハイビスカス・藍地">
+      <span>16px</span><span>24px</span><span>32px</span><span>64px</span>
+      <b>Outline</b>
+      <img src="outline/hibiscus.svg" width="16" height="16" alt="ハイビスカス Outline 16px">
+      <img src="outline/hibiscus.svg" width="24" height="24" alt="ハイビスカス Outline 24px">
+      <img src="outline/hibiscus.svg" width="32" height="32" alt="ハイビスカス Outline 32px">
+      <img src="outline/hibiscus.svg" width="64" height="64" alt="ハイビスカス Outline 64px">
+      <b>Solid</b>
+      <img src="solid/hibiscus.svg" width="16" height="16" alt="ハイビスカス Solid 16px">
+      <img src="solid/hibiscus.svg" width="24" height="24" alt="ハイビスカス Solid 24px">
+      <img src="solid/hibiscus.svg" width="32" height="32" alt="ハイビスカス Solid 32px">
+      <img src="solid/hibiscus.svg" width="64" height="64" alt="ハイビスカス Solid 64px">
+    </div>
+    <div class="examples">
+      <span class="example"><img src="outline/hibiscus.svg" width="24" height="24" alt="">ハイビスカス</span>
+      <span class="example"><img src="solid/hibiscus.svg" width="16" height="16" alt="">ハイビスカス</span>
+    </div>
+  </article>
+  <article>
+    <h2><span>ハーレー舟</span><small data-number="04">04 / hare-boat</small></h2>
+    <div class="matrix" role="group" aria-label="ハーレー舟・白地">
+      <span>16px</span><span>24px</span><span>32px</span><span>64px</span>
+      <b>Outline</b>
+      <img src="outline/hare-boat.svg" width="16" height="16" alt="ハーレー舟 Outline 16px">
+      <img src="outline/hare-boat.svg" width="24" height="24" alt="ハーレー舟 Outline 24px">
+      <img src="outline/hare-boat.svg" width="32" height="32" alt="ハーレー舟 Outline 32px">
+      <img src="outline/hare-boat.svg" width="64" height="64" alt="ハーレー舟 Outline 64px">
+      <b>Solid</b>
+      <img src="solid/hare-boat.svg" width="16" height="16" alt="ハーレー舟 Solid 16px">
+      <img src="solid/hare-boat.svg" width="24" height="24" alt="ハーレー舟 Solid 24px">
+      <img src="solid/hare-boat.svg" width="32" height="32" alt="ハーレー舟 Solid 32px">
+      <img src="solid/hare-boat.svg" width="64" height="64" alt="ハーレー舟 Solid 64px">
+    </div>
+    <div class="matrix dark" role="group" aria-label="ハーレー舟・藍地">
+      <span>16px</span><span>24px</span><span>32px</span><span>64px</span>
+      <b>Outline</b>
+      <img src="outline/hare-boat.svg" width="16" height="16" alt="ハーレー舟 Outline 16px">
+      <img src="outline/hare-boat.svg" width="24" height="24" alt="ハーレー舟 Outline 24px">
+      <img src="outline/hare-boat.svg" width="32" height="32" alt="ハーレー舟 Outline 32px">
+      <img src="outline/hare-boat.svg" width="64" height="64" alt="ハーレー舟 Outline 64px">
+      <b>Solid</b>
+      <img src="solid/hare-boat.svg" width="16" height="16" alt="ハーレー舟 Solid 16px">
+      <img src="solid/hare-boat.svg" width="24" height="24" alt="ハーレー舟 Solid 24px">
+      <img src="solid/hare-boat.svg" width="32" height="32" alt="ハーレー舟 Solid 32px">
+      <img src="solid/hare-boat.svg" width="64" height="64" alt="ハーレー舟 Solid 64px">
+    </div>
+    <div class="examples">
+      <span class="example"><img src="outline/hare-boat.svg" width="24" height="24" alt="">ハーレー舟</span>
+      <span class="example"><img src="solid/hare-boat.svg" width="16" height="16" alt="">ハーレー舟</span>
+    </div>
+  </article>
+  <article>
+    <h2><span>ミーカガン</span><small data-number="05">05 / mikagan</small></h2>
+    <div class="matrix" role="group" aria-label="ミーカガン・白地">
+      <span>16px</span><span>24px</span><span>32px</span><span>64px</span>
+      <b>Outline</b>
+      <img src="outline/mikagan.svg" width="16" height="16" alt="ミーカガン Outline 16px">
+      <img src="outline/mikagan.svg" width="24" height="24" alt="ミーカガン Outline 24px">
+      <img src="outline/mikagan.svg" width="32" height="32" alt="ミーカガン Outline 32px">
+      <img src="outline/mikagan.svg" width="64" height="64" alt="ミーカガン Outline 64px">
+      <b>Solid</b>
+      <img src="solid/mikagan.svg" width="16" height="16" alt="ミーカガン Solid 16px">
+      <img src="solid/mikagan.svg" width="24" height="24" alt="ミーカガン Solid 24px">
+      <img src="solid/mikagan.svg" width="32" height="32" alt="ミーカガン Solid 32px">
+      <img src="solid/mikagan.svg" width="64" height="64" alt="ミーカガン Solid 64px">
+    </div>
+    <div class="matrix dark" role="group" aria-label="ミーカガン・藍地">
+      <span>16px</span><span>24px</span><span>32px</span><span>64px</span>
+      <b>Outline</b>
+      <img src="outline/mikagan.svg" width="16" height="16" alt="ミーカガン Outline 16px">
+      <img src="outline/mikagan.svg" width="24" height="24" alt="ミーカガン Outline 24px">
+      <img src="outline/mikagan.svg" width="32" height="32" alt="ミーカガン Outline 32px">
+      <img src="outline/mikagan.svg" width="64" height="64" alt="ミーカガン Outline 64px">
+      <b>Solid</b>
+      <img src="solid/mikagan.svg" width="16" height="16" alt="ミーカガン Solid 16px">
+      <img src="solid/mikagan.svg" width="24" height="24" alt="ミーカガン Solid 24px">
+      <img src="solid/mikagan.svg" width="32" height="32" alt="ミーカガン Solid 32px">
+      <img src="solid/mikagan.svg" width="64" height="64" alt="ミーカガン Solid 64px">
+    </div>
+    <div class="examples">
+      <span class="example"><img src="outline/mikagan.svg" width="24" height="24" alt="">ミーカガン</span>
+      <span class="example"><img src="solid/mikagan.svg" width="16" height="16" alt="">ミーカガン</span>
+    </div>
+  </article>
+  <article>
+    <h2><span>糸満市の輪郭</span><small data-number="06">06 / itoman-outline</small></h2>
+    <div class="matrix" role="group" aria-label="糸満市の輪郭・白地">
+      <span>16px</span><span>24px</span><span>32px</span><span>64px</span>
+      <b>Outline</b>
+      <img src="outline/itoman-outline.svg" width="16" height="16" alt="糸満市の輪郭 Outline 16px">
+      <img src="outline/itoman-outline.svg" width="24" height="24" alt="糸満市の輪郭 Outline 24px">
+      <img src="outline/itoman-outline.svg" width="32" height="32" alt="糸満市の輪郭 Outline 32px">
+      <img src="outline/itoman-outline.svg" width="64" height="64" alt="糸満市の輪郭 Outline 64px">
+      <b>Solid</b>
+      <img src="solid/itoman-outline.svg" width="16" height="16" alt="糸満市の輪郭 Solid 16px">
+      <img src="solid/itoman-outline.svg" width="24" height="24" alt="糸満市の輪郭 Solid 24px">
+      <img src="solid/itoman-outline.svg" width="32" height="32" alt="糸満市の輪郭 Solid 32px">
+      <img src="solid/itoman-outline.svg" width="64" height="64" alt="糸満市の輪郭 Solid 64px">
+    </div>
+    <div class="matrix dark" role="group" aria-label="糸満市の輪郭・藍地">
+      <span>16px</span><span>24px</span><span>32px</span><span>64px</span>
+      <b>Outline</b>
+      <img src="outline/itoman-outline.svg" width="16" height="16" alt="糸満市の輪郭 Outline 16px">
+      <img src="outline/itoman-outline.svg" width="24" height="24" alt="糸満市の輪郭 Outline 24px">
+      <img src="outline/itoman-outline.svg" width="32" height="32" alt="糸満市の輪郭 Outline 32px">
+      <img src="outline/itoman-outline.svg" width="64" height="64" alt="糸満市の輪郭 Outline 64px">
+      <b>Solid</b>
+      <img src="solid/itoman-outline.svg" width="16" height="16" alt="糸満市の輪郭 Solid 16px">
+      <img src="solid/itoman-outline.svg" width="24" height="24" alt="糸満市の輪郭 Solid 24px">
+      <img src="solid/itoman-outline.svg" width="32" height="32" alt="糸満市の輪郭 Solid 32px">
+      <img src="solid/itoman-outline.svg" width="64" height="64" alt="糸満市の輪郭 Solid 64px">
+    </div>
+    <div class="examples">
+      <span class="example"><img src="outline/itoman-outline.svg" width="24" height="24" alt="">糸満市の輪郭</span>
+      <span class="example"><img src="solid/itoman-outline.svg" width="16" height="16" alt="">糸満市の輪郭</span>
+    </div>
+  </article>
+</main>
+<footer>
+  <strong>糸満市の輪郭について</strong><br>
+  国土交通省「<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2025.html">国土数値情報（行政区域データ）</a>」
+  2025年1月1日時点（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）を加工して作成。
+  本島側を簡略化した Claude 案から線幅・塗り・大きさを調整しました。境界確認や測量には使えません。
+  測量法上の手続きの要否は未確認です。
+</footer>
+</body>
+</html>
