@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>糸満のかたち｜沖縄・糸満アイコン試作</title>
+<style>
+  * { box-sizing: border-box }
+  body {
+    margin: 0 auto; width: min(1120px, 92%); padding: 48px 0 28px;
+    background: #f6f4eb; color: #123c40; font-family: system-ui, sans-serif;
+  }
+  header, footer, h2 { display: flex; align-items: center; justify-content: space-between }
+  header { flex-wrap: wrap; gap: 16px; margin-bottom: 32px }
+  .edition, small, footer, figcaption { font: 12px/1.5 ui-monospace, monospace }
+  .edition { letter-spacing: .16em; font-weight: bold }
+  .edition::before {
+    content: ""; display: inline-block; width: 12px; height: 12px;
+    background: #e35732; border-radius: 50%; margin-right: 10px; vertical-align: -1px;
+  }
+  h1 { font: bold clamp(32px, 5vw, 52px)/1.3 serif; letter-spacing: .09em; margin: 8px 0 0 }
+  p { font-size: 14px; line-height: 1.9; margin: 0 }
+  main { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 26px 28px }
+  article { border-top: 1px solid #91aaa5 }
+  h2 { margin: 12px 0; font-size: 17px; letter-spacing: .05em }
+  small { color: #416560; letter-spacing: .03em }
+  section { display: grid; grid-template-columns: 1fr 1fr; border-radius: 10px; overflow: hidden }
+  .sample {
+    display: grid; grid-template-columns: repeat(3, 1fr) 1.4fr;
+    padding: 16px 6px 12px; background: #fff; color: #436361;
+  }
+  figure { display: grid; grid-template-rows: 64px auto; justify-items: center; align-items: center; gap: 8px; margin: 0 }
+  .dark { background: #103b40; color: #c2dad6 }
+  .dark img { filter: invert(1) }
+  footer { margin-top: 30px; border-top: 1px solid #91aaa5; padding-top: 16px; flex-wrap: wrap; gap: 8px }
+  @media (max-width: 500px) {
+    body { padding-top: 26px }
+    section { grid-template-columns: 1fr }
+    .sample { padding: 10px }
+    figure { gap: 4px }
+  }
+  @media print { body { print-color-adjust: exact } article { break-inside: avoid } }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="edition">OKINAWA &nbsp;/&nbsp; ITOMAN</div>
+    <h1>糸満のかたち</h1>
+  </div>
+  <p>沖縄・糸満を描く、6つの線画。<br>倍率を 100% にして、白地と藍地で見比べてください。</p>
+</header>
+<main>
+  <article>
+    <h2>シーサー<small>01 / shisa</small></h2>
+    <section aria-label="シーサーのサイズ比較">
+      <div class="sample">
+        <figure><img src="shisa.svg" width="16" height="16" alt="白地のシーサー"><figcaption>16px</figcaption></figure>
+        <figure><img src="shisa.svg" width="24" height="24" alt="白地のシーサー"><figcaption>24px</figcaption></figure>
+        <figure><img src="shisa.svg" width="32" height="32" alt="白地のシーサー"><figcaption>32px</figcaption></figure>
+        <figure><img src="shisa.svg" width="64" height="64" alt="白地のシーサー"><figcaption>64px</figcaption></figure>
+      </div>
+      <div class="sample dark">
+        <figure><img src="shisa.svg" width="16" height="16" alt="藍地のシーサー"><figcaption>16px</figcaption></figure>
+        <figure><img src="shisa.svg" width="24" height="24" alt="藍地のシーサー"><figcaption>24px</figcaption></figure>
+        <figure><img src="shisa.svg" width="32" height="32" alt="藍地のシーサー"><figcaption>32px</figcaption></figure>
+        <figure><img src="shisa.svg" width="64" height="64" alt="藍地のシーサー"><figcaption>64px</figcaption></figure>
+      </div>
+    </section>
+  </article>
+  <article>
+    <h2>三線<small>02 / sanshin</small></h2>
+    <section aria-label="三線のサイズ比較">
+      <div class="sample">
+        <figure><img src="sanshin.svg" width="16" height="16" alt="白地の三線"><figcaption>16px</figcaption></figure>
+        <figure><img src="sanshin.svg" width="24" height="24" alt="白地の三線"><figcaption>24px</figcaption></figure>
+        <figure><img src="sanshin.svg" width="32" height="32" alt="白地の三線"><figcaption>32px</figcaption></figure>
+        <figure><img src="sanshin.svg" width="64" height="64" alt="白地の三線"><figcaption>64px</figcaption></figure>
+      </div>
+      <div class="sample dark">
+        <figure><img src="sanshin.svg" width="16" height="16" alt="藍地の三線"><figcaption>16px</figcaption></figure>
+        <figure><img src="sanshin.svg" width="24" height="24" alt="藍地の三線"><figcaption>24px</figcaption></figure>
+        <figure><img src="sanshin.svg" width="32" height="32" alt="藍地の三線"><figcaption>32px</figcaption></figure>
+        <figure><img src="sanshin.svg" width="64" height="64" alt="藍地の三線"><figcaption>64px</figcaption></figure>
+      </div>
+    </section>
+  </article>
+  <article>
+    <h2>ハイビスカス<small>03 / hibiscus</small></h2>
+    <section aria-label="ハイビスカスのサイズ比較">
+      <div class="sample">
+        <figure><img src="hibiscus.svg" width="16" height="16" alt="白地のハイビスカス"><figcaption>16px</figcaption></figure>
+        <figure><img src="hibiscus.svg" width="24" height="24" alt="白地のハイビスカス"><figcaption>24px</figcaption></figure>
+        <figure><img src="hibiscus.svg" width="32" height="32" alt="白地のハイビスカス"><figcaption>32px</figcaption></figure>
+        <figure><img src="hibiscus.svg" width="64" height="64" alt="白地のハイビスカス"><figcaption>64px</figcaption></figure>
+      </div>
+      <div class="sample dark">
+        <figure><img src="hibiscus.svg" width="16" height="16" alt="藍地のハイビスカス"><figcaption>16px</figcaption></figure>
+        <figure><img src="hibiscus.svg" width="24" height="24" alt="藍地のハイビスカス"><figcaption>24px</figcaption></figure>
+        <figure><img src="hibiscus.svg" width="32" height="32" alt="藍地のハイビスカス"><figcaption>32px</figcaption></figure>
+        <figure><img src="hibiscus.svg" width="64" height="64" alt="藍地のハイビスカス"><figcaption>64px</figcaption></figure>
+      </div>
+    </section>
+  </article>
+  <article>
+    <h2>ハーレー舟<small>04 / hare-boat</small></h2>
+    <section aria-label="ハーレー舟のサイズ比較">
+      <div class="sample">
+        <figure><img src="hare-boat.svg" width="16" height="16" alt="白地のハーレー舟"><figcaption>16px</figcaption></figure>
+        <figure><img src="hare-boat.svg" width="24" height="24" alt="白地のハーレー舟"><figcaption>24px</figcaption></figure>
+        <figure><img src="hare-boat.svg" width="32" height="32" alt="白地のハーレー舟"><figcaption>32px</figcaption></figure>
+        <figure><img src="hare-boat.svg" width="64" height="64" alt="白地のハーレー舟"><figcaption>64px</figcaption></figure>
+      </div>
+      <div class="sample dark">
+        <figure><img src="hare-boat.svg" width="16" height="16" alt="藍地のハーレー舟"><figcaption>16px</figcaption></figure>
+        <figure><img src="hare-boat.svg" width="24" height="24" alt="藍地のハーレー舟"><figcaption>24px</figcaption></figure>
+        <figure><img src="hare-boat.svg" width="32" height="32" alt="藍地のハーレー舟"><figcaption>32px</figcaption></figure>
+        <figure><img src="hare-boat.svg" width="64" height="64" alt="藍地のハーレー舟"><figcaption>64px</figcaption></figure>
+      </div>
+    </section>
+  </article>
+  <article>
+    <h2>ミーカガン<small>05 / mikagan</small></h2>
+    <section aria-label="ミーカガンのサイズ比較">
+      <div class="sample">
+        <figure><img src="mikagan.svg" width="16" height="16" alt="白地のミーカガン"><figcaption>16px</figcaption></figure>
+        <figure><img src="mikagan.svg" width="24" height="24" alt="白地のミーカガン"><figcaption>24px</figcaption></figure>
+        <figure><img src="mikagan.svg" width="32" height="32" alt="白地のミーカガン"><figcaption>32px</figcaption></figure>
+        <figure><img src="mikagan.svg" width="64" height="64" alt="白地のミーカガン"><figcaption>64px</figcaption></figure>
+      </div>
+      <div class="sample dark">
+        <figure><img src="mikagan.svg" width="16" height="16" alt="藍地のミーカガン"><figcaption>16px</figcaption></figure>
+        <figure><img src="mikagan.svg" width="24" height="24" alt="藍地のミーカガン"><figcaption>24px</figcaption></figure>
+        <figure><img src="mikagan.svg" width="32" height="32" alt="藍地のミーカガン"><figcaption>32px</figcaption></figure>
+        <figure><img src="mikagan.svg" width="64" height="64" alt="藍地のミーカガン"><figcaption>64px</figcaption></figure>
+      </div>
+    </section>
+  </article>
+  <article>
+    <h2>糸満市の輪郭<small>06 / itoman-outline</small></h2>
+    <section aria-label="糸満市の輪郭のサイズ比較">
+      <div class="sample">
+        <figure><img src="itoman-outline.svg" width="16" height="16" alt="白地の糸満市の輪郭"><figcaption>16px</figcaption></figure>
+        <figure><img src="itoman-outline.svg" width="24" height="24" alt="白地の糸満市の輪郭"><figcaption>24px</figcaption></figure>
+        <figure><img src="itoman-outline.svg" width="32" height="32" alt="白地の糸満市の輪郭"><figcaption>32px</figcaption></figure>
+        <figure><img src="itoman-outline.svg" width="64" height="64" alt="白地の糸満市の輪郭"><figcaption>64px</figcaption></figure>
+      </div>
+      <div class="sample dark">
+        <figure><img src="itoman-outline.svg" width="16" height="16" alt="藍地の糸満市の輪郭"><figcaption>16px</figcaption></figure>
+        <figure><img src="itoman-outline.svg" width="24" height="24" alt="藍地の糸満市の輪郭"><figcaption>24px</figcaption></figure>
+        <figure><img src="itoman-outline.svg" width="32" height="32" alt="藍地の糸満市の輪郭"><figcaption>32px</figcaption></figure>
+        <figure><img src="itoman-outline.svg" width="64" height="64" alt="藍地の糸満市の輪郭"><figcaption>64px</figcaption></figure>
+      </div>
+    </section>
+  </article>
+</main>
+<footer>
+  <span>CODEX &nbsp;/&nbsp; STUDY 01 &nbsp;·&nbsp; 24 × 24</span>
+  <span>市の輪郭は簡略図です。境界の正確性は未確認です。</span>
+</footer>
+</body>
+</html>
