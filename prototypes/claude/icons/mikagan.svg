@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>ミーカガン</title>
+  <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M10.2 14.5 8.73 12.22A4.2 4.2 0 1 0 8.73 16.78ZM5.2 12.25a2.25 2.25 0 0 1 0 4.5a2.25 2.25 0 0 1 0-4.5Z"/>
+  <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M13.8 14.5 15.27 12.22A4.2 4.2 0 1 1 15.27 16.78ZM18.8 12.25a2.25 2.25 0 0 1 0 4.5a2.25 2.25 0 0 1 0-4.5Z"/>
+  <path d="M9.5 14.5h5"/>
+  <circle fill="currentColor" stroke="none" cx="12" cy="14.5" r="1.4"/>
+  <path d="M1.9 13C2.5 7.75 6.5 5.25 12 5.25S21.5 7.75 22.1 13"/>
+</svg>
