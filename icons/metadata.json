@@ -23,7 +23,8 @@
     "nature": "自然",
     "maritime": "海・漁業",
     "geography": "地理",
-    "food": "食文化"
+    "food": "食文化",
+    "architecture": "建築"
   },
   "palette": [
     {
@@ -386,6 +387,152 @@
       ],
       "unverified": [
         "横に広がる枝、垂れ下がる気根、根元で広がる幹を複数の木から抽象化した。樹冠の丸みと気根の本数は図案上の解釈。"
+      ]
+    },
+    {
+      "slug": "akagawara-roof",
+      "name": {
+        "ja": "赤瓦屋根",
+        "en": "Akagawara roof (Okinawan red-tiled roof)"
+      },
+      "category": "architecture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「風土に根ざした家づくりのくふう」6・16・17頁（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/012/304/03_r4fuudo_dai2shou.pdf"
+        },
+        {
+          "title": "沖縄県「伝統的な民家の風景」",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002657/1002666/1002667.html"
+        }
+      ],
+      "unverified": [
+        "写真の寄棟屋根、丸い瓦の列、弓形の漆喰、縁側の柱を整理した。瓦の列数、漆喰の数と並び、柱の数は図案上の省略。屋根の勾配は実物より急にしている。",
+        "特定の建物を描いたものではない。"
+      ]
+    },
+    {
+      "slug": "ishiganto",
+      "name": {
+        "ja": "石敢當",
+        "en": "Ishiganto (warding stone)"
+      },
+      "category": "culture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「伝統的な民家の風景」石敢當",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002657/1002666/1002667.html"
+        },
+        {
+          "title": "沖縄県広報誌「美ら島沖縄」vol.471 11頁",
+          "url": "https://www.pref.okinawa.jp/churahome/471/html/0011.html"
+        }
+      ],
+      "unverified": [
+        "OutlineとSolidは、小さなサイズで読めるように刻字を先頭の「石」1字に省略した。3字がそろうのはColorだけ。",
+        "文字は図案として独自に描いたもので、特定の石敢當の書体や書風を再現していない。石の形と台座は一例。"
+      ]
+    },
+    {
+      "slug": "eisa",
+      "name": {
+        "ja": "エイサー",
+        "en": "Eisa (Okinawan drum dance)"
+      },
+      "category": "culture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "糸満市「旧盆エイサー」",
+          "url": "https://www.city.itoman.lg.jp/site/toretateitorepo/18414.html"
+        },
+        {
+          "title": "沖縄県「沖縄の伝統芸能」",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002688/1002691.html"
+        }
+      ],
+      "unverified": [
+        "平たい太鼓とばちを持ち、片足を上げる姿を写真から整理した。型や振り付けの名称、正しい姿勢かは確認していない。",
+        "Color版の頭巾と衣装の色は図案上の配色で、特定の団体を示す意図はない。同じ配色の団体があるかは確認していない。"
+      ]
+    },
+    {
+      "slug": "itoman-tug-of-war",
+      "name": {
+        "ja": "糸満大綱引き",
+        "en": "Itoman Great Tug-of-War"
+      },
+      "category": "culture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "糸満市「糸満大綱引行事」",
+          "url": "https://www.city.itoman.lg.jp/site/kankou-navi/18324.html"
+        },
+        {
+          "title": "糸満市「No.10 糸満大綱引き」（1960年代の写真）",
+          "url": "https://www.city.itoman.lg.jp/soshiki/31/1269.html"
+        },
+        {
+          "title": "糸満市「与座大綱曳」（カヌチ棒の記述）",
+          "url": "https://www.city.itoman.lg.jp/site/toretateitorepo/31797.html"
+        }
+      ],
+      "unverified": [
+        "綱の先の大きな輪と、雄綱・雌綱を合わせることは糸満大綱引きの資料で確認した。棒（カヌチ棒）を差し込む記述は、市内の与座大綱曳の資料による。輪の通し方と棒の向きは図案上の整理で、現地では確認していない。",
+        "OutlineとSolidは輪を省略し、太い綱と中央の棒で表した。人数、綱の太さ、撚りの向きは実際と異なる。",
+        "衣装の色は南北の組を示す意図のない図案上の配色。組や地区との関係は確認していない。"
+      ]
+    },
+    {
+      "slug": "hakugindo",
+      "name": {
+        "ja": "白銀堂",
+        "en": "Hakugindo"
+      },
+      "category": "architecture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "糸満市「白銀堂」",
+          "url": "https://www.city.itoman.lg.jp/site/kankou-navi/1822.html"
+        },
+        {
+          "title": "糸満市「文化遺産めぐりコース」",
+          "url": "https://www.city.itoman.lg.jp/site/kankou-navi/15661.html"
+        }
+      ],
+      "unverified": [
+        "正面中央が弓なりに持ち上がる赤瓦の屋根、白い柱、背後の岩と木々を写真から整理した。屋根の細部、柱の数、周囲の鳥居や石灯籠は省略した。",
+        "信仰の場であるため、堂内の氏神は描いていない。アイコンとしての利用について、管理者への確認はしていない。",
+        "OutlineとSolidは、形だけでは他の社殿と見分けにくい。名称の併記を推奨。"
       ]
     },
     {

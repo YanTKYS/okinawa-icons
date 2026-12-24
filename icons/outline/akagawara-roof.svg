@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>赤瓦屋根</title>
+  <path d="M5.5 3.5H18.5M7 3.5 1.75 13H22.25L17 3.5"/>
+  <path d="M8.1 6.7Q9.5 8.3 10.9 6.7M13.1 6.7Q14.5 8.3 15.9 6.7M5.6 9.7Q7 11.3 8.4 9.7M10.6 9.7Q12 11.3 13.4 9.7M15.6 9.7Q17 11.3 18.4 9.7"/>
+  <g fill="currentColor" stroke="none"><circle cx="3.7" cy="14.2" r="1.4"/><circle cx="7.85" cy="14.2" r="1.4"/><circle cx="12" cy="14.2" r="1.4"/><circle cx="16.15" cy="14.2" r="1.4"/><circle cx="20.3" cy="14.2" r="1.4"/></g>
+  <path d="M5 17.5V21.25M9.7 17.5V21.25M14.3 17.5V21.25M19 17.5V21.25M3.5 21.25H20.5"/>
+</svg>

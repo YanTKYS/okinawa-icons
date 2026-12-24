@@ -18,6 +18,11 @@
 | 沖縄そば `okinawa-soba` | [収録](icons/outline/okinawa-soba.svg) | [収録](icons/solid/okinawa-soba.svg) | <img src="icons/color/okinawa-soba.svg" width="48" alt="Color"> [収録](icons/color/okinawa-soba.svg) |
 | サーターアンダギー `sata-andagi` | [収録](icons/outline/sata-andagi.svg) | [収録](icons/solid/sata-andagi.svg) | <img src="icons/color/sata-andagi.svg" width="48" alt="Color"> [収録](icons/color/sata-andagi.svg) |
 | ガジュマル `gajumaru` | [収録](icons/outline/gajumaru.svg) | [収録](icons/solid/gajumaru.svg) | <img src="icons/color/gajumaru.svg" width="48" alt="Color"> [収録](icons/color/gajumaru.svg) |
+| 赤瓦屋根 `akagawara-roof` | [収録](icons/outline/akagawara-roof.svg) | [収録](icons/solid/akagawara-roof.svg) | <img src="icons/color/akagawara-roof.svg" width="48" alt="Color"> [収録](icons/color/akagawara-roof.svg) |
+| 石敢當 `ishiganto` | [収録](icons/outline/ishiganto.svg) | [収録](icons/solid/ishiganto.svg) | <img src="icons/color/ishiganto.svg" width="48" alt="Color"> [収録](icons/color/ishiganto.svg) |
+| エイサー `eisa` | [収録](icons/outline/eisa.svg) | [収録](icons/solid/eisa.svg) | <img src="icons/color/eisa.svg" width="48" alt="Color"> [収録](icons/color/eisa.svg) |
+| 糸満大綱引き `itoman-tug-of-war` | [収録](icons/outline/itoman-tug-of-war.svg) | [収録](icons/solid/itoman-tug-of-war.svg) | <img src="icons/color/itoman-tug-of-war.svg" width="48" alt="Color"> [収録](icons/color/itoman-tug-of-war.svg) |
+| 白銀堂 `hakugindo` | [収録](icons/outline/hakugindo.svg) | [収録](icons/solid/hakugindo.svg) | <img src="icons/color/hakugindo.svg" width="48" alt="Color"> [収録](icons/color/hakugindo.svg) |
 | 糸満市の輪郭 `itoman-outline` | 保留 | 保留 | 保留 |
 
 糸満市の輪郭は、地理データの手続きを確認できていないため保留しています（[理由](docs/licensing.md#2-糸満市の輪郭保留)）。題材ごとの参考資料と未確認事項は [metadata.json](icons/metadata.json) にあります。

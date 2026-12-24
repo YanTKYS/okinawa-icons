@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>白銀堂</title>
+  <path fill="#3E8E4E" d="M3 41V17C1.5 11 5 7.5 9 8 10.5 3.5 16 2 20 4.5 24 1.5 30 2.5 32 6 37 4 42.5 7.5 42 12.5 46 15 47 20 45 24V41Z"/>
+  <path fill="#647383" d="M3 41V23C5 17 8 15 12 16H36C41 17 44 21 45 27V41Z"/>
+  <path fill="#7D4926" d="M8 25H40V41H8Z"/>
+  <path fill="#FBF3E3" d="M8 25H40V29H8Z"/>
+  <path fill="#FBF3E3" d="M9.5 27H14V41H9.5ZM34 27H38.5V41H34Z"/>
+  <path stroke="#C98A1B" stroke-width="1.1" stroke-linecap="round" d="M14 31Q17 34.5 20.5 31.3 24 35 27.5 31.3 31 34.5 34 31"/>
+  <path fill="#C9552F" d="M3 24C9 23 12.5 18.5 14 12.5H19L24 7 29 12.5H34C35.5 18.5 39 23 45 24V26.5H36C31 26.5 30.5 20 24 20S17 26.5 12 26.5H3Z"/>
+  <path stroke="#9E3B22" stroke-width="1.1" stroke-linecap="round" d="M16.5 14.5 11 24M20 14.5 16 22M24 14V18M28 14.5 32 22M31.5 14.5 37 24"/>
+  <path fill="#FBF3E3" d="M21 12.5 24 9.3 27 12.5Z"/>
+  <path stroke="#FBF3E3" stroke-width="1.7" stroke-linecap="round" d="M4 26.5H12C17 26.5 17.5 21 24 21S31 26.5 36 26.5H44"/>
+  <path fill="#647383" d="M4 40.5H44V45H4Z"/>
+</svg>

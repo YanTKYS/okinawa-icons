@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>エイサー</title>
+  <path stroke="#DD3C41" stroke-width="3" stroke-linecap="round" d="M9.5 14 14.5 4.5"/>
+  <path stroke="#FBF3E3" stroke-width="1.3" d="M11.6 6.7 14.8 8.4M10 9.8 13.2 11.5"/>
+  <path fill="#3F6FA3" d="M18 9.5C15.5 10 14.8 12 14.5 14 15.7 14.5 17.5 14 18.7 13Z"/>
+  <path stroke="#C08050" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M19 20.5 12 21.5 9.3 14.5"/>
+  <path fill="#647383" d="M16.5 27H27.5L33 27.5C35.5 28 36 30 35.5 32L34 38H28.5L28.8 34.5 24 34.5 22.5 39 20 43.5H14L16 37C15 33.5 15.5 30 16.5 27Z"/>
+  <path stroke="#FBF3E3" stroke-width="1.2" d="M30 34 29.9 38M32.3 34 31.9 38M17.8 38 15.9 43.5M20.3 38.5 18.2 43.5"/>
+  <path fill="#C08050" d="M28.3 38H34.2L36.5 39.7V41.5H28.2ZM13.9 43.5H20L22.5 44.8V46.5H13.5Z"/>
+  <path fill="#C9552F" d="M17.5 18.5C19.5 17 26.5 17 28.5 18.5L28 29H17Z"/>
+  <path fill="#FBF3E3" d="M21 17.5H25L23 22.5Z"/>
+  <path fill="#F0B23A" d="M17.2 24.5H28.2L28 28H17Z"/>
+  <path fill="#F0B23A" d="M18 27H21.5L20.5 34H16.5Z"/>
+  <circle fill="#C08050" cx="23" cy="12.5" r="4.7"/>
+  <path fill="#3F6FA3" d="M17.6 12.5C16.8 7.5 19.3 4.7 23 4.7S29.2 7.5 28.4 12.5C25 11 21 11 17.6 12.5Z"/>
+  <path stroke="#FBF3E3" stroke-width=".9" stroke-linecap="round" d="M19 9Q23 7 27 9"/>
+  <ellipse transform="rotate(-15 35.5 13)" fill="#C9552F" cx="35.5" cy="13" rx="6.8" ry="7.5"/>
+  <ellipse transform="rotate(-15 37 12.5)" fill="#647383" cx="37" cy="12.5" rx="6.8" ry="7.5"/>
+  <ellipse transform="rotate(-15 37 12.5)" fill="#F0B23A" cx="37" cy="12.5" rx="4.2" ry="4.9"/>
+  <g fill="#FBF3E3"><circle cx="42.31" cy="11.08" r=".7"/><circle cx="41.89" cy="15.73" r=".7"/><circle cx="38.6" cy="18.49" r=".7"/><circle cx="34.38" cy="17.74" r=".7"/><circle cx="31.69" cy="13.92" r=".7"/><circle cx="32.11" cy="9.27" r=".7"/><circle cx="35.4" cy="6.51" r=".7"/><circle cx="39.62" cy="7.26" r=".7"/></g>
+  <path stroke="#C08050" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M27 20.5 32.5 24 35.5 19.5"/>
+</svg>
