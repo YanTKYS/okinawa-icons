@@ -1,4 +1,5 @@
 // tools/build_gallery.py が生成するファイル。直接編集しない。
+// svg の内容は CC0 1.0(attribution がある題材を除く)、そのほかは MIT。詳しくは license.html
 window.ICON_DATA = {
  "styles": {
   "outline": 24,

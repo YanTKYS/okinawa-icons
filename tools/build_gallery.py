@@ -41,6 +41,7 @@ def build():
     body = json.dumps(data, ensure_ascii=False, indent=1)
     body = body.replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
     return ("// tools/build_gallery.py が生成するファイル。直接編集しない。\n"
+            "// svg の内容は CC0 1.0(attribution がある題材を除く)、そのほかは MIT。詳しくは license.html\n"
             f"window.ICON_DATA = {body};\n").encode("utf-8"), icons
 
 

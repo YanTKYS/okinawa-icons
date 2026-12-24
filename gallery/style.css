@@ -141,6 +141,16 @@ textarea { display: block; width: 100%; margin: 8px 0; padding: 10px; border: 1p
 #d-notes h3 { margin-top: 10px; font-size: 15px; }
 #d-notes ul { padding-left: 1.3em; list-style: disc; font-size: 15px; }
 
+/* 利用条件のページ */
+.doc { max-width: 760px; padding-block: 24px 64px; }
+.doc h1 { margin: 12px 0 8px; }
+.doc h2 { margin: 30px 0 6px; font-size: 20px; }
+.doc p + p { margin-top: 8px; }
+.doc ul { padding-left: 1.3em; list-style: disc; }
+.doc details { margin-top: 8px; }
+.doc summary { min-height: 40px; line-height: 40px; }
+.doc pre { margin: 0; padding: 14px; overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; font: 13px/1.55 ui-monospace, Consolas, Menlo, monospace; }
+
 @media (max-width: 820px) {
   /* 表示設定は畳み、開いたときだけ次の段に出す */
   .view summary { display: list-item; padding: 6px 0; }

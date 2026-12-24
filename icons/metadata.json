@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
   "license": {
-    "status": "undecided",
-    "note": "正式なライセンスは未決定。検討内容は docs/licensing.md を参照。"
+    "status": "decided",
+    "note": "対象によって条件が異なる。適用範囲と例外は LICENSE.md を参照。",
+    "icons": {
+      "spdx": "CC0-1.0",
+      "scope": "status が included の題材の SVG と、そこから作る PNG。attribution がある題材を除く。"
+    },
+    "metadata": {
+      "spdx": "MIT",
+      "copyright": "Copyright (c) 2026 YanTKYS",
+      "scope": "このファイルのうちオリジナルの部分。references の先にある資料や、第三者のデータを除く。"
+    }
   },
   "styles": {
     "outline": {
