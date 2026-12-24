@@ -106,13 +106,17 @@ h2 { font-size: 24px; line-height: 1.4; }
 .sizes figcaption { font-size: 12px; color: var(--cap); }
 .export { margin-top: 8px; }
 .export label { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; min-height: 38px; }
-.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
-.actions code { color: var(--sub); overflow-wrap: anywhere; }
+.get { display: grid; grid-template-columns: 3.2em 1fr; margin-top: 12px; border-top: 1px solid var(--line); padding-top: 12px; }
+.get h3 { margin: 0; }
+.get p { font-size: 14px; }
+.get code { display: block; margin-top: 6px; font-size: 13px; color: var(--sub); overflow-wrap: anywhere; }
+.actions { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; margin-top: 8px; }
+.actions .seg span { padding: 0 12px; }
 .primary { min-height: 44px; padding: 0 20px; background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
 .primary:hover { background: #0a4d5c; color: #fff; }
-.msg { min-height: 1.7em; margin-top: 8px; font-weight: 600; }
+.msg:not(:empty) { margin-top: 6px; font-weight: 600; }
 .msg.fail { color: #a32020; }
-.d-license { font-size: 14px; color: var(--sub); overflow-wrap: anywhere; }
+.d-license { margin-top: 12px; font-size: 14px; color: var(--sub); overflow-wrap: anywhere; }
 dialog details { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
 textarea { display: block; width: 100%; margin: 8px 0; padding: 10px; border: 1px solid #7d8f99; border-radius: 6px; font: 13px/1.5 ui-monospace, Consolas, Menlo, monospace; resize: vertical; }
 h3 { margin-top: 10px; font-size: 15px; }
@@ -132,4 +136,5 @@ a { color: var(--accent); overflow-wrap: anywhere; }
   .pick span { font-size: 14px; }
   .sizes div { padding: 12px; gap: 10px 14px; }
   .sizes figure:last-child { display: none; }
+  .get { grid-template-columns: 1fr; gap: 2px; }
 }
