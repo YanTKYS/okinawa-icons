@@ -92,21 +92,48 @@
 
   <fieldset class="export" id="d-export">
     <legend>書き出す色</legend>
-    <label><input type="radio" name="export" value="original" checked> 原本のまま（文字色に追従）</label>
+    <label><input type="radio" name="export" value="original" checked> 原本のまま</label>
     <label><input type="radio" name="export" value="custom"> 指定した色に固定 <input type="color" id="d-ink" aria-label="固定する色" value="#1b2a33"> <code id="d-ink-out"></code></label>
   </fieldset>
 
-  <div class="actions">
-    <button type="button" class="primary" id="d-copy">SVGをコピー</button>
-    <button type="button" class="primary" id="d-save">SVGをダウンロード</button>
-    <code id="d-file"></code>
-  </div>
-  <p id="d-msg" class="msg" role="status"></p>
+  <section class="get" aria-labelledby="get-svg">
+    <h3 id="get-svg">SVG</h3>
+    <div>
+      <p>拡大しても粗くなりません。Webや、後から編集する用途に。<span id="d-svg-color"></span></p>
+      <div class="actions">
+        <button type="button" class="primary" id="d-copy">SVGをコピー</button>
+        <button type="button" class="primary" id="d-save">SVGをダウンロード</button>
+      </div>
+      <code id="d-file"></code>
+      <p id="d-svg-msg" class="msg" role="status"></p>
+    </div>
+  </section>
+
+  <section class="get" aria-labelledby="get-png">
+    <h3 id="get-png">PNG</h3>
+    <div id="d-png-on">
+      <p>背景が透明な画像です。文書や資料に貼る用途に。<span id="d-png-color"></span></p>
+      <div class="actions">
+        <fieldset class="seg" id="d-png-size">
+          <legend>大きさ</legend>
+          <label><input type="radio" name="png-size" value="64"><span>64px</span></label>
+          <label><input type="radio" name="png-size" value="128"><span>128px</span></label>
+          <label><input type="radio" name="png-size" value="256" checked><span>256px</span></label>
+          <label><input type="radio" name="png-size" value="512"><span>512px</span></label>
+        </fieldset>
+        <button type="button" class="primary" id="d-png">PNGをダウンロード</button>
+      </div>
+      <code id="d-png-file"></code>
+      <p id="d-png-msg" class="msg" role="status"></p>
+    </div>
+    <p id="d-png-off" hidden>この素材は出典の表示が必要です。PNGにすると、SVGの中に書かれた出典が失われるため、PNGでは取得できません。上のSVGを使ってください。</p>
+  </section>
   <p class="d-license">開発検証用です。再利用の許諾は示していません。</p>
   <p class="d-license" id="d-attr" hidden></p>
 
   <details id="d-source">
     <summary>SVGのソース</summary>
+    <p id="d-code-msg" class="msg" role="status"></p>
     <textarea id="d-code" readonly rows="8" spellcheck="false" aria-label="SVGのソース"></textarea>
     <button type="button" id="d-select">ソースをすべて選択</button>
   </details>
