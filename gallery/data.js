@@ -518,6 +518,124 @@ window.ICON_DATA = {
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>サバニ</title>\n  <path d=\"M1 15.5 Q11 18 23 13.5 Q21 18 17 19 H4Z\"/>\n  <path d=\"M6.5 14 L9.5 1 L11.8 1.5 L9 14.5Z M13.3 3 L20 4.7 L19.7 7.5 L12.4 7Z M12 8.8 L19.5 9.4 L20 12.8 L11 13.6Z\"/>\n  <path d=\"M2 21 Q5 19.5 8 20.6 T15 20.6 T22 20.6 V22.3 Q18 21.4 15 22.3 T8 22.3 T2 22.6Z\"/>\n</svg>\n",
     "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>サバニ</title>\n  <path fill=\"#B06E38\" d=\"M18 34 L24 2 L27 2.5 L21 34Z\"/>\n  <path fill=\"#C08050\" d=\"M26 5 L38 9 Q36 16 37 24 L22 26Z\"/>\n  <path fill=\"#FBF3E3\" d=\"M27 7 L36 10 L35.3 14 L25.8 13Z M25.5 15 L35.2 16 L35 18.5 L24.8 18.8Z M24.5 20.8 L35 20.5 L35.1 22.5 L24 24Z\"/>\n  <path fill=\"#B06E38\" d=\"M2 30 Q23 35 46 26 Q43 34 35 37 L8 38Z\"/>\n  <path fill=\"#7D4926\" d=\"M7 33 Q23 36 41 30 Q31 36 10 36Z\"/>\n  <path fill=\"#C08050\" d=\"M6 34 L12 22 L14 23 L9 35Z\"/>\n  <path fill=\"#17899B\" d=\"M3 41 Q9 38 16 40.5 T30 40.5 T45 40.5 V44 Q37 42 30 44.5 T16 44.5 T3 45Z\"/>\n  <path stroke=\"#BFE0E6\" stroke-width=\"1.2\" stroke-linecap=\"round\" d=\"M7 42 Q10 41 14 42 M20 43 Q23 44 27 43 M33 42 Q36 41 40 42\"/>\n</svg>\n"
    }
+  },
+  {
+   "slug": "beni-imo",
+   "name": {
+    "ja": "紅いも",
+    "en": "Okinawan purple sweet potato"
+   },
+   "category": "food",
+   "references": [
+    {
+     "title": "沖縄県「沖縄の農林水産業」令和8年3月、27頁 かんしょ（PDF）",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/039/512/3.okinawakennnonougyou19-30syuuseibann.pdf"
+    }
+   ],
+   "unverified": [
+    "県育成品種の断面写真を参考に、紫の果肉を明るい縁で皮と分けた。塊根の形と皮の色は簡略化し、品種は特定していない。単色では一般のさつまいもと区別しにくいため名称の併記を推奨。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>紅いも</title>\n  <path d=\"M10 17 Q5 18 2 20 C4 17 2 15 5 11 C7 7 11 7 15 4 Q20 1 22 3 Q21 5 21 9 M7 13 L8 12 M13 8 L14 7\"/>\n  <ellipse cx=\"16.5\" cy=\"15.5\" rx=\"5.5\" ry=\"6\" transform=\"rotate(32 16.5 15.5)\"/>\n  <path d=\"M14 17 Q13 14 16 13\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>紅いも</title>\n  <path fill-rule=\"evenodd\" d=\"M1 21 C5 16 0 13 10 8 Q13 6 16 3 Q20 0 23 2 L22 9 Q13 3 9 16 Q5 17 1 21Z\n    M5 14 L7 11 L8.5 12 L6.5 15Z M12 7 L14 5.5 L14.8 6.5 L13 8Z\"/>\n  <path fill-rule=\"evenodd\" transform=\"rotate(32 16.5 15.5)\" d=\"M22.5 15.5 a6 7 0 1 1-12 0 a6 7 0 1 1 12 0 M20 15.5 a3.5 4.5 0 1 1-7 0 a3.5 4.5 0 1 1 7 0\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>紅いも</title>\n  <path fill=\"#DD3C41\" d=\"M3 39 C7 31 2 24 14 17 C24 11 32 3 46 4 C40 9 48 19 33 27 C17 37 13 34 3 39Z\"/>\n  <path fill=\"#B02A33\" d=\"M7 33 C10 19 22 21 33 9 Q38 5 42 5 C29 10 31 25 13 30Z\"/>\n  <path stroke=\"#7D4926\" stroke-width=\"2.4\" stroke-linecap=\"round\" d=\"M12 26 L15 23 M22 20 L24 18 M33 11 L35 10\"/>\n  <g transform=\"rotate(32 33 31)\">\n    <ellipse fill=\"#DD3C41\" cx=\"32\" cy=\"31\" rx=\"12.5\" ry=\"14\"/>\n    <ellipse fill=\"#FBF3E3\" cx=\"33\" cy=\"31\" rx=\"11\" ry=\"12.5\"/>\n    <ellipse fill=\"#995098\" cx=\"33\" cy=\"31\" rx=\"10\" ry=\"11.5\"/>\n    <path fill=\"#FBF3E3\" d=\"M27 31 Q27 23 34 23 Q29 25 27 31 M39 31 Q40 38 33 39 Q37 37 39 31\"/>\n  </g>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "umi-budo",
+   "name": {
+    "ja": "海ぶどう",
+    "en": "Sea grapes"
+   },
+   "category": "food",
+   "references": [
+    {
+     "title": "沖縄県「沖縄の農林水産業」令和8年3月、53頁 海ブドウ養殖（PDF）",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/039/512/5_okinawakennnosuisanngou52-58.pdf"
+    }
+   ],
+   "unverified": [
+    "養殖の写真で緑色の細い房が集まる様子を確認した。枝分かれした茎に沿う粒は拡大し、数を減らした。小枝の付き方や粒の間隔は写真から正確に読み取れない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>海ぶどう</title>\n  <path d=\"M2 22 Q11 21 12 7 M8 20 Q14 21 18.5 16 M6 21 L5.5 15.5 M4.8 11.6 L6.2 12.5 M10.5 7 L12 8 M16.3 6.8 L16.7 6.3 M17.2 15.2 L18.5 16 L20 13.6 M5 16 L5.7 15.2 M12 10 L13.5 9 M12 7 L12.5 5.1\"/>\n  <circle cx=\"4\" cy=\"10\" r=\"1.75\"/>\n  <circle cx=\"7\" cy=\"14\" r=\"1.75\"/>\n  <circle cx=\"3.6\" cy=\"17\" r=\"1.75\"/>\n  <circle cx=\"9\" cy=\"6\" r=\"1.75\"/>\n  <circle cx=\"13\" cy=\"3.5\" r=\"1.75\"/>\n  <circle cx=\"15\" cy=\"8\" r=\"1.75\"/>\n  <circle cx=\"18\" cy=\"5\" r=\"1.75\"/>\n  <circle cx=\"16\" cy=\"14\" r=\"1.75\"/>\n  <circle cx=\"20.5\" cy=\"12\" r=\"1.75\"/>\n  <circle cx=\"20\" cy=\"17\" r=\"1.75\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>海ぶどう</title>\n  <path d=\"M1.2 21 Q9 20 11 7 L13.5 4 L16 6 L13 9 Q12 15 10 18 Q15 18 18 14 L20 16 Q15 22 8 21 L2 23Z M5 21 L4 12 L6 12 L7.5 20Z\"/>\n  <circle cx=\"4\" cy=\"10\" r=\"2.4\"/>\n  <circle cx=\"7\" cy=\"14\" r=\"2.4\"/>\n  <circle cx=\"3.6\" cy=\"17\" r=\"2.4\"/>\n  <circle cx=\"9\" cy=\"6\" r=\"2.4\"/>\n  <circle cx=\"13\" cy=\"3.5\" r=\"2.4\"/>\n  <circle cx=\"15\" cy=\"8\" r=\"2.4\"/>\n  <circle cx=\"18\" cy=\"5\" r=\"2.4\"/>\n  <circle cx=\"16\" cy=\"14\" r=\"2.4\"/>\n  <circle cx=\"20.5\" cy=\"12\" r=\"2.4\"/>\n  <circle cx=\"20\" cy=\"17\" r=\"2.4\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>海ぶどう</title>\n  <path d=\"M4 44 Q20 42 24 12 M16 40 Q30 42 38 25 M12 42 L9 22 M24 21 L34 10\" stroke=\"#3E8E4E\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <g transform=\"translate(8 20)\">\n    <circle fill=\"#3E8E4E\" r=\"4.4\"/>\n    <path fill=\"#2C6B3A\" d=\"M-3 1 Q0 4 3 -1 Q3 5 -3 1Z\"/>\n    <circle fill=\"#FBF3E3\" cx=\"-1.3\" cy=\"-1.6\" r=\"1\"/>\n  </g>\n  <g transform=\"translate(14 27)\">\n    <circle fill=\"#3E8E4E\" r=\"4.4\"/>\n    <path fill=\"#2C6B3A\" d=\"M-3 1 Q0 4 3 -1 Q3 5 -3 1Z\"/>\n    <circle fill=\"#FBF3E3\" cx=\"-1.3\" cy=\"-1.6\" r=\"1\"/>\n  </g>\n  <g transform=\"translate(7 34)\">\n    <circle fill=\"#3E8E4E\" r=\"4.4\"/>\n    <path fill=\"#2C6B3A\" d=\"M-3 1 Q0 4 3 -1 Q3 5 -3 1Z\"/>\n    <circle fill=\"#FBF3E3\" cx=\"-1.3\" cy=\"-1.6\" r=\"1\"/>\n  </g>\n  <g transform=\"translate(19 21)\">\n    <circle fill=\"#3E8E4E\" r=\"4.4\"/>\n    <path fill=\"#2C6B3A\" d=\"M-3 1 Q0 4 3 -1 Q3 5 -3 1Z\"/>\n    <circle fill=\"#FBF3E3\" cx=\"-1.3\" cy=\"-1.6\" r=\"1\"/>\n  </g>\n  <g transform=\"translate(18 12)\">\n    <circle fill=\"#3E8E4E\" r=\"4.4\"/>\n    <path fill=\"#2C6B3A\" d=\"M-3 1 Q0 4 3 -1 Q3 5 -3 1Z\"/>\n    <circle fill=\"#FBF3E3\" cx=\"-1.3\" cy=\"-1.6\" r=\"1\"/>\n  </g>\n  <g transform=\"translate(26 7)\">\n    <circle fill=\"#3E8E4E\" r=\"4.4\"/>\n    <path fill=\"#2C6B3A\" d=\"M-3 1 Q0 4 3 -1 Q3 5 -3 1Z\"/>\n    <circle fill=\"#FBF3E3\" cx=\"-1.3\" cy=\"-1.6\" r=\"1\"/>\n  </g>\n  <g transform=\"translate(30 16)\">\n    <circle fill=\"#3E8E4E\" r=\"4.4\"/>\n    <path fill=\"#2C6B3A\" d=\"M-3 1 Q0 4 3 -1 Q3 5 -3 1Z\"/>\n    <circle fill=\"#FBF3E3\" cx=\"-1.3\" cy=\"-1.6\" r=\"1\"/>\n  </g>\n  <g transform=\"translate(36 10)\">\n    <circle fill=\"#3E8E4E\" r=\"4.4\"/>\n    <path fill=\"#2C6B3A\" d=\"M-3 1 Q0 4 3 -1 Q3 5 -3 1Z\"/>\n    <circle fill=\"#FBF3E3\" cx=\"-1.3\" cy=\"-1.6\" r=\"1\"/>\n  </g>\n  <g transform=\"translate(31 29)\">\n    <circle fill=\"#3E8E4E\" r=\"4.4\"/>\n    <path fill=\"#2C6B3A\" d=\"M-3 1 Q0 4 3 -1 Q3 5 -3 1Z\"/>\n    <circle fill=\"#FBF3E3\" cx=\"-1.3\" cy=\"-1.6\" r=\"1\"/>\n  </g>\n  <g transform=\"translate(40 23)\">\n    <circle fill=\"#3E8E4E\" r=\"4.4\"/>\n    <path fill=\"#2C6B3A\" d=\"M-3 1 Q0 4 3 -1 Q3 5 -3 1Z\"/>\n    <circle fill=\"#FBF3E3\" cx=\"-1.3\" cy=\"-1.6\" r=\"1\"/>\n  </g>\n  <g transform=\"translate(40 33)\">\n    <circle fill=\"#3E8E4E\" r=\"4.4\"/>\n    <path fill=\"#2C6B3A\" d=\"M-3 1 Q0 4 3 -1 Q3 5 -3 1Z\"/>\n    <circle fill=\"#FBF3E3\" cx=\"-1.3\" cy=\"-1.6\" r=\"1\"/>\n  </g>\n  <g transform=\"translate(25 36)\">\n    <circle fill=\"#3E8E4E\" r=\"4.4\"/>\n    <path fill=\"#2C6B3A\" d=\"M-3 1 Q0 4 3 -1 Q3 5 -3 1Z\"/>\n    <circle fill=\"#FBF3E3\" cx=\"-1.3\" cy=\"-1.6\" r=\"1\"/>\n  </g>\n  <g transform=\"translate(16 36)\">\n    <circle fill=\"#3E8E4E\" r=\"4.4\"/>\n    <path fill=\"#2C6B3A\" d=\"M-3 1 Q0 4 3 -1 Q3 5 -3 1Z\"/>\n    <circle fill=\"#FBF3E3\" cx=\"-1.3\" cy=\"-1.6\" r=\"1\"/>\n  </g>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "awamori",
+   "name": {
+    "ja": "泡盛",
+    "en": "Awamori"
+   },
+   "category": "food",
+   "references": [
+    {
+     "title": "国土交通省「沖縄の宝、古酒」仕次ぎの解説",
+     "url": "https://www.mlit.go.jp/tagengo-db/R1-01308.html"
+    },
+    {
+     "title": "沖縄県「沖縄の伝統工芸」焼物の写真",
+     "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002688/1002692.html"
+    }
+   ],
+   "unverified": [
+    "仕次ぎに使う貯蔵用の甕に、飲用を表す盃を添えた。器の丸みは県の焼物の写真を参考にした。写真の器の用途は未確認。蓋や口の形、釉薬の色は図案上の解釈で、特定の銘柄や窯元を示さない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>泡盛</title>\n  <path d=\"M6 3 Q10 1 14 3 V6 H6Z M7 6 C0 9 1 17 6 21 H13 M13 6 Q18 8 18 13 M4 9 Q9 12 16 9 M7 13 L6 16\"/>\n  <path d=\"M14 15 H22 Q22 20 18 20 Q14 20 14 15Z M16 22 H20\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>泡盛</title>\n  <path d=\"M5 5 V3 Q10 0 15 3 V5Z M6 6.5 H14 L17 9 Q10 11 3 9Z\"/>\n  <path fill-rule=\"evenodd\" d=\"M2 11 Q10 13 18 11 L18.4 13 H12 Q11 18 14 22 H5 Q0 17 2 11Z M5 13 L7 13.5 L6.5 17 H4.5Z\"/>\n  <path d=\"M14 15 H23 Q23 19 20 20 L21 22 H16 L17 20 Q14 19 14 15Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>泡盛</title>\n  <path fill=\"#B06E38\" d=\"M14 11 H26 C39 17 39 31 28 43 H12 C1 31 1 17 14 11Z\"/>\n  <path fill=\"#7D4926\" d=\"M10 35 Q31 42 31 19 Q38 28 26 41 H14Z\"/>\n  <path fill=\"#C08050\" d=\"M10 12 V6 Q20 1 30 6 V12Z\"/>\n  <path fill=\"#7D4926\" d=\"M14 10 H26 V13 H14Z\"/>\n  <path fill=\"#F0B23A\" d=\"M9 16 Q20 19 31 16 L33 19 Q20 22 7 19Z\"/>\n  <path fill=\"#FBF3E3\" d=\"M9 23 L13 24 Q11 26 11 32 Q8 28 9 23Z\"/>\n  <path fill=\"#3F6FA3\" d=\"M26 29 Q36 25 46 29 Q46 37 40 40 L42 44 H30 L32 40 Q26 37 26 29Z\"/>\n  <ellipse fill=\"#FBF3E3\" cx=\"36\" cy=\"30\" rx=\"8\" ry=\"1.7\"/>\n  <path fill=\"#BFE0E6\" d=\"M29 33 Q36 36 43 33 Q36 43 29 33Z\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "bingata",
+   "name": {
+    "ja": "紅型",
+    "en": "Bingata dyed textile"
+   },
+   "category": "culture",
+   "references": [
+    {
+     "title": "沖縄県「沖縄の伝統工芸」染織物の紅型の写真",
+     "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002688/1002692.html"
+    }
+   ],
+   "unverified": [
+    "鮮やかな地色、白い境界、花の内側の濃淡を参考に、波打つ布に一輪の花と葉を独自に配置した。特定の文様名や染色工程は確認していない。単色ではほかの花柄の布とも読めるため名称の併記を推奨。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>紅型</title>\n  <path d=\"M3 3 C10 6 14 0 21 3 V21 C14 18 10 24 3 21Z M3 17 Q5 17 7 21 M16 3 Q17 6 21 7 M13 17 Q18 18 21 13\"/>\n  <path d=\"M9 9 C7 5 14 4 13 9 C18 7 18 14 14 13 C17 17 11 19 11 15 C9 20 4 15 8 13 C3 13 5 7 9 9Z\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"11\" cy=\"11.5\" r=\"1.3\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>紅型</title>\n  <path fill-rule=\"evenodd\" d=\"M2 2 C9 5 15 -0.5 22 2 V22 C15 19 9 24.5 2 22Z\n    M9 9 C7 5 14 4 13 9 C18 7 18 14 14 13 C17 17 11 19 11 15 C9 20 4 15 8 13 C3 13 5 7 9 9Z M15 4 Q20 3 20 8 Q17 8 15 4Z M14 19 Q15 15 20 14 Q19 19 14 19Z M4 16 Q8 18 8 20 Q4 21 4 16Z\"/>\n  <circle cx=\"11\" cy=\"11.5\" r=\"1.6\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>紅型</title>\n  <path fill=\"#3F6FA3\" d=\"M4 4 C18 10 30 -1 44 4 V44 C30 38 18 49 4 44Z\"/>\n  <path fill=\"#F0B23A\" d=\"M6 6 C18 12 31 1 42 6 V41 C30 36 18 47 6 42Z\"/>\n  <g stroke=\"#FBF3E3\" stroke-width=\"1.6\" stroke-linejoin=\"round\">\n    <path fill=\"#17899B\" d=\"M26 37 Q36 38 42 25 Q31 25 26 37Z M29 7 Q33 17 41 15 Q39 7 29 7Z M7 32 Q16 33 17 42 Q8 41 7 32Z\"/>\n    <path fill=\"#DD3C41\" d=\"M18 18 C14 9 28 7 26 17 C35 12 37 28 28 26 C35 33 22 39 22 30 C18 40 8 30 16 26 C6 27 9 13 18 18Z\"/>\n  </g>\n  <path fill=\"#B02A33\" d=\"M22 14 L24 21 L31 20 L25 24 L27 30 L22 26 L17 31 L19 24 L13 21 L20 21Z\"/>\n  <circle fill=\"#FBF3E3\" cx=\"22\" cy=\"23\" r=\"3.5\"/>\n  <circle fill=\"#3F6FA3\" cx=\"22\" cy=\"23\" r=\"2\"/>\n  <path d=\"M27 36 L37 29 M31 9 L37 13 M10 35 L15 40\" stroke=\"#3F6FA3\" stroke-width=\"1.5\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "ryukyu-stone-wall",
+   "name": {
+    "ja": "石垣（琉球石灰岩）",
+    "en": "Ryukyu limestone wall"
+   },
+   "category": "architecture",
+   "references": [
+    {
+     "title": "国土交通省「正門」識名園の琉球石灰岩の壁",
+     "url": "https://www.mlit.go.jp/tagengo-db/R1-00866.html"
+    },
+    {
+     "title": "国土交通省「外郭（大隅城壁の古写真）」沖縄の城壁の石材と積み方の比較",
+     "url": "https://www.mlit.go.jp/tagengo-db/R1-00837.html"
+    }
+   ],
+   "unverified": [
+    "琉球石灰岩を加工した壁の例と、石を多角形に整えて組み合わせる解説を参照した。大隅郭の石材は古期石灰岩。石の組み方や表面のくぼみ、色は図案上の表現で、特定の史跡や工法は示さない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>石垣（琉球石灰岩）</title>\n  <path d=\"M2 20 L4 6 L10 5 L16 3 L20 4 L22 20Z M3.5 10 L8 12 L13 9 L10 5 M13 9 L17 11 L20.5 8 M8 12 L6 16 L9 20 M6 16 H3 M17 11 L16 15 L13 17 L12 20 M16 15 L22 17\"/>\n  <path d=\"M10 14 h.2 M16 7 h.2\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>石垣（琉球石灰岩）</title>\n  <path d=\"M3 6 L9 4.7 L11.5 8.5 L7.5 11 L2.5 9Z M11 4 L16 2 L21 3 L21.5 7 L17 10 L13.5 8Z\n    M2.4 11 L6.5 12.5 L5 15 H1.8Z M8.5 12.5 L13 10 L16 11.5 L15 14.5 L11 17 L10 21 L7 16Z\n    M18 11.5 L21.5 9 L22.4 16 L17 14.5Z M1.5 17 H5.5 L8 21 H1Z M13 18 L16 16 L22.5 18 L23 21 H12Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>石垣（琉球石灰岩）</title>\n  <path fill=\"#647383\" d=\"M3 42 L6 11 L18 9 L32 5 L42 6 L45 42Z\"/>\n  <path fill=\"#FBF3E3\" d=\"M8 13 L18 11 L23 18 L15 23 L7 20Z M21 11 L32 7 L40 8 L41 15 L34 21 L26 17Z\n    M7 23 L13 25 L10 31 H6Z M18 24 L25 20 L32 23 L30 29 L23 34 L21 40 L14 32Z\n    M35 23 L41 18 L43 32 L33 29Z M6 34 H12 L17 40 H5Z M26 36 L32 32 L43 35 V40 H25Z\"/>\n  <path fill=\"#C08050\" d=\"M8 17 L15 20 L21 17 L22 18 L15 22 L8 19Z M16 31 L23 31 L30 27 L29 29 L22 34 L20 37Z M34 28 L42 26 V31Z M26 39 L35 36 L42 38 V39Z\"/>\n  <path fill=\"#647383\" d=\"M28 12 l4 -2 l2 3 l-4 2Z M20 25 l4 -1 l-1 3 h-3Z M35 25 l3 -2 v3Z M12 14 h3 v2 h-3Z\"/>\n  <circle fill=\"#647383\" cx=\"36.5\" cy=\"14\" r=\"1.3\"/>\n</svg>\n"
+   }
   }
  ],
  "held": [

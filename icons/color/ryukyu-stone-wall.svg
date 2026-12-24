@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>石垣（琉球石灰岩）</title>
+  <path fill="#647383" d="M3 42 L6 11 L18 9 L32 5 L42 6 L45 42Z"/>
+  <path fill="#FBF3E3" d="M8 13 L18 11 L23 18 L15 23 L7 20Z M21 11 L32 7 L40 8 L41 15 L34 21 L26 17Z
+    M7 23 L13 25 L10 31 H6Z M18 24 L25 20 L32 23 L30 29 L23 34 L21 40 L14 32Z
+    M35 23 L41 18 L43 32 L33 29Z M6 34 H12 L17 40 H5Z M26 36 L32 32 L43 35 V40 H25Z"/>
+  <path fill="#C08050" d="M8 17 L15 20 L21 17 L22 18 L15 22 L8 19Z M16 31 L23 31 L30 27 L29 29 L22 34 L20 37Z M34 28 L42 26 V31Z M26 39 L35 36 L42 38 V39Z"/>
+  <path fill="#647383" d="M28 12 l4 -2 l2 3 l-4 2Z M20 25 l4 -1 l-1 3 h-3Z M35 25 l3 -2 v3Z M12 14 h3 v2 h-3Z"/>
+  <circle fill="#647383" cx="36.5" cy="14" r="1.3"/>
+</svg>

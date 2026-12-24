@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+  <title>泡盛</title>
+  <path d="M5 5 V3 Q10 0 15 3 V5Z M6 6.5 H14 L17 9 Q10 11 3 9Z"/>
+  <path fill-rule="evenodd" d="M2 11 Q10 13 18 11 L18.4 13 H12 Q11 18 14 22 H5 Q0 17 2 11Z M5 13 L7 13.5 L6.5 17 H4.5Z"/>
+  <path d="M14 15 H23 Q23 19 20 20 L21 22 H16 L17 20 Q14 19 14 15Z"/>
+</svg>

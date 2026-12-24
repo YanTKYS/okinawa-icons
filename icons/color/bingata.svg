@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>紅型</title>
+  <path fill="#3F6FA3" d="M4 4 C18 10 30 -1 44 4 V44 C30 38 18 49 4 44Z"/>
+  <path fill="#F0B23A" d="M6 6 C18 12 31 1 42 6 V41 C30 36 18 47 6 42Z"/>
+  <g stroke="#FBF3E3" stroke-width="1.6" stroke-linejoin="round">
+    <path fill="#17899B" d="M26 37 Q36 38 42 25 Q31 25 26 37Z M29 7 Q33 17 41 15 Q39 7 29 7Z M7 32 Q16 33 17 42 Q8 41 7 32Z"/>
+    <path fill="#DD3C41" d="M18 18 C14 9 28 7 26 17 C35 12 37 28 28 26 C35 33 22 39 22 30 C18 40 8 30 16 26 C6 27 9 13 18 18Z"/>
+  </g>
+  <path fill="#B02A33" d="M22 14 L24 21 L31 20 L25 24 L27 30 L22 26 L17 31 L19 24 L13 21 L20 21Z"/>
+  <circle fill="#FBF3E3" cx="22" cy="23" r="3.5"/>
+  <circle fill="#3F6FA3" cx="22" cy="23" r="2"/>
+  <path d="M27 36 L37 29 M31 9 L37 13 M10 35 L15 40" stroke="#3F6FA3" stroke-width="1.5"/>
+</svg>

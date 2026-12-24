@@ -28,6 +28,11 @@
 | サンゴ `coral` | [収録](icons/outline/coral.svg) | [収録](icons/solid/coral.svg) | <img src="icons/color/coral.svg" width="48" alt="Color"> [収録](icons/color/coral.svg) |
 | 琉球ガラス `ryukyu-glass` | [収録](icons/outline/ryukyu-glass.svg) | [収録](icons/solid/ryukyu-glass.svg) | <img src="icons/color/ryukyu-glass.svg" width="48" alt="Color"> [収録](icons/color/ryukyu-glass.svg) |
 | サバニ `sabani` | [収録](icons/outline/sabani.svg) | [収録](icons/solid/sabani.svg) | <img src="icons/color/sabani.svg" width="48" alt="Color"> [収録](icons/color/sabani.svg) |
+| 紅いも `beni-imo` | [収録](icons/outline/beni-imo.svg) | [収録](icons/solid/beni-imo.svg) | <img src="icons/color/beni-imo.svg" width="48" alt="Color"> [収録](icons/color/beni-imo.svg) |
+| 海ぶどう `umi-budo` | [収録](icons/outline/umi-budo.svg) | [収録](icons/solid/umi-budo.svg) | <img src="icons/color/umi-budo.svg" width="48" alt="Color"> [収録](icons/color/umi-budo.svg) |
+| 泡盛 `awamori` | [収録](icons/outline/awamori.svg) | [収録](icons/solid/awamori.svg) | <img src="icons/color/awamori.svg" width="48" alt="Color"> [収録](icons/color/awamori.svg) |
+| 紅型 `bingata` | [収録](icons/outline/bingata.svg) | [収録](icons/solid/bingata.svg) | <img src="icons/color/bingata.svg" width="48" alt="Color"> [収録](icons/color/bingata.svg) |
+| 石垣（琉球石灰岩） `ryukyu-stone-wall` | [収録](icons/outline/ryukyu-stone-wall.svg) | [収録](icons/solid/ryukyu-stone-wall.svg) | <img src="icons/color/ryukyu-stone-wall.svg" width="48" alt="Color"> [収録](icons/color/ryukyu-stone-wall.svg) |
 | 糸満市の輪郭 `itoman-outline` | 保留 | 保留 | 保留 |
 
 糸満市の輪郭は、地理データの手続きを確認できていないため保留しています（[理由](docs/licensing.md#2-糸満市の輪郭保留)）。題材ごとの参考資料と未確認事項は [metadata.json](icons/metadata.json) にあります。
