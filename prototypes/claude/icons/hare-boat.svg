@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>ハーレー舟</title>
+  <path d="M3.75 11C8 13.75 16.5 14 22.25 11.75L20 16.25H7.25C5.5 15.25 4.5 13.25 3.75 11Z"/>
+  <path d="M3.75 11 1.75 18.5"/>
+  <path d="M7.5 6 6.2 11.6M12 8.75l-1.1 4M15.5 8.75l-1.1 4.2M19 8.5l-1.1 4.25"/>
+  <path d="M10 16.25 9 20M13.5 16.25l-1 3.75M17 16.25 16 20"/>
+  <g fill="currentColor" stroke="none"><circle cx="7.75" cy="4.75" r="1.6"/><circle cx="12.25" cy="7.75" r="1.35"/><circle cx="15.75" cy="7.75" r="1.35"/><circle cx="19.25" cy="7.5" r="1.35"/></g>
+</svg>
