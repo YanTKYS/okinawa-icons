@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>シークヮーサー</title>
+  <path fill="#3E8E4E" d="M17 14 Q18 1 33 2.5 Q31 15 17 14Z"/>
+  <path stroke="#2C6B3A" stroke-width="1.6" stroke-linecap="round" d="M19.5 12 L28 6"/>
+  <path fill="#3E8E4E" d="M18 14 C-3 12 -4 43 18 42 C40 43 39 11 18 14Z"/>
+  <path fill="#3E8E4E" d="M15 15 Q13 12 12 10 Q17 9 18 15Z"/>
+  <path fill="#2C6B3A" d="M14 16 Q17 17 20 15 L22 16 Q18 21 12 17Z M6 33 Q11 39 16 31 Q17 22 28 20 Q36 31 21 40 Q12 43 6 33Z"/>
+  <g fill="#FBF3E3"><circle cx="8" cy="25" r="1.1"/><circle cx="11" cy="22" r="1.2"/><circle cx="12" cy="27" r="1"/></g>
+  <circle fill="#3E8E4E" cx="31" cy="31" r="15"/>
+  <circle fill="#FBF3E3" cx="31" cy="31" r="12.5"/>
+  <g fill="#F0B23A" transform="translate(31 31)">
+    <path d="M-1 -2 L-1 -11 Q-6 -11 -9 -6.3Z"/>
+    <path transform="rotate(60)" d="M-1 -2 L-1 -11 Q-6 -11 -9 -6.3Z"/>
+    <path transform="rotate(120)" d="M-1 -2 L-1 -11 Q-6 -11 -9 -6.3Z"/>
+    <path transform="rotate(180)" d="M-1 -2 L-1 -11 Q-6 -11 -9 -6.3Z"/>
+    <path transform="rotate(240)" d="M-1 -2 L-1 -11 Q-6 -11 -9 -6.3Z"/>
+    <path transform="rotate(300)" d="M-1 -2 L-1 -11 Q-6 -11 -9 -6.3Z"/>
+  </g>
+</svg>

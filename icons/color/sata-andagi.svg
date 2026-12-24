@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>サーターアンダギー</title>
+  <path fill="#B06E38" d="M8 14 Q7 8 13 8 Q16 2 22 5 L26 7 Q29 3 34 8 Q43 9 40 18
+    C50 30 39 44 26 45 Q11 46 5 34 Q-1 21 8 14Z"/>
+  <path fill="#7D4926" d="M7 25 Q11 34 20 34 Q23 38 30 36 Q38 35 42 26 Q38 43 22 42 Q8 40 7 25Z"/>
+  <path fill="#F0B23A" d="M9 14 L13 16 L17 13 L21 14 L26 8 L29 10 L26 17 L28 21 L32 18 L35 20 L39 18
+    L35 26 L31 24 L26 29 L20 25 L18 19 L14 21 L11 18Z"/>
+  <path fill="#FBF3E3" d="M12 17 L17 16 L22 17 L26 12 L24 18 L26 23 L31 21 L26 26 L22 23 L21 18 L16 19Z"/>
+  <g fill="#7D4926">
+    <circle cx="14" cy="26" r="1.1"/><circle cx="18" cy="30" r="1"/>
+    <circle cx="35" cy="29" r="1"/><circle cx="32" cy="32" r="1"/>
+    <circle cx="18" cy="10" r="1.2"/><circle cx="35" cy="15" r="1.5"/>
+  </g>
+</svg>
