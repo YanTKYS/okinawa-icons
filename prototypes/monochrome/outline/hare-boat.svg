@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>ハーレー舟</title>
+  <path d="M 1.8 10.6 Q 11.6 14.6 22.2 9 Q 21 13.5 17.7 16 H 5.8 Q 3.4 14.4 1.8 10.6 Z"/>
+  <g fill="currentColor" stroke="none">
+    <circle cx="5.6" cy="5" r="1.55"/>
+    <circle cx="11.8" cy="6.3" r="1.5"/>
+    <circle cx="17.5" cy="5.8" r="1.5"/>
+  </g>
+  <path d="M 5.6 5 L 4.4 11.4 M 11.8 6.3 L 8.8 12 M 17.5 5.8 L 14.5 11.8 M 11 8 L 13.8 10 M 16.7 7.5 L 19.5 9.5
+    M 3.4 13 L 1.8 18.5 M 10.8 16 L 8.4 20 M 16.5 16 L 14.1 20"/>
+</svg>
