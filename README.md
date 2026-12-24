@@ -1,1 +1,47 @@
-test
+# 沖縄・糸満アイコン
+
+沖縄県と糸満市を題材にした、SVGアイコンのライブラリです。広報資料やWebで、地域らしさを伝えるために使うことを目指しています。
+
+> **準備中です。** 正式公開前で、ライセンスは決まっていません。現時点では、再利用の許諾を示していません。
+
+## 収録状況
+
+| 題材 | Outline | Solid | Color |
+|---|:---:|:---:|:---:|
+| シーサー `shisa` | [収録](icons/outline/shisa.svg) | [収録](icons/solid/shisa.svg) | <img src="icons/color/shisa.svg" width="48" alt="Color"> [収録](icons/color/shisa.svg) |
+| 三線 `sanshin` | [収録](icons/outline/sanshin.svg) | [収録](icons/solid/sanshin.svg) | <img src="icons/color/sanshin.svg" width="48" alt="Color"> [収録](icons/color/sanshin.svg) |
+| ハイビスカス `hibiscus` | [収録](icons/outline/hibiscus.svg) | [収録](icons/solid/hibiscus.svg) | <img src="icons/color/hibiscus.svg" width="48" alt="Color"> [収録](icons/color/hibiscus.svg) |
+| ハーレー舟 `hare-boat` | [収録](icons/outline/hare-boat.svg) | [収録](icons/solid/hare-boat.svg) | <img src="icons/color/hare-boat.svg" width="48" alt="Color"> [収録](icons/color/hare-boat.svg) |
+| ミーカガン `mikagan` | [収録](icons/outline/mikagan.svg) | [収録](icons/solid/mikagan.svg) | <img src="icons/color/mikagan.svg" width="48" alt="Color"> [収録](icons/color/mikagan.svg) |
+| 糸満市の輪郭 `itoman-outline` | 保留 | 保留 | 保留 |
+
+糸満市の輪郭は、地理データの手続きを確認できていないため保留しています（[理由](docs/licensing.md#2-糸満市の輪郭保留)）。題材ごとの参考資料と未確認事項は [metadata.json](icons/metadata.json) にあります。
+
+## 3つのスタイル
+
+| スタイル | 特徴 | 推奨サイズ | 色 |
+|---|---|---|---|
+| Outline | 線で描く。細部を見せたいとき | 24px以上 | 文字色に合わせられる |
+| Solid | 面で描く。文字に添えるとき | 16px以上 | 文字色に合わせられる |
+| Color | 広報物や見出しの装飾に | 48px以上 | 固定 |
+
+## 使い方
+
+ライセンスが決まった後の使い方です。
+
+- **資料に貼る**：SVGファイルを画像として挿入する。OutlineとSolidは黒で表示される。
+- **Webで色を変える**：OutlineとSolidは、SVGのコードをHTMLに直接書くと、CSSの `color` で色が変わる。`<img>` で読み込むと黒のまま。
+- **名称を添える**：ミーカガンのように、形だけでは伝わりにくい題材がある。
+
+## 文書とフォルダ
+
+| 場所 | 内容 |
+|---|---|
+| [icons/](icons/) | 収録候補のSVGとメタデータ |
+| [docs/design-guidelines.md](docs/design-guidelines.md) | デザイン仕様 |
+| [docs/licensing.md](docs/licensing.md) | ライセンス候補と地理データの整理 |
+| [AGENTS.md](AGENTS.md) | 実装者向けの案内 |
+| [tools/validate.py](tools/validate.py) | SVGとメタデータの検査（Python標準ライブラリのみ） |
+| [prototypes/](prototypes/) | 試作と制作の記録：[単色](prototypes/monochrome/)、[カラー](prototypes/color/)、初稿（[Codex](prototypes/codex/)、[Claude](prototypes/claude/)） |
+
+自治体や団体の公式素材ではありません。県章・市章は扱っていません。

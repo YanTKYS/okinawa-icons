@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "license": {
+    "status": "undecided",
+    "note": "正式なライセンスは未決定。検討内容は docs/licensing.md を参照。"
+  },
+  "styles": {
+    "outline": {
+      "viewBox": "0 0 24 24",
+      "recommendedMinPx": 24
+    },
+    "solid": {
+      "viewBox": "0 0 24 24",
+      "recommendedMinPx": 16
+    },
+    "color": {
+      "viewBox": "0 0 48 48",
+      "recommendedMinPx": 48
+    }
+  },
+  "categories": {
+    "culture": "文化・芸能",
+    "nature": "自然",
+    "maritime": "海・漁業",
+    "geography": "地理"
+  },
+  "palette": [
+    {
+      "name": "赤瓦",
+      "hex": "#C9552F",
+      "use": "shape"
+    },
+    {
+      "name": "アカバナー",
+      "hex": "#DD3C41",
+      "use": "shape"
+    },
+    {
+      "name": "福木",
+      "hex": "#3E8E4E",
+      "use": "shape"
+    },
+    {
+      "name": "海",
+      "hex": "#17899B",
+      "use": "shape"
+    },
+    {
+      "name": "藍",
+      "hex": "#3F6FA3",
+      "use": "shape"
+    },
+    {
+      "name": "木",
+      "hex": "#B06E38",
+      "use": "shape"
+    },
+    {
+      "name": "明るい木・肌",
+      "hex": "#C08050",
+      "use": "shape"
+    },
+    {
+      "name": "石",
+      "hex": "#647383",
+      "use": "shape"
+    },
+    {
+      "name": "濃いうこん",
+      "hex": "#C98A1B",
+      "use": "shape"
+    },
+    {
+      "name": "濃い赤瓦",
+      "hex": "#9E3B22",
+      "use": "shade"
+    },
+    {
+      "name": "濃いアカバナー",
+      "hex": "#B02A33",
+      "use": "shade"
+    },
+    {
+      "name": "濃い木",
+      "hex": "#7D4926",
+      "use": "shade"
+    },
+    {
+      "name": "濃い福木",
+      "hex": "#2C6B3A",
+      "use": "shade"
+    },
+    {
+      "name": "うこん",
+      "hex": "#F0B23A",
+      "use": "inner"
+    },
+    {
+      "name": "漆喰",
+      "hex": "#FBF3E3",
+      "use": "inner"
+    },
+    {
+      "name": "ガラス",
+      "hex": "#BFE0E6",
+      "use": "inner"
+    },
+    {
+      "name": "白",
+      "hex": "#FFFFFF",
+      "use": "inner"
+    },
+    {
+      "name": "墨",
+      "hex": "#24262B",
+      "use": "inner"
+    }
+  ],
+  "icons": [
+    {
+      "slug": "shisa",
+      "name": {
+        "ja": "シーサー",
+        "en": "Shisa"
+      },
+      "category": "culture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "derivedFrom": {
+        "outline": "prototypes/monochrome/outline/shisa.svg",
+        "solid": "prototypes/monochrome/solid/shisa.svg",
+        "color": "prototypes/color/icons/shisa.svg"
+      },
+      "references": [
+        {
+          "title": "沖縄県「伝統的な民家の風景」",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002657/1002666/1002667.html"
+        }
+      ],
+      "unverified": [
+        "単色版（耳のある顔）とColor版（巻き毛の屋根獅子）は造形が異なる。細部と配色は図案上の解釈。"
+      ]
+    },
+    {
+      "slug": "sanshin",
+      "name": {
+        "ja": "三線",
+        "en": "Sanshin"
+      },
+      "category": "culture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "derivedFrom": {
+        "outline": "prototypes/monochrome/outline/sanshin.svg",
+        "solid": "prototypes/monochrome/solid/sanshin.svg",
+        "color": "prototypes/color/icons/sanshin.svg"
+      },
+      "references": [
+        {
+          "title": "沖縄県「平成30年度 優良県産品ガイド」(PDF)",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/040/124/2018_yuryokensanhinguide.pdf"
+        }
+      ],
+      "unverified": [
+        "棹は実物より短い。蛇皮の斑紋の数と並び、胴巻きの赤は図案上の解釈。特定の型を再現したものではない。"
+      ]
+    },
+    {
+      "slug": "hibiscus",
+      "name": {
+        "ja": "ハイビスカス",
+        "en": "Hibiscus"
+      },
+      "category": "nature",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "derivedFrom": {
+        "outline": "prototypes/monochrome/outline/hibiscus.svg",
+        "solid": "prototypes/monochrome/solid/hibiscus.svg",
+        "color": "prototypes/color/icons/hibiscus.svg"
+      },
+      "references": [
+        {
+          "title": "沖縄県「沖縄の動植物」",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002681/1002685.html"
+        }
+      ],
+      "unverified": [
+        "参考資料で確認したのは沖縄の植物としての記載のみ。花の形は写真と照合していない。"
+      ]
+    },
+    {
+      "slug": "hare-boat",
+      "name": {
+        "ja": "ハーレー舟",
+        "en": "Itoman Haarei boat"
+      },
+      "category": "maritime",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "derivedFrom": {
+        "outline": "prototypes/monochrome/outline/hare-boat.svg",
+        "solid": "prototypes/monochrome/solid/hare-boat.svg",
+        "color": "prototypes/color/icons/hare-boat.svg"
+      },
+      "references": [
+        {
+          "title": "糸満市「糸満ハーレー」",
+          "url": "https://www.city.itoman.lg.jp/soshiki/31/21600.html"
+        },
+        {
+          "title": "糸満市「糸満のハーリー・ハーレー」",
+          "url": "https://www.city.itoman.lg.jp/site/kankou-navi/15706.html"
+        }
+      ],
+      "unverified": [
+        "漕ぎ手の人数は省略している。漕ぎ方と櫂の持ち方は、専門家や現地で確認していない。",
+        "Color版の衣装の藍色が、特定のムラや役割を表すかどうかは確認していない。",
+        "英語名の表記は仮。"
+      ]
+    },
+    {
+      "slug": "mikagan",
+      "name": {
+        "ja": "ミーカガン",
+        "en": "Mikagan (Okinawan wooden goggles)"
+      },
+      "category": "maritime",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "derivedFrom": {
+        "outline": "prototypes/monochrome/outline/mikagan.svg",
+        "solid": "prototypes/monochrome/solid/mikagan.svg",
+        "color": "prototypes/color/icons/mikagan.svg"
+      },
+      "references": [
+        {
+          "title": "糸満市「ミーカガン及び製作具一式」",
+          "url": "https://www.city.itoman.lg.jp/soshiki/31/21601.html"
+        },
+        {
+          "title": "沖縄県広報誌「美ら島沖縄」(PDF)",
+          "url": "https://www.pref.okinawa.jp/churahome/pdf/1006/16-17.pdf"
+        }
+      ],
+      "unverified": [
+        "紐の結び方と帯の留め方は簡略化しており、現物で確認していない。Color版の帯は、実物の黒ではなく石色にしている。",
+        "単体では一般的なゴーグルに見えることがある。名称の併記を推奨。"
+      ]
+    },
+    {
+      "slug": "itoman-outline",
+      "name": {
+        "ja": "糸満市の輪郭",
+        "en": "Outline of Itoman City"
+      },
+      "category": "geography",
+      "status": "held",
+      "styles": [],
+      "heldReason": "再配布するアイコン素材について、測量法の申請が不要かを国土地理院に確認できていない。詳細は docs/licensing.md。",
+      "candidates": {
+        "outline": "prototypes/monochrome/outline/itoman-outline.svg",
+        "solid": "prototypes/monochrome/solid/itoman-outline.svg",
+        "color": "prototypes/color/icons/itoman-outline.svg"
+      },
+      "attribution": {
+        "text": "「国土数値情報（行政区域データ）」（国土交通省、2026年1月1日時点、https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html ）を加工して作成",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+        "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html",
+        "modified": true
+      },
+      "references": [
+        {
+          "title": "国土数値情報 行政区域データ 2026年版",
+          "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+        }
+      ],
+      "unverified": [
+        "単色版の候補はSVG内の出典表記が2025年版のまま。収録時に2026年版へそろえる（形は同じ）。"
+      ]
+    }
+  ]
+}
