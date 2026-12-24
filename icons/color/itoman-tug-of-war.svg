@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>糸満大綱引き</title>
+  <path fill="#C98A1B" d="M2 16.5H11V25.5H2Z"/>
+  <path fill="#C98A1B" fill-rule="evenodd" d="M22 4C29 4 34.5 11.5 34.5 21S29 38 22 38 9.5 30.5 9.5 21 15 4 22 4ZM22 10C18 10 15 15 15 21S18 32 22 32 29 27 29 21 26 10 22 10Z"/>
+  <path stroke="#7D4926" stroke-width="1.1" stroke-linecap="round" d="M25.5 30.53L26.48 36.87M22.61 31.96L21.13 37.96M19.61 31.34L15.94 35.87M17.05 28.78L11.89 30.99M15.42 24.76L9.73 24.24M15.42 17.24L11.07 12.76M17.05 13.22L14.65 7.25M19.61 10.66L19.61 4.31M22.61 10.04L25.02 4.5M25.5 11.47L29.87 7.79M27.73 14.69L33.23 13.55M5.5 17 4 25M9 17 7.5 25"/>
+  <path stroke="#B06E38" stroke-width="3.6" stroke-linecap="round" d="M22 3.5V38"/>
+  <path fill="#C98A1B" d="M46 15.5H22A5.5 5.5 0 0 0 22 26.5H46Z"/>
+  <path stroke="#F0B23A" stroke-width="1.6" stroke-linecap="round" d="M22 18.2H44"/>
+  <path stroke="#7D4926" stroke-width="1.1" stroke-linecap="round" d="M22.5 26 25 16M27.5 26 30 16M32.5 26 35 16M37.5 26 40 16M42.5 26 45 16"/>
+  <circle fill="#C08050" cx="7" cy="34" r="2.7"/><path fill="#3F6FA3" d="M3 46V40C3 36.5 11 36.5 11 40V46Z"/><path stroke="#FBF3E3" stroke-width="1.2" d="M4.4 33.2H9.6"/><circle fill="#C08050" cx="16" cy="36.5" r="2.7"/><path fill="#3F6FA3" d="M12 46V42.5C12 39 20 39 20 42.5V46Z"/><path stroke="#FBF3E3" stroke-width="1.2" d="M13.4 35.7H18.6"/><circle fill="#C08050" cx="32" cy="36.5" r="2.7"/><path fill="#3F6FA3" d="M28 46V42.5C28 39 36 39 36 42.5V46Z"/><path stroke="#FBF3E3" stroke-width="1.2" d="M29.4 35.7H34.6"/><circle fill="#C08050" cx="41" cy="34" r="2.7"/><path fill="#3F6FA3" d="M37 46V40C37 36.5 45 36.5 45 40V46Z"/><path stroke="#FBF3E3" stroke-width="1.2" d="M38.4 33.2H43.6"/>
+</svg>

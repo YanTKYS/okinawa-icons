@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>糸満大綱引き</title>
+  <path d="M1.75 12.5H22.25M1.75 19.75H22.25M2.7 19 5.2 13.25M6.9 19 9.4 13.25M21.3 19 18.8 13.25M17.1 19 14.6 13.25"/>
+  <path stroke-width="2.2" d="M12 3V21.9"/>
+  <path d="M4.7 7.3 4.2 12M4.7 7.7 9 11.8M19.3 7.3 19.8 12M19.3 7.7 15 11.8"/>
+  <g fill="currentColor" stroke="none"><circle cx="4" cy="4.5" r="2.1"/><circle cx="20" cy="4.5" r="2.1"/></g>
+</svg>
