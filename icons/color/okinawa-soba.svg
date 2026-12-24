@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>沖縄そば</title>
+  <ellipse fill="#3F6FA3" cx="24" cy="20" rx="22" ry="11"/>
+  <ellipse fill="#F0B23A" cx="24" cy="21" rx="19.5" ry="9"/>
+  <path fill="#C9552F" d="M7 21 L5 11 Q4 8 8 7 L20 4 Q23 3 24 7 L26 17Z"/>
+  <path fill="#FBF3E3" d="M6 11 Q13 11 23 6 L24 9 Q17 14 7 14Z M7 16 Q17 15 24 11 L25 13 Q18 18 8 19Z"/>
+  <path fill="#B06E38" d="M19 18 L28 6 Q35 3 39 11 L35 20Z"/>
+  <path fill="#FBF3E3" d="M23 17 L29 8 Q34 6 37 11 L32 20Z"/>
+  <path fill="#C08050" d="M25 21 L34 10 Q41 8 44 16 L39 23Z"/>
+  <path fill="#FFFFFF" d="M29 20 L35 12 Q40 11 42 16 L38 22Z"/>
+  <path stroke="#FBF3E3" stroke-width="2" stroke-linecap="round" d="M8 22 Q15 15 22 20 T37 21 M10 25 Q15 19 22 23 T37 24 M14 27 Q17 24 22 27"/>
+  <path stroke="#DD3C41" stroke-width="2.1" stroke-linecap="round" d="M18 17 L27 13 M20 13 L26 18 M22 18 L26 12"/>
+  <g fill="#3E8E4E"><circle cx="32" cy="19" r="1.8"/><circle cx="36" cy="21" r="1.6"/><circle cx="37" cy="17" r="1.4"/></g>
+  <path fill="#3F6FA3" d="M2 20 C6 30 42 30 46 20 Q45 35 33 40 V44 H15 V40 Q3 35 2 20Z"/>
+  <path fill="#FBF3E3" d="M5 26 Q24 36 43 26 L42 29 Q24 38 6 29Z"/>
+  <path fill="#BFE0E6" d="M14 34 Q24 37 34 34 Q24 41 14 34Z"/>
+</svg>

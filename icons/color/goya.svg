@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>ゴーヤー</title>
+  <path fill="#3E8E4E" d="M30 10 Q31 2 42 2 L41 6 Q35 5 35 12Z"/>
+  <path fill="#3E8E4E" d="M36 11 Q43 11 41 18 Q45 22 40 25 Q41 30 36 31 Q37 35 32 36
+    Q31 41 26 40 Q23 45 19 43 Q14 47 8 44 Q3 41 5 35 Q2 31 7 28 Q5 23 10 22
+    Q8 17 15 16 Q15 11 21 12 Q23 7 28 9 Q32 6 36 11Z"/>
+  <g fill="#2C6B3A">
+    <path d="M8 42 Q19 40 30 28 Q38 19 37 13 Q42 18 37 23 Q39 28 33 29 Q33 34 28 34 Q27 39 22 38 Q20 43 16 41 Q12 45 8 42Z"/>
+    <path d="M14 36 Q16 31 20 31 Q19 35 14 36Z M20 29 Q22 23 27 23 Q26 28 20 29Z M28 21 Q29 16 33 16 Q33 20 28 21Z"/>
+  </g>
+  <path stroke="#FBF3E3" stroke-width="2" stroke-linecap="round" d="M11 32 Q11 29 14 28 M16 24 Q16 21 19 21 M22 17 Q23 14 26 15"/>
+  <g fill="#2C6B3A">
+    <circle cx="30" cy="13" r="1.5"/><circle cx="22" cy="20" r="1.5"/>
+    <circle cx="16" cy="28" r="1.5"/><circle cx="10" cy="37" r="1.5"/>
+    <circle cx="32" cy="24" r="1.6"/><circle cx="24" cy="32" r="1.6"/>
+  </g>
+</svg>

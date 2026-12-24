@@ -22,7 +22,8 @@
     "culture": "文化・芸能",
     "nature": "自然",
     "maritime": "海・漁業",
-    "geography": "地理"
+    "geography": "地理",
+    "food": "食文化"
   },
   "palette": [
     {
@@ -266,6 +267,125 @@
       "unverified": [
         "紐の結び方と帯の留め方は簡略化しており、現物で確認していない。Color版の帯は、実物の黒ではなく石色にしている。",
         "単体では一般的なゴーグルに見えることがある。名称の併記を推奨。"
+      ]
+    },
+    {
+      "slug": "goya",
+      "name": {
+        "ja": "ゴーヤー",
+        "en": "Goya (bitter melon)"
+      },
+      "category": "nature",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄の野菜」ゴーヤー（にがうり）",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002669/1002673/1002675.html"
+        }
+      ],
+      "unverified": [
+        "写真の細長い実といぼ状の表面を、縁の凹凸と斜めの列に整理した。突起の数や並びは特定の品種を示さない。"
+      ]
+    },
+    {
+      "slug": "shikuwasa",
+      "name": {
+        "ja": "シークヮーサー",
+        "en": "Shikuwasa (Okinawan citrus)"
+      },
+      "category": "nature",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄の果物」シークヮーサー",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002669/1002673/1002677.html"
+        }
+      ],
+      "unverified": [
+        "枝についた青い実を参考にした。断面は写真で確認していない。房は見分けやすい6区画にまとめ、種を省略した。果肉の黄色は図案上の色。"
+      ]
+    },
+    {
+      "slug": "okinawa-soba",
+      "name": {
+        "ja": "沖縄そば",
+        "en": "Okinawa soba"
+      },
+      "category": "food",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "糸満市「いとまんグルメガイド」2枚目の沖縄そば掲載例（PDF）",
+          "url": "https://www.city.itoman.lg.jp/uploaded/attachment/17851.pdf"
+        }
+      ],
+      "unverified": [
+        "複数の掲載例を参考に、太い麺、豚肉、白いかまぼこを一杯に組み合わせた。写真だけでは白い具の材料を特定できない。具の組み合わせや器の配色は一例。"
+      ]
+    },
+    {
+      "slug": "sata-andagi",
+      "name": {
+        "ja": "サーターアンダギー",
+        "en": "Sata andagi (Okinawan doughnut)"
+      },
+      "category": "food",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「平成30年度 優良県産品ガイド」8頁 紅いもあん入りサーターアンダギー（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/040/124/2018_yuryokensanhinguide.pdf"
+        }
+      ],
+      "unverified": [
+        "写真で揚げ色と丸く膨らんだ形を確認した。上部の割れ目の細部は判別できないため、大きく三方向に開く形で表現した。掲載商品の餡や包装は描いていない。"
+      ]
+    },
+    {
+      "slug": "gajumaru",
+      "name": {
+        "ja": "ガジュマル",
+        "en": "Gajumaru (Chinese banyan)"
+      },
+      "category": "nature",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄の名木百選選定木の健全度調査報告書」認定番号9 クーガー（ウブガー）のガジュマル（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/959/no9.pdf"
+        },
+        {
+          "title": "沖縄県「沖縄の名木百選選定木の健全度調査報告書」認定番号10 ガジュマル（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/959/no10.pdf"
+        }
+      ],
+      "unverified": [
+        "横に広がる枝、垂れ下がる気根、根元で広がる幹を複数の木から抽象化した。樹冠の丸みと気根の本数は図案上の解釈。"
       ]
     },
     {

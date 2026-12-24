@@ -13,6 +13,11 @@
 | ハイビスカス `hibiscus` | [収録](icons/outline/hibiscus.svg) | [収録](icons/solid/hibiscus.svg) | <img src="icons/color/hibiscus.svg" width="48" alt="Color"> [収録](icons/color/hibiscus.svg) |
 | ハーレー舟 `hare-boat` | [収録](icons/outline/hare-boat.svg) | [収録](icons/solid/hare-boat.svg) | <img src="icons/color/hare-boat.svg" width="48" alt="Color"> [収録](icons/color/hare-boat.svg) |
 | ミーカガン `mikagan` | [収録](icons/outline/mikagan.svg) | [収録](icons/solid/mikagan.svg) | <img src="icons/color/mikagan.svg" width="48" alt="Color"> [収録](icons/color/mikagan.svg) |
+| ゴーヤー `goya` | [収録](icons/outline/goya.svg) | [収録](icons/solid/goya.svg) | <img src="icons/color/goya.svg" width="48" alt="Color"> [収録](icons/color/goya.svg) |
+| シークヮーサー `shikuwasa` | [収録](icons/outline/shikuwasa.svg) | [収録](icons/solid/shikuwasa.svg) | <img src="icons/color/shikuwasa.svg" width="48" alt="Color"> [収録](icons/color/shikuwasa.svg) |
+| 沖縄そば `okinawa-soba` | [収録](icons/outline/okinawa-soba.svg) | [収録](icons/solid/okinawa-soba.svg) | <img src="icons/color/okinawa-soba.svg" width="48" alt="Color"> [収録](icons/color/okinawa-soba.svg) |
+| サーターアンダギー `sata-andagi` | [収録](icons/outline/sata-andagi.svg) | [収録](icons/solid/sata-andagi.svg) | <img src="icons/color/sata-andagi.svg" width="48" alt="Color"> [収録](icons/color/sata-andagi.svg) |
+| ガジュマル `gajumaru` | [収録](icons/outline/gajumaru.svg) | [収録](icons/solid/gajumaru.svg) | <img src="icons/color/gajumaru.svg" width="48" alt="Color"> [収録](icons/color/gajumaru.svg) |
 | 糸満市の輪郭 `itoman-outline` | 保留 | 保留 | 保留 |
 
 糸満市の輪郭は、地理データの手続きを確認できていないため保留しています（[理由](docs/licensing.md#2-糸満市の輪郭保留)）。題材ごとの参考資料と未確認事項は [metadata.json](icons/metadata.json) にあります。
