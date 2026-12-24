@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+  <title>デイゴ</title>
+  <path d="M3 22 Q6 18 10 16 Q5 18 1 11 Q6 11 9 14 Q6 8 2 5 Q10 5 12 14
+    C14 10 8 6 10 1.2 Q16 4 15.5 13 Q16 6 22 4 Q18.5 10 19 14.5 Q13 16 9 19 L5.5 23Z"/>
+  <path d="M13 18 Q18 20 21 16 L22 17 Q18 23 11 19Z M18 13 Q20 12 21.5 9 L22.5 10 Q21 14 18 14.8Z"/>
+  <circle cx="21.6" cy="9.8" r="1.4"/>
+  <circle cx="21.3" cy="16.5" r="1.6"/>
+</svg>

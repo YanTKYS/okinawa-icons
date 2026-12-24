@@ -536,6 +536,141 @@
       ]
     },
     {
+      "slug": "deigo",
+      "name": {
+        "ja": "デイゴ",
+        "en": "Deigo (Indian coral tree flowers)"
+      },
+      "category": "nature",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄県のシンボル」県花デイゴの写真",
+          "url": "https://www.pref.okinawa.jp/kensei/kengaiyo/1014098.html"
+        },
+        {
+          "title": "沖縄県「沖縄のシンボル」でいごの写真",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002657/1002665.html"
+        }
+      ],
+      "unverified": [
+        "枝先に反り返った赤い花が集まる様子を参考にした。花の数や向き、しべの長さは小さな画面で花序が伝わるように整理した。単色では葉にも見えるため、名称の併記を推奨。"
+      ]
+    },
+    {
+      "slug": "sugarcane",
+      "name": {
+        "ja": "サトウキビ",
+        "en": "Sugarcane"
+      },
+      "category": "nature",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「さとうきび栽培指針」1 さとうきびの形態（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/010/377/01keitai.pdf"
+        },
+        {
+          "title": "沖縄県「サトウキビ」",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002669/1002673/1002674.html"
+        }
+      ],
+      "unverified": [
+        "茎の節と弓なりに伸びる細長い葉を参考にし、切った茎を並べた。節の間隔は縮めて茎を太く描いた。緑と茶の配色で品種や成熟度を区別していない。"
+      ]
+    },
+    {
+      "slug": "coral",
+      "name": {
+        "ja": "サンゴ",
+        "en": "Reef-building coral"
+      },
+      "category": "nature",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「サンゴを守るために」渡嘉敷村の写真",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002681/1002683/1002684.html"
+        },
+        {
+          "title": "沖縄県「琉球列島はサンゴの宝庫です」（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/004/577/02.pdf"
+        }
+      ],
+      "unverified": [
+        "造礁サンゴのうち、短い枝が分かれて横に広がる群体を参考にした。種は同定していない。赤瓦色と明るい枝先は図案上の配色で、表面の点はポリプの数や並びを示さない。"
+      ]
+    },
+    {
+      "slug": "ryukyu-glass",
+      "name": {
+        "ja": "琉球ガラス",
+        "en": "Ryukyu glass"
+      },
+      "category": "culture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄の伝統工芸」琉球ガラス",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002688/1002692.html"
+        },
+        {
+          "title": "沖縄県「工芸の島沖縄」22頁 琉球ガラス（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/023/855/kougeinoshima_okinawa_3.pdf"
+        }
+      ],
+      "unverified": [
+        "色の付いた器の作例を参考にし、厚い口縁、曲線の帯、大小の気泡を組み合わせた。気泡の大きさや配置は図案上の表現。特定の商品や製法、再生ガラスの使用を示さない。"
+      ]
+    },
+    {
+      "slug": "sabani",
+      "name": {
+        "ja": "サバニ",
+        "en": "Sabani (Okinawan fishing boat)"
+      },
+      "category": "maritime",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "糸満市「国登録有形民俗文化財　糸満の漁撈用具」サバニの写真",
+          "url": "https://www.city.itoman.lg.jp/site/itobunsub/35793.html"
+        },
+        {
+          "title": "国土交通省「海に根付いた文化」座間味のサバニ帆漕レース",
+          "url": "https://www.mlit.go.jp/tagengo-db/H30-01502.html"
+        }
+      ],
+      "unverified": [
+        "糸満市の資料で細長い木造の船体を、座間味のレースの解説で帆を使う例を確認した。写真の舟とレースの舟が同じ舟型かは未確認。帆の形や区切り、帆柱の傾きは図案上の解釈。"
+      ]
+    },
+    {
       "slug": "itoman-outline",
       "name": {
         "ja": "糸満市の輪郭",

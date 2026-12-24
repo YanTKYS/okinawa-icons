@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>デイゴ</title>
+  <path fill="#B06E38" d="M7 43 Q19 27 37 25 L37 29 Q20 33 11 46Z"/>
+  <path fill="#DD3C41" d="M18 34 Q8 36 2 23 Q14 22 20 32Z
+    M23 31 C13 27 13 16 5 11 C15 10 24 19 23 31Z
+    M29 28 C30 17 17 11 21 2 Q33 7 29 28Z
+    M34 27 Q30 13 43 7 Q37 16 37 26Z"/>
+  <path fill="#B02A33" d="M16 32 Q10 31 7 26 Q14 28 16 32Z
+    M21 28 Q16 24 14 18 Q19 22 21 28Z M28 20 Q23 14 23 9 Q27 14 28 20Z"/>
+  <path fill="#C9552F" d="M25 30 Q15 24 15 14 Q25 19 25 30Z M31 28 Q29 15 35 10 Q32 19 34 27Z"/>
+  <path stroke="#DD3C41" stroke-linecap="round" stroke-width="1.6" d="M35 27 Q41 26 45 20 M36 26 L42 17 M23 34 Q32 43 41 36 M25 33 Q33 37 39 33"/>
+  <g fill="#B06E38">
+    <circle cx="42" cy="17" r="1.4"/><circle cx="45" cy="20" r="1.4"/>
+    <circle cx="39" cy="33" r="1.4"/><circle cx="41" cy="36" r="1.4"/>
+  </g>
+  <path fill="#3E8E4E" d="M12 33 Q16 35 20 30 L21 34 L18 38Z M23 30 L28 25 L32 29 L25 33Z M32 26 L37 23 L38 28 L34 29Z"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>サトウキビ</title>
+  <path fill="#3E8E4E" d="M23 23 Q18 11 4 16 Q12 5 24 13 Q25 4 37 2 Q30 10 29 20
+    Q36 9 46 15 Q36 16 32 26Z"/>
+  <path fill="#2C6B3A" d="M27 20 Q26 11 32 7 Q28 14 27 20Z M23 19 Q17 11 10 13 Q19 8 23 19Z M31 22 Q34 15 41 15 Q36 16 31 22Z"/>
+  <g transform="rotate(-19 11 31)">
+    <rect fill="#B06E38" x="6" y="22" width="10" height="23" rx="2"/>
+    <ellipse fill="#B06E38" cx="11" cy="22" rx="5" ry="2.6"/>
+    <ellipse fill="#FBF3E3" cx="11" cy="22" rx="3.5" ry="1.2"/>
+    <path fill="#7D4926" d="M7 24 Q9 25 10 25 V43 H7Z"/>
+    <path fill="#F0B23A" d="M6.5 31 Q11 33 15.5 31 V33 Q11 35 6.5 33Z"/>
+  </g>
+  <path fill="#3E8E4E" d="M23 20 L33 22 L29 45 H18Z"/>
+  <path fill="#2C6B3A" d="M24 21 L27 22 L23 44 H20Z"/>
+  <path fill="#F0B23A" d="M23 22 L32 24 L31.6 26 L22.5 24Z M21.6 30 L30.9 32 L30.5 34 L21.1 32Z M20 38 L29.6 40 L29.2 42 L19.6 40Z"/>
+  <path fill="#3E8E4E" d="M23 21 Q18 14 12 18 Q18 18 20 24Z M31 23 Q38 16 44 23 Q37 21 32 27Z"/>
+</svg>

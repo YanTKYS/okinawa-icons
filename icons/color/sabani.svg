@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>サバニ</title>
+  <path fill="#B06E38" d="M18 34 L24 2 L27 2.5 L21 34Z"/>
+  <path fill="#C08050" d="M26 5 L38 9 Q36 16 37 24 L22 26Z"/>
+  <path fill="#FBF3E3" d="M27 7 L36 10 L35.3 14 L25.8 13Z M25.5 15 L35.2 16 L35 18.5 L24.8 18.8Z M24.5 20.8 L35 20.5 L35.1 22.5 L24 24Z"/>
+  <path fill="#B06E38" d="M2 30 Q23 35 46 26 Q43 34 35 37 L8 38Z"/>
+  <path fill="#7D4926" d="M7 33 Q23 36 41 30 Q31 36 10 36Z"/>
+  <path fill="#C08050" d="M6 34 L12 22 L14 23 L9 35Z"/>
+  <path fill="#17899B" d="M3 41 Q9 38 16 40.5 T30 40.5 T45 40.5 V44 Q37 42 30 44.5 T16 44.5 T3 45Z"/>
+  <path stroke="#BFE0E6" stroke-width="1.2" stroke-linecap="round" d="M7 42 Q10 41 14 42 M20 43 Q23 44 27 43 M33 42 Q36 41 40 42"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>サンゴ</title>
+  <path fill="#C9552F" d="M10 44 Q19 37 10 34 Q2 30 2 22 A3.5 3.5 0 0 1 9 22 Q10 27 15 26 L13 18
+    Q5 16 5 10 A3 3 0 0 1 11 10 L14 12 L14 6 A3.5 3.5 0 0 1 21 6 L21 17
+    Q25 16 26 10 A3 3 0 0 1 32 10 Q32 21 22 24 L24 32 Q30 30 30 24 A3.4 3.4 0 0 1 36.8 24
+    Q40 22 39 16 A3.5 3.5 0 0 1 46 16 Q47 30 33 36 Q34 40 40 44Z"/>
+  <path fill="#9E3B22" d="M15 42 Q20 38 16 32 Q11 32 7 28 Q15 32 19 29 L22 38 L29 35 Q28 38 34 42Z"/>
+  <g fill="#FBF3E3">
+    <ellipse cx="5.5" cy="22" rx="2.2" ry="1.3"/><ellipse cx="8" cy="10" rx="1.8" ry="1.2"/>
+    <ellipse cx="17.5" cy="6" rx="2.2" ry="1.3"/><ellipse cx="29" cy="10" rx="1.8" ry="1.2"/>
+    <ellipse cx="33.4" cy="24" rx="2.1" ry="1.3"/><ellipse cx="42.5" cy="16" rx="2.2" ry="1.3"/>
+  </g>
+  <g fill="#F0B23A">
+    <circle cx="18" cy="13" r="1.2"/><circle cx="25" cy="19" r="1.3"/>
+    <circle cx="18" cy="24" r="1.6"/><circle cx="31" cy="32" r="1.2"/>
+    <circle cx="42" cy="22" r="1.1"/>
+  </g>
+</svg>
