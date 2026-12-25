@@ -1,0 +1,58 @@
+# ギャラリーを GitHub Pages に公開する。手順は docs/release.md
+name: サイトを公開
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: 検証と公開用ファイルの作成
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: main から実行したか確かめる
+        if: github.ref != 'refs/heads/main'
+        run: |
+          echo "::error::main ブランチを選んで実行してください。"
+          exit 1
+      - name: Pages の配信元の設定を確かめる
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          source=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)
+          if [ "$source" != workflow ]; then
+            echo "::error::Settings → Pages → Source を「GitHub Actions」にしてから、もう一度実行してください（現在の設定: $source）。"
+            exit 1
+          fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: 検証し、公開用ファイルを作る
+        run: python3 tools/stage_release.py "$RUNNER_TEMP/release"
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: ${{ runner.temp }}/release/site
+
+  deploy:
+    name: 公開
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

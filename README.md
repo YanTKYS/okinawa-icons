@@ -2,7 +2,14 @@
 
 沖縄県と糸満市を題材にした、SVGアイコンのライブラリです。広報資料やWebで、地域らしさを伝えるために使うことを目指しています。
 
-> **正式公開前の開発版です。** 収録アイコンは **CC0 1.0** で、作者の表示なしに使えます。コードと文書はMITです。試作品と保留中の題材は対象外です。詳しくは [LICENSE.md](LICENSE.md) をご覧ください。
+## 使ってみる
+
+- **探して1点ずつ使う**：[ギャラリー](https://yantkys.github.io/okinawa-icons/)で検索し、SVGか透過PNGで取得する。色も変えられる。
+- **まとめて使う**：[Releases](https://github.com/YanTKYS/okinawa-icons/releases)の `okinawa-icons-（版）-svg.zip` に、全アイコンのSVGと使い方が入っている。「Source code」は開発用で、素材集ではない。
+
+アイコンは **CC0 1.0** で、作者の表示なしに、改変や商用も含めて使えます。コードと文書はMITです。試作品と保留中の題材は対象外です。詳しくは [LICENSE.md](LICENSE.md) をご覧ください。
+
+自治体や団体の公式素材ではなく、公認を受けたものでもありません。県章・市章は扱っていません。
 
 ## 収録状況
 
@@ -51,14 +58,14 @@
 - **Webで色を変える**：OutlineとSolidは、SVGのコードをHTMLに直接書くと、CSSの `color` で色が変わる。`<img>` で読み込むと黒のまま。
 - **名称を添える**：ミーカガンのように、形だけでは伝わりにくい題材がある。
 
-## ギャラリー（開発検証版）
-
-[gallery/index.html](gallery/index.html) をブラウザで開くと、アイコンの検索・比較・コピー・ダウンロードができます。インターネット接続は不要です。手元で開くときは、`gallery/` 内のファイルを同じフォルダに置いてください。
-
-アイコンを選ぶと、次の形式で取得できます。
+### 取得できる形式
 
 - **SVG**：拡大しても粗くならない。Webや、後から編集する用途に。
 - **PNG**：背景が透明な正方形の画像。文書や資料に貼る用途に。大きさは64・128・256・512pxから選ぶ。大きく載せるときは512pxを使う。OutlineとSolidは、色を指定しなければ黒になる。出典の表示が必要な素材は、出典が失われるためPNGでは取得できない。
+
+## 開発
+
+ギャラリーは、リポジトリをダウンロードして [gallery/index.html](gallery/index.html) を開いても使えます。インターネット接続は不要です。
 
 `icons/` を変えたら、次のコマンドで表示内容を更新します。`gallery/data.js` は直接編集しません。
 
@@ -66,20 +73,19 @@
 python3 tools/build_gallery.py
 ```
 
-試作と保留素材を除いた検証用サイトの作り方とSVGの配布候補一覧は、[初回リリースの準備](docs/release.md)を参照してください。リポジトリ全体のZIPには試作も含まれます。
+サイトの公開とリリースは、GitHub Actionsから手動で行います（[手順](docs/release.md)）。
 
 ## 文書とフォルダ
 
 | 場所 | 内容 |
 |---|---|
 | [LICENSE.md](LICENSE.md) | 利用条件と対象の範囲。全文は [LICENSES/](LICENSES/) |
-| [icons/](icons/) | 収録候補のSVGとメタデータ |
+| [icons/](icons/) | 収録SVGとメタデータ |
 | [docs/design-guidelines.md](docs/design-guidelines.md) | デザイン仕様 |
 | [docs/licensing.md](docs/licensing.md) | ライセンスの決定内容と地理データの整理 |
+| [docs/release.md](docs/release.md) | サイトの公開とリリースの手順 |
 | [AGENTS.md](AGENTS.md) | 実装者向けの案内 |
-| [gallery/](gallery/) | ギャラリー（開発検証版） |
+| [gallery/](gallery/) | ギャラリー |
 | [tools/build_gallery.py](tools/build_gallery.py) | ギャラリーの更新（Python標準ライブラリのみ） |
 | [tools/validate.py](tools/validate.py) | SVGとメタデータの検査（Python標準ライブラリのみ） |
 | [prototypes/](prototypes/) | 試作と制作の記録：[単色](prototypes/monochrome/)、[カラー](prototypes/color/)、初稿（[Codex](prototypes/codex/)、[Claude](prototypes/claude/)） |
-
-自治体や団体の公式素材ではありません。県章・市章は扱っていません。

@@ -1,0 +1,90 @@
+# 収録 SVG の ZIP を作り、注釈付きタグと GitHub Release を作成する。手順は docs/release.md
+name: リリースを作成
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 版（例：v0.1.0）
+        required: true
+        type: string
+
+permissions: {}
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+env:
+  VERSION: ${{ inputs.version }}
+
+jobs:
+  build:
+    name: 検証とZIPの作成
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: main から実行したか確かめる
+        if: github.ref != 'refs/heads/main'
+        run: |
+          echo "::error::main ブランチを選んで実行してください。"
+          exit 1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: 検証し、ZIPを作って原本と照合する
+        run: |
+          python3 tools/stage_release.py "$RUNNER_TEMP/release"
+          python3 tools/package_release.py "$VERSION" "$RUNNER_TEMP/release"
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: release
+          path: |
+            ${{ runner.temp }}/release/*.zip
+            ${{ runner.temp }}/release/release-notes.md
+          if-no-files-found: error
+          retention-days: 7
+
+  release:
+    name: タグとリリースの作成
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release
+          path: release
+      # 既存のリリースやタグは上書きしない。
+      # タグだけ作って止まったときは、同じコミットを指す場合に限り続きから進める。
+      - name: タグとリリースを作る
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          repo="repos/$GITHUB_REPOSITORY"
+          zip="release/okinawa-icons-$VERSION-svg.zip"
+          stop() { echo "::error::$1"; exit 1; }
+
+          found=$(gh api "$repo/releases" --paginate --jq ".[] | select(.tag_name == \"$VERSION\") | .html_url")
+          [ -z "$found" ] || stop "$VERSION のリリースか下書きがすでにあります（$found）。上書きはしません。"
+
+          tag=$(gh api "$repo/git/matching-refs/tags/$VERSION" --jq ".[] | select(.ref == \"refs/tags/$VERSION\") | .object.type + \" \" + .object.sha")
+          if [ -z "$tag" ]; then
+            sha=$(gh api "$repo/git/tags" -f tag="$VERSION" -f message="okinawa-icons $VERSION" -f object="$GITHUB_SHA" -f type=commit --jq .sha)
+            gh api "$repo/git/refs" -f ref="refs/tags/$VERSION" -f sha="$sha" --silent
+          else
+            [ "${tag%% *}" = tag ] || stop "$VERSION は注釈付きではないタグとして、すでにあります。上書きはしません。"
+            target=$(gh api "$repo/git/tags/${tag##* }" --jq .object.sha)
+            [ "$target" = "$GITHUB_SHA" ] || stop "$VERSION のタグは別のコミット（$target）を指しています。上書きはしません。"
+          fi
+
+          gh release create "$VERSION" "$zip" --repo "$GITHUB_REPOSITORY" --verify-tag --title "okinawa-icons $VERSION" --notes-file release/release-notes.md
+
+          gh release download "$VERSION" --repo "$GITHUB_REPOSITORY" --pattern "${zip##*/}" --output check.zip
+          cmp "$zip" check.zip || stop "添付したZIPが、作成したものと一致しません。"
+          echo "リリース：$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/tag/$VERSION" >> "$GITHUB_STEP_SUMMARY"

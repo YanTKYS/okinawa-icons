@@ -1,46 +1,91 @@
-# 初回リリースの準備
+# サイトの公開とリリース
 
-**現在は正式公開前の開発検証版です。** ライセンスは決定済みです（[LICENSE.md](../LICENSE.md)）。ステージングはローカルで完結し、公開やタグ作成は行いません。
+ギャラリーの公開と、SVG素材集（ZIP）のリリースは、GitHubの画面から別々に手動で実行します。どちらも `main` の内容だけを対象とし、検査に失敗すると途中で止まります。
 
-## 手元で検証する
+| 作業 | Workflow | できるもの |
+|---|---|---|
+| ギャラリーを公開・更新する | [サイトを公開](https://github.com/YanTKYS/okinawa-icons/actions/workflows/pages.yml) | <https://yantkys.github.io/okinawa-icons/> |
+| 素材集を配布する | [リリースを作成](https://github.com/YanTKYS/okinawa-icons/actions/workflows/release.yml) | 注釈付きタグと、`okinawa-icons-（版）-svg.zip` を添付した[Release](https://github.com/YanTKYS/okinawa-icons/releases) |
 
-Python 3 の標準ライブラリだけを使います。リポジトリのルートで実行してください。
+## 手順
 
-```sh
-python3 tools/stage_release.py ../okinawa-preview
-python3 -m http.server 8000 --bind 127.0.0.1 --directory ../okinawa-preview/site
+### 1. Pagesの設定を確かめる（初回だけ）
+
+リポジトリの **Settings → Pages → Build and deployment → Source** を **GitHub Actions** にします。
+
+「Deploy from a branch」のままだと、試作品や保留中の素材、開発用の文書を含む**リポジトリ全体**が公開され、`main` が変わるたびに更新されます。この設定のままでは、Workflowは公開せずに止まります。
+
+設定を切り替えても、前の内容が残ることがあります。続けて手順2を実行し、置き換えてください。すぐに公開を止めたいときは、同じ画面の「Unpublish site」を使います。その後も、手順2でまた公開できます。
+
+### 2. サイトを公開する
+
+1. **Actions → サイトを公開 → Run workflow** を開き、Branchが `main` であることを確かめて実行する。
+2. 緑のチェックが付いたら、<https://yantkys.github.io/okinawa-icons/> を開く。反映に数分かかることがある。
+3. 次を確かめる。
+   - アイコンの一覧が出て、検索、SVGとPNGの取得、「利用条件と例外」が動く。
+   - `https://yantkys.github.io/okinawa-icons/prototypes/codex/index.html` が「404」になる（開発用のファイルが公開されていない）。
+
+### 3. リリースを作る
+
+1. **Actions → リリースを作成 → Run workflow** を開き、Branchが `main` であることを確かめる。
+2. 版を `v0.1.0` の形で入れて実行する。初回は `v0.1.0`。
+3. [Releases](https://github.com/YanTKYS/okinawa-icons/releases) で、版の名前、対象のコミット、添付されたZIPを確かめる。ZIPを展開し、`README.md` とSVGが入っていることを見る。
+
+サイトとリリースで同じ内容を使うときは、間に `main` を変えずに続けて実行します。それぞれの実行画面に出るコミットが同じなら、同じ内容です。
+
+「Source code」のZIPはGitHubが自動で付けるもので、試作品なども含みます。素材集としては案内しません。
+
+## 更新するとき
+
+1. 権利・出典・未確認事項を確かめ、変更をPRで `main` に入れる。`icons/` を変えたときは `python3 tools/build_gallery.py` の結果も含める。忘れると、公開もリリースも途中で止まる。
+2. 手順2と3を実行する。版は上げる（例：題材の追加は `v0.2.0`、修正だけなら `v0.1.1`）。
+
+## 失敗したとき
+
+赤い×の付いた工程を開くと、理由が日本語で出ます。
+
+| 状態 | 対応 |
+|---|---|
+| 検査やZIPの作成で止まった | 何も公開・作成されていない。原因を直して `main` に入れ、最初から実行する |
+| 「タグとリリースの作成」で止まった | [Releases](https://github.com/YanTKYS/okinawa-icons/releases) と [Tags](https://github.com/YanTKYS/okinawa-icons/tags) を見て、どこまでできたかを確かめる |
+| ├ タグもリリースもない、またはタグだけある | 同じ実行画面の **Re-run failed jobs** で続きから進める。同じコミットのタグは、そのまま使われる |
+| ├ リリースの下書き（Draft）が残っている | 下書きを削除してから **Re-run failed jobs** を実行する |
+| └ 公開済みのリリースがある | 上書きはしない。内容に問題があれば、直して次の版を出す |
+| タグが別のコミットを指していると出た | タグは動かさず、次の版を使う |
+
+作成したZIPは、実行画面に7日間残ります。それを過ぎたときは、最初から実行します。
+
+## 公開するもの、しないもの
+
+正本は [metadata.json](../icons/metadata.json) の `included` と各題材の `styles` です。件数は自動で決まります。
+
+| | 入るもの |
+|---|---|
+| サイト | `index.html`、`license.html`、`style.css`、`app.js`、`data.js` の5ファイルだけ。ギャラリーで使うファイルを増やしたときは [stage_release.py](../tools/stage_release.py) の許可リストに加える |
+| ZIP | 収録SVG（原本と同じ内容・同じフォルダ）、使い方の `README.md`、`LICENSE.md`、`LICENSES/`、収録題材だけの `icons/metadata.json` |
+
+保留中の題材、`prototypes/`、開発用のコードと文書は、どちらにも入りません。ただし、公開リポジトリなので、GitHub上では閲覧できます。
+
+利用条件は [LICENSE.md](../LICENSE.md) のとおりです。全文の正本は `LICENSES/` で、`gallery/license.html` と食い違うと検査で止まります。条件や範囲を変えるときは、所有者の承認を得ます。
+
+出典の表示が必要な素材を加えるときは、[出典表示の仕様](design-guidelines.md#出典表示が必要な素材)に従います。`metadata.json` の `attribution` に書いた出典とライセンスは、ZIPの `README.md` とリリースの本文にも載ります。糸満市の輪郭は保留を続けます。検討するときは[問い合わせ先と質問案](licensing.md#問い合わせ先と質問案)を使います。
+
+## 手元で確かめる
+
+Python 3の標準ライブラリとGitだけを使います。リポジトリの最上位で実行します。公開やタグの作成はしません。
+
+```bash
+python3 tools/stage_release.py ../okinawa-release
 ```
 
-出力先は既存の親ディレクトリの下に、新しい名前で指定します。既存のファイルやディレクトリは上書きも削除もしません。再実行時や書き込み途中で失敗したときは別名を指定してください。生成物はコミットしません。
+```bash
+python3 tools/package_release.py v0.1.0 ../okinawa-release
+```
 
-[ステージングスクリプト](../tools/stage_release.py) は `python3 tools/build_gallery.py --check` を通じて `python3 tools/validate.py` も実行します。不整合や古いデータがあれば出力前に停止します。データが古い場合は `python3 tools/build_gallery.py` で更新し、差分を確認してから再実行してください。
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1 --directory ../okinawa-release/site
+```
 
-| 出力 | 用途 |
-|---|---|
-| `site/` | サイトのルート。入口の `index.html`、利用条件とライセンス全文の `license.html`、`style.css`、`app.js`、`data.js` のみ。ギャラリーの依存ファイルを増やしたときはスクリプトの許可リストも更新する |
-| `manifest.json` | サイト外の確認用一覧。`files` はリポジトリ基準のSVGパス、`license` は利用条件、`attribution` は出典表示が必要な題材の情報（slug別） |
+`http://127.0.0.1:8000/` を開くか、`site/index.html` を直接開いて確かめます。出力先には、まだない名前を指定します。既存のファイルは上書きしません。生成したものはコミットしません。
 
-正本は [metadata.json](../icons/metadata.json) の `included` と各題材の `styles` です。初回候補は25題材・75点です。ステージング版の `data.js` は保留名の配列を空にし、収録SVGは改行をLFに統一した原文と照合します。`held` の素材、`prototypes/`、開発記録はサイトにも素材一覧にも入りません。
-
-1. `site/index.html` を直接開く（`file://`）場合と、上のサーバーで [ローカルHTTP](http://127.0.0.1:8000/) を開く場合の両方で、CSS・JSの読み込み、比較表示、詳細、SVG・PNGの取得を確認します。確認後は Ctrl+C で停止します。
-2. 比較表示と一覧を照合し、保留素材や試作へのリンクがないこと、上部と詳細から利用条件のページを開けることを確かめます。外部の参考資料を開くにはネット接続が必要です。
-
-## 決定済みの利用条件
-
-収録アイコンはCC0 1.0、コードと文書はMITです。適用範囲と例外は [LICENSE.md](../LICENSE.md)、経緯は[ライセンスと地理データ](licensing.md)にあります。旧Codex版の輪郭は削除しました。条件や範囲を変えるときは、所有者の承認を得ます。
-
-ライセンス全文の正本は `LICENSES/` です。`gallery/license.html` にも同じ全文を載せており、食い違うと `validate.py` がエラーにします。
-
-公開リポジトリの試作は配布から外しても閲覧できます。削除後も過去のコミットには残ります。糸満市の輪郭は保留を続け、初回はオリジナルだけで進められます。将来収録を検討する際は[問い合わせ先と質問案](licensing.md#問い合わせ先と質問案)を使い、回答と日付を記録してから判断します。
-
-## 公開と更新
-
-以下は、公開の承認を得てから別途行う手順です。
-
-1. 公開版の表示に切り替えます。`gallery/index.html` の題名と上部の「正式公開前の開発検証版」、READMEの冒頭、この手順書の状態を更新し、`index.html` と `license.html` の `noindex` を外すか判断します。非公式であることと、利用条件へのリンクは維持します。
-2. 最新の main でデータを再生成し、差分をレビューします。承認済みのコミットから上記の検証をやり直し、対象コミットを記録します。
-3. GitHub Pages の Settings → Pages → Source で GitHub Actions を選ぶ方式を推奨します。公開承認後に手動実行のワークフローを用意し、対象コミットを取得して検証後、`actions/upload-pages-artifact` の `path` に生成した **`site/` だけ** を指定します。`github-pages` 環境の承認を経て `actions/deploy-pages` で公開し、プロジェクト配下の相対リンクと取得機能を再確認します。リポジトリのルートや出力先全体は指定しません。
-4. 同じコミットに注釈付きタグ `v0.1.0` を作成し、GitHub Release に `okinawa-icons-v0.1.0-svg.zip` を添付します。空の作業場所に `manifest.json` の `files` にあるSVGだけを相対パスどおりに原文でコピーし、`LICENSE.md`、`LICENSES/`、使い方、出典一覧を同梱します。展開して一覧と照合し、Release本文で添付物と除外範囲を示します。GitHubが自動生成する Source code のZIPやtar.gzには開発記録も含まれるので素材集として案内しません。PNGはサイトで個別に生成します。
-5. 更新時も権利・出典・収録差分を再確認し、再生成、検証、公開、添付物の照合を繰り返します。変更点を記録し、新しいバージョンとタグを使います。
-
-将来、出典が必要な素材を加える場合は[出典表示の仕様](design-guidelines.md#出典表示が必要な素材)に沿い、SVGの `desc`、詳細表示、一覧の `attribution` を照合します。出典・加工した旨・ライセンス名とリンクを配布物にも残し、出典を保持できないPNG取得は無効のままにします。
+Workflowで使うActionsは、GitHub公式のものだけを、コミットSHAで固定しています。更新するときは、公式リポジトリでタグとSHAを確かめ、横のコメントも直します。

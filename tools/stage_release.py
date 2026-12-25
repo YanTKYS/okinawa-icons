@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""開発検証用の静的サイトと配布候補一覧を新しいディレクトリに作る。"""
+"""公開用の静的サイトと、配布する SVG の一覧を新しいディレクトリに作る。"""
 import argparse
 import json
 import re
@@ -73,8 +73,8 @@ def main():
         (out / "site" / name).write_bytes(content)
     listing = json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
     (out / "manifest.json").write_bytes(listing.encode("utf-8"))
-    print(f"開発検証用: {out / 'site/index.html'}")
-    print(f"配布候補一覧: {out / 'manifest.json'}（SVG {len(manifest['files'])} 点）")
+    print(f"公開用サイト: {out / 'site/index.html'}")
+    print(f"配布一覧: {out / 'manifest.json'}（SVG {len(manifest['files'])} 点）")
     print(meta["license"]["note"])
 
 
