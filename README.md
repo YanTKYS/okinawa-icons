@@ -12,7 +12,7 @@
 <p align="center">
   <b><a href="https://yantkys.github.io/okinawa-icons/">ギャラリーで探す</a></b>
   ・ <b><a href="https://github.com/YanTKYS/okinawa-icons/releases/latest">ZIPでまとめて取得</a></b><br>
-  SVGと透過PNG ・ CC0 1.0 ・ 非公式の素材
+  SVGと透過PNG ・ <a href="LICENSE.md">CC0 1.0</a> ・ 非公式
 </p>
 
 ## 3つのスタイル
