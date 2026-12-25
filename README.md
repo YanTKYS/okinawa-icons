@@ -11,8 +11,8 @@
 
 <p align="center">
   <b><a href="https://yantkys.github.io/okinawa-icons/">ギャラリーで探す</a></b>
-  ・ <b><a href="https://github.com/YanTKYS/okinawa-icons/releases/latest">SVGをまとめてダウンロード</a></b>
-  ・ <a href="LICENSE.md">利用条件</a>
+  ・ <b><a href="https://github.com/YanTKYS/okinawa-icons/releases/latest">ZIPでまとめて取得</a></b><br>
+  SVGと透過PNG ・ CC0 1.0 ・ 非公式の素材
 </p>
 
 ## 3つのスタイル
@@ -20,14 +20,17 @@
 | Outline | Solid | Color |
 |:---:|:---:|:---:|
 | <img src="docs/images/style-outline.svg" width="260" alt="線で描いたシーサー、三線、ハイビスカス、ハーレー舟"> | <img src="docs/images/style-solid.svg" width="260" alt="面で描いたシーサー、三線、ハイビスカス、ハーレー舟"> | <img src="docs/images/style-color.svg" width="260" alt="配色つきのシーサー、三線、ハイビスカス、ハーレー舟"> |
-| 線で描く。細部を見せたいとき | 面で描く。文字に添えるとき | 配色つき。見出しや広報物の装飾に |
-| 24px以上・色を変えられる | 16px以上・色を変えられる | 48px以上・配色は固定 |
+| 線で描く | 面で描く | 配色つき |
+| 細部を見せる | 文字に添える | 見出しや装飾に |
+| 24px以上 | 16px以上 | 48px以上 |
+
+OutlineとSolidは色を変えられます。Colorの配色は固定です。
 
 ## 収録アイコン
 
 25題材・75点を収録しています。検索や3スタイルの比較は、[ギャラリー](https://yantkys.github.io/okinawa-icons/)が便利です。
 
-| | |
+| 分野 | アイコン |
 |---|---|
 | 文化・芸能 | <a href="icons/color/shisa.svg"><img src="icons/color/shisa.svg" width="48" height="48" alt="シーサー" title="シーサー"></a> <a href="icons/color/sanshin.svg"><img src="icons/color/sanshin.svg" width="48" height="48" alt="三線" title="三線"></a> <a href="icons/color/ishiganto.svg"><img src="icons/color/ishiganto.svg" width="48" height="48" alt="石敢當" title="石敢當"></a> <a href="icons/color/eisa.svg"><img src="icons/color/eisa.svg" width="48" height="48" alt="エイサー" title="エイサー"></a> <a href="icons/color/itoman-tug-of-war.svg"><img src="icons/color/itoman-tug-of-war.svg" width="48" height="48" alt="糸満大綱引き" title="糸満大綱引き"></a> <a href="icons/color/ryukyu-glass.svg"><img src="icons/color/ryukyu-glass.svg" width="48" height="48" alt="琉球ガラス" title="琉球ガラス"></a> <a href="icons/color/bingata.svg"><img src="icons/color/bingata.svg" width="48" height="48" alt="紅型" title="紅型"></a> |
 | 自然 | <a href="icons/color/hibiscus.svg"><img src="icons/color/hibiscus.svg" width="48" height="48" alt="ハイビスカス" title="ハイビスカス"></a> <a href="icons/color/goya.svg"><img src="icons/color/goya.svg" width="48" height="48" alt="ゴーヤー" title="ゴーヤー"></a> <a href="icons/color/shikuwasa.svg"><img src="icons/color/shikuwasa.svg" width="48" height="48" alt="シークヮーサー" title="シークヮーサー"></a> <a href="icons/color/gajumaru.svg"><img src="icons/color/gajumaru.svg" width="48" height="48" alt="ガジュマル" title="ガジュマル"></a> <a href="icons/color/deigo.svg"><img src="icons/color/deigo.svg" width="48" height="48" alt="デイゴ" title="デイゴ"></a> <a href="icons/color/sugarcane.svg"><img src="icons/color/sugarcane.svg" width="48" height="48" alt="サトウキビ" title="サトウキビ"></a> <a href="icons/color/coral.svg"><img src="icons/color/coral.svg" width="48" height="48" alt="サンゴ" title="サンゴ"></a> |
