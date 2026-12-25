@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>ヤンバルクイナ</title>
+  <path d="M5.4 4.4C6.4 2.2 9.8 2 10.8 4.6 12 7.2 15.6 6.8 18.2 9L22.25 11.8 20.4 14.4C19 17 15.6 17.8 12.4 17.2 8.4 16.4 6.6 13.4 6.6 10.4 6.6 8.8 6.4 8 5.8 6.8L1.75 7.4 5.4 4.4Z"/>
+  <path d="M6.8 10.2Q9.4 10.6 11.2 8.8M7.4 13.2Q11 13.4 13.2 10.6M9.8 16Q13.4 16 15.2 12.8"/>
+  <path d="M11 17.2 9.8 20 11 22.25H7.8M15 17 16 19.4 15.2 22.25H12.4"/>
+  <circle fill="currentColor" stroke="none" cx="7.9" cy="5" r=".9"/>
+</svg>

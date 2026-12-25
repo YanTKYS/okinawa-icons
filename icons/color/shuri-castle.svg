@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>首里城正殿</title>
+  <path fill="#DD3C41" d="M12 13H36V21H12ZM6 23H42V37H6Z"/>
+  <path fill="#FBF3E3" d="M7.8 28H10V33.4H7.8ZM12 28H14.2V33.4H12ZM33.8 28H36V33.4H33.8ZM38 28H40.2V33.4H38Z"/>
+  <path fill="#C9552F" d="M5.4 7C8.4 9.2 11.4 8.8 13.4 6.4H34.6C36.6 8.8 39.6 9.2 42.6 7 41.6 11.2 38.6 13.8 35 15H13C9.4 13.8 6.4 11.2 5.4 7Z"/>
+  <path stroke="#9E3B22" stroke-width="1" stroke-linecap="round" d="M15.6 9 14.2 13.2M19.8 9 19.4 13.2M28.2 9 28.6 13.2M32.4 9 33.8 13.2"/>
+  <path stroke="#FBF3E3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M6.8 8.2C9.8 9.6 12.2 9 14 7H34C35.8 9 38.2 9.6 41.2 8.2"/>
+  <path fill="#C9552F" d="M1.6 17.6C5 19.6 8 19.6 11 18.4H37C40 19.6 43 19.6 46.4 17.6 45.4 22 42.4 24.4 39 25.4H9C5.6 24.4 2.6 22 1.6 17.6Z"/>
+  <path stroke="#FBF3E3" stroke-width="1.4" stroke-linecap="round" d="M3 18.9C5.6 20.2 8 20.3 10.4 19.6M45 18.9C42.4 20.2 40 20.3 37.6 19.6"/>
+  <path fill="#B02A33" d="M15.4 26H32.6V37H15.4ZM13.6 15.6H34.4V17H13.6Z"/>
+  <path fill="#24262B" d="M18 28.4H30V37H18Z"/>
+  <path fill="#DD3C41" d="M19.8 27H22V37H19.8ZM26 27H28.2V37H26Z"/>
+  <path fill="#C9552F" d="M9 26.8C14.6 26.6 14.4 14.6 24 14.6S33.4 26.6 39 26.8V28.2H9Z"/>
+  <path fill="#24262B" d="M15.4 28.2C18.4 25.6 18.6 20 24 20S29.6 25.6 32.6 28.2Z"/>
+  <path fill="#F0B23A" d="M18.8 27.2C21 26.4 21.4 23 24 23S27 26.4 29.2 27.2Z"/>
+  <path stroke="#FBF3E3" stroke-width="1.8" stroke-linecap="round" d="M9.8 26.6C15.8 26 15.2 16 24 16S32.2 26 38.2 26.6"/>
+  <path fill="#3E8E4E" d="M12.4 7.4 11.6 4 13.4 4.6 13.8 2.4 15.8 4 19 4.4 17.4 6 17.8 7.4ZM35.6 7.4 36.4 4 34.6 4.6 34.2 2.4 32.2 4 29 4.4 30.6 6 30.2 7.4ZM21.2 16 20.6 11.2 22.6 12.4 24 10.2 25.4 12.4 27.4 11.2 26.8 16Z"/>
+  <path fill="#F0B23A" d="M22.6 13.6H25.4V15.8H22.6ZM14.4 5H16V6.4H14.4ZM32 5H33.6V6.4H32Z"/>
+  <path fill="#647383" d="M2 36.6H46V45.6H2Z"/>
+  <path fill="#BFE0E6" d="M18.6 36.6H29.4L33.4 45.6H14.6Z"/>
+  <path stroke="#647383" stroke-width="1" d="M17 39H31M16 41.4H32M15 43.8H33"/>
+  <path fill="#BFE0E6" d="M9.8 45V34.4L8.6 33 10.4 31 13 32V45ZM38.2 45V34.4L39.4 33 37.6 31 35 32V45Z"/>
+</svg>
