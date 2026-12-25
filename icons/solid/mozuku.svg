@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+  <title>もずく</title>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="2" d="M2 20 H22"/>
+    <path stroke-width="1.6" d="M5 20 L8.5 22.1 L12 20 L15.5 22.1 L19 20"/>
+    <path stroke-width="2.2" d="M6 19.4 C3.15 16.07 8.85 13.22 6 9.9 C4.29 7.52 7.52 6.1 6.57 3.44 M6.86 13.13 C9.23 12.94 8.28 10.28 9.8 8.95 M12.4 19.4 C9.31 15.79 15.49 12.7 12.4 9.1 C10.55 6.52 14.05 4.98 13.02 2.1 M18.2 19.4 C15.44 16.18 20.96 13.42 18.2 10.2 C16.54 7.9 19.67 6.52 18.75 3.94 M19.03 13.33 C21.33 13.14 20.41 10.57 21.88 9.28 M11.4 16.4 C9.6 16 10.2 14.4 9.4 13.4 M5.1 16.6 C3.2 16 3.8 13.4 2.2 12.4"/>
+  </g>
+</svg>

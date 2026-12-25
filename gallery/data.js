@@ -775,6 +775,132 @@ window.ICON_DATA = {
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>ちんすこう</title>\n  <path fill-rule=\"evenodd\" d=\"M2.96 7.73Q3.8 5.75 5.92 6.15Q6.76 4.17 8.87 4.58Q9.72 2.6 11.83 3.01Q12.68 1.03 14.79 1.43C17.65 -0.09 20.7 5.65 17.84 7.17Q17 9.15 14.88 8.75Q14.04 10.73 11.93 10.32Q11.08 12.3 8.97 11.89Q8.12 13.87 6.01 13.47C3.15 14.99 0.1 9.25 2.96 7.73ZM6.2 9.77A0.9 0.9 0 1 0 8 9.77 0.9 0.9 0 1 0 6.2 9.77ZM9.27 7.01A0.9 0.9 0 1 0 11.07 7.01 0.9 0.9 0 1 0 9.27 7.01ZM13.27 6.01A0.9 0.9 0 1 0 15.07 6.01 0.9 0.9 0 1 0 13.27 6.01Z\"/>\n  <path d=\"M6.06 16.83Q6.79 14.91 8.8 15.37Q9.53 13.45 11.53 13.92L13.17 15.07L12.51 16.89L14.46 17.88L14.58 19.65Q13.85 21.57 11.85 21.11Q11.11 23.03 9.11 22.57C6.25 24.09 3.2 18.35 6.06 16.83ZM12.89 13.19Q13.63 11.27 15.63 11.74Q16.36 9.82 18.37 10.28C21.23 8.76 24.28 14.5 21.42 16.02Q20.68 17.94 18.68 17.48Q17.95 19.4 15.94 18.93L15.82 17.16L13.87 16.17L14.53 14.35Z\"/>\n</svg>\n",
     "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>ちんすこう</title>\n  <path fill=\"#C08050\" d=\"M6.65 17.57Q7.28 14.29 10.35 15.6Q10.99 12.32 14.06 13.63Q14.7 10.35 17.77 11.66Q18.4 8.37 21.48 9.68Q22.11 6.4 25.19 7.71Q25.82 4.43 28.9 5.74C33.83 3.12 39.09 13.01 34.15 15.63Q33.52 18.91 30.45 17.6Q29.81 20.88 26.74 19.57Q26.1 22.85 23.03 21.54Q22.4 24.83 19.32 23.52Q18.69 26.8 15.61 25.49Q14.98 28.77 11.9 27.46C6.97 30.08 1.71 20.19 6.65 17.57ZM13.45 32.37Q14.01 29.13 17.01 30.48Q17.57 27.23 20.57 28.58Q21.13 25.34 24.13 26.69L26.9 28.71L25.83 31.81L29.13 33.54L29.39 36.58Q28.83 39.82 25.83 38.47Q25.27 41.72 22.27 40.37Q21.71 43.61 18.7 42.26C13.77 44.88 8.51 34.99 13.45 32.37ZM25.81 25.8Q26.37 22.56 29.37 23.9Q29.93 20.66 32.93 22.01Q33.49 18.77 36.49 20.12C41.42 17.5 46.68 27.38 41.75 30.01Q41.19 33.25 38.19 31.9Q37.63 35.14 34.63 33.79Q34.07 37.04 31.07 35.69L30.81 32.65L27.51 30.92L28.58 27.81Z\"/>\n  <path fill=\"#E9C58C\" d=\"M7.05 18.2Q8.15 15.8 10.76 16.22Q11.86 13.82 14.47 14.25Q15.57 11.85 18.18 12.28Q19.28 9.88 21.88 10.31Q22.99 7.91 25.59 8.34Q26.69 5.94 29.3 6.36C32.91 4.44 36.76 11.68 33.15 13.6Q32.05 16 29.44 15.58Q28.34 17.98 25.73 17.55Q24.63 19.95 22.02 19.52Q20.92 21.92 18.32 21.49Q17.21 23.89 14.61 23.46Q13.51 25.86 10.9 25.44C7.29 27.36 3.44 20.12 7.05 18.2ZM13.85 33Q14.75 30.71 17.15 31.24Q18.04 28.95 20.44 29.49Q21.34 27.2 23.74 27.74L26.03 29.07L24.83 31.57L27.62 32.64L27.59 34.98Q26.69 37.27 24.29 36.73Q23.4 39.02 21 38.48Q20.1 40.77 17.7 40.24C14.09 42.16 10.24 34.92 13.85 33ZM26.95 26.03Q27.85 23.74 30.25 24.28Q31.15 21.99 33.55 22.52Q34.44 20.23 36.84 20.77C40.45 18.85 44.3 26.09 40.69 28.01Q39.79 30.3 37.4 29.76Q36.5 32.05 34.1 31.52Q33.2 33.8 30.8 33.27L30.83 30.93L28.04 29.86L29.25 27.36Z\"/>\n  <g fill=\"#C08050\"><circle cx=\"11.7\" cy=\"19.41\" r=\"0.8\"/><circle cx=\"16.98\" cy=\"19.55\" r=\"0.8\"/><circle cx=\"19.55\" cy=\"15.01\" r=\"0.8\"/><circle cx=\"24.84\" cy=\"15.15\" r=\"0.8\"/><circle cx=\"28.22\" cy=\"10.86\" r=\"0.8\"/><circle cx=\"19.18\" cy=\"36.34\" r=\"0.8\"/><circle cx=\"21.94\" cy=\"32.16\" r=\"0.8\"/><circle cx=\"33.23\" cy=\"29.1\" r=\"0.8\"/><circle cx=\"36.16\" cy=\"24.82\" r=\"0.8\"/><circle cx=\"38\" cy=\"40\" r=\"1.3\"/><circle cx=\"33.6\" cy=\"42.6\" r=\"1\"/></g>\n</svg>\n"
    }
+  },
+  {
+   "slug": "gettou",
+   "name": {
+    "ja": "月桃",
+    "en": "Shell ginger"
+   },
+   "category": "nature",
+   "references": [
+    {
+     "title": "沖縄県「労働おきなわ」2020年夏号（No.150）目次頁 月桃の写真と解説（PDF）",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/012/037/roudouokinawa2020summer.pdf"
+    },
+    {
+     "title": "林野庁 西表森林生態系保全センター「西表島の似たもの植物」ゲットウ（PDF）",
+     "url": "https://www.rinya.maff.go.jp/kyusyu/iriomote_fc/attach/pdf/furesen5-10.pdf"
+    }
+   ],
+   "unverified": [
+    "垂れ下がる花房、先が淡紅色の白い花、長楕円形の葉という解説と写真を参照した。つぼみの先は既存パレットの赤で代用し、実物より濃い。茎の色は図案上の解釈。つぼみの数は減らし、葉は花の背景として大きく描いた。開いた花の内側は省いた。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>月桃</title>\n  <path d=\"M7 22 Q-.5 13 3.5 2 Q10.5 9 7 22 M7 22 Q9 2.5 15 2.5 Q18.3 2.5 18 7 V12.5 M6 15 L4.8 9.5\"/>\n  <path d=\"M17.6 5.5 Q12.5 6 12.2 12 Q17.8 11.5 17.6 5.5Z M18.3 5.5 Q22.5 7 22 12.5 Q17.8 11 18.3 5.5Z M18 12.5 Q14 16 17 21.5 Q21.8 17.5 18 12.5Z\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>月桃</title>\n  <path fill-rule=\"evenodd\" d=\"M6 23 Q-2 13 3 1 Q11 9 8.5 23Z M6.8 18 Q7 11 4.4 6 Q4.4 12 6.8 18Z\"/>\n  <path d=\"M9.3 20 Q9 1.4 15.3 1.2 Q19.4 1.2 19 6.5 V12 H17.4 V6.5 Q17.8 3 15.3 3 Q11 3.2 11 20Z\"/>\n  <path d=\"M16.8 5 Q10.8 6 11 13 Q17.6 12 16.8 5Z M19.7 5 Q23.6 7.5 22.8 14 Q18.4 12 19.7 5Z M18 12.6 Q12.6 17 16.8 23 Q23.2 18 18 12.6Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>月桃</title>\n  <path fill=\"#3E8E4E\" d=\"M16 46 Q-3 28 5 3 Q22 18 17 46Z\"/>\n  <path fill=\"#2C6B3A\" d=\"M16 46 Q-3 28 5 3 Q8 26 16 46Z\"/>\n  <path fill=\"#3E8E4E\" d=\"M15 46 C11 22 22 4 45 2 C50 24 42 44 15 46Z\"/>\n  <path fill=\"#2C6B3A\" d=\"M15 46 C42 44 50 24 45 2 Q41 30 15 46Z\"/>\n  <path stroke=\"#F0B23A\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M16 44 C14 24 20 9 28 8 Q34 8 33 18 V28\"/>\n  <g>\n    <g transform=\"translate(32 9.5) rotate(48)\"><path fill=\"#FBF3E3\" d=\"M0 0 C4.5 2 5 7 0 11.5 C-5 7-4.5 2 0 0Z\"/><path fill=\"#DD3C41\" d=\"M1.9 9.5 Q1.1 10.6 0 11.5 Q-1.1 10.6-1.9 9.5 Q0 8.4 1.9 9.5Z\"/></g>\n    <g transform=\"translate(33.5 11) rotate(-28)\"><path fill=\"#FBF3E3\" d=\"M0 0 C4.5 2 5 7 0 11.5 C-5 7-4.5 2 0 0Z\"/><path fill=\"#DD3C41\" d=\"M1.9 9.5 Q1.1 10.6 0 11.5 Q-1.1 10.6-1.9 9.5 Q0 8.4 1.9 9.5Z\"/></g>\n    <g transform=\"translate(33 18) rotate(42)\"><path fill=\"#FBF3E3\" d=\"M0 0 C4.5 2 5 7 0 11.5 C-5 7-4.5 2 0 0Z\"/><path fill=\"#DD3C41\" d=\"M1.9 9.5 Q1.1 10.6 0 11.5 Q-1.1 10.6-1.9 9.5 Q0 8.4 1.9 9.5Z\"/></g>\n    <g transform=\"translate(33.2 19.5) rotate(-24)\"><path fill=\"#FBF3E3\" d=\"M0 0 C4.5 2 5 7 0 11.5 C-5 7-4.5 2 0 0Z\"/><path fill=\"#DD3C41\" d=\"M1.9 9.5 Q1.1 10.6 0 11.5 Q-1.1 10.6-1.9 9.5 Q0 8.4 1.9 9.5Z\"/></g>\n    <g transform=\"translate(32.6 27) rotate(14)\"><path fill=\"#FBF3E3\" d=\"M0 0 C4.5 2 5 7 0 11.5 C-5 7-4.5 2 0 0Z\"/><path fill=\"#DD3C41\" d=\"M1.9 9.5 Q1.1 10.6 0 11.5 Q-1.1 10.6-1.9 9.5 Q0 8.4 1.9 9.5Z\"/></g>\n  </g>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "habu",
+   "name": {
+    "ja": "ハブ",
+    "en": "Habu pit viper"
+   },
+   "category": "nature",
+   "references": [
+    {
+     "title": "沖縄県衛生環境研究所「ヘビの特徴を覚えましょう」",
+     "url": "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005049/1005054.html"
+    },
+    {
+     "title": "沖縄県衛生環境研究所「ハブの見分け方」",
+     "url": "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005049/1005055.html"
+    }
+   ],
+   "unverified": [
+    "黄色か白の地に黒い網目模様という解説と写真を参照し、模様をひし形の連なりに置き換えた。頭と首の幅の差は強調した。姿勢は独自の構図。実物のヘビを見分ける用途には使えない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>ハブ</title>\n  <g transform=\"translate(.2 0)\">\n    <path d=\"M8.8 4.5 H15.5 A5.25 5.25 0 0 1 15.5 15 H7.5 A1 1 0 0 0 7.5 17 H14 Q19 17 22 20.5 Q18 21.3 14 21.3 H7.5 A5.15 5.15 0 0 1 7.5 11 H15.5 A1.4 1.4 0 0 0 15.5 8.2 H8.8 L7.5 10.2 Q3.5 9.6 1.8 7 Q1.4 6.3 1.8 5.6 Q3.5 3 7.5 2.4Z\"/>\n    <path fill=\"currentColor\" stroke=\"none\" d=\"M10.5 6.35 L11.8 5.35 L13.1 6.35 L11.8 7.35Z M14.1 6.35 L15.4 5.35 L16.7 6.35 L15.4 7.35Z M13.7 13 L15 12 L16.3 13 L15 14Z M10.1 13 L11.4 12 L12.7 13 L11.4 14Z M6.5 13 L7.8 12 L9.1 13 L7.8 14Z M6.7 19.15 L8 18.15 L9.3 19.15 L8 20.15Z M10.3 19.15 L11.6 18.15 L12.9 19.15 L11.6 20.15Z M13.9 19.15 L15.2 18.15 L16.5 19.15 L15.2 20.15Z\"/>\n    <circle fill=\"currentColor\" stroke=\"none\" cx=\"5.4\" cy=\"5.4\" r=\".85\"/>\n  </g>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>ハブ</title>\n  <g transform=\"translate(.1 0)\">\n    <path fill-rule=\"evenodd\" d=\"M9 3.8 H15.5 A5.8 5.8 0 0 1 15.5 15.4 H7.5 A.8 .8 0 0 0 7.5 17 H14 Q19 17 22.8 21 Q18 22.2 14 22.2 H7.5 A5.8 5.8 0 0 1 7.5 10.6 H15.5 A1 1 0 0 0 15.5 8.6 H9 L7.8 11 Q3 10.2 1.2 7.2 Q.7 6.2 1.2 5.2 Q3 2.2 7.8 1.4Z\n      M10.5 6.2 L12 4.85 L13.5 6.2 L12 7.55Z M14.5 6.2 L16 4.85 L17.5 6.2 L16 7.55Z M13.5 13 L15 11.65 L16.5 13 L15 14.35Z M9.5 13 L11 11.65 L12.5 13 L11 14.35Z M5.5 13 L7 11.65 L8.5 13 L7 14.35Z M6.5 19.6 L8 18.25 L9.5 19.6 L8 20.95Z M10.5 19.6 L12 18.25 L13.5 19.6 L12 20.95Z M14.5 19.6 L16 18.25 L17.5 19.6 L16 20.95Z\n      M4 4.8 L6.4 4 L5.8 5.8Z\"/>\n  </g>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>ハブ</title>\n  <path fill=\"#B06E38\" d=\"M17.5 7.5 H31 A11.75 11.75 0 0 1 31 31 H15 A1 1 0 0 0 15 33 H29 Q39 33 46 42 Q38 43.5 29 43.5 H15 A11.25 11.25 0 0 1 15 21 H31 A2 2 0 0 0 31 17 H17.5 L15 21 Q6 20 2.4 14 Q1.6 12.3 2.4 10.5 Q6 4.5 15 3.5Z\"/>\n  <path fill=\"#F0B23A\" d=\"M17 9 H31 A10.25 10.25 0 0 1 31 29.5 H15 A2.5 2.5 0 0 0 15 34.5 H29 Q37 34.5 42.2 41 Q36 42 29 42 H15 A9.75 9.75 0 0 1 15 22.5 H31 A3.5 3.5 0 0 0 31 15.5 H16.7 L14.3 19.3 Q7 18.3 3.8 13.4 Q3.3 12.3 3.8 11.2 Q7 6.2 14.3 5.2Z\"/>\n  <path stroke=\"#24262B\" stroke-width=\"1.5\" stroke-linejoin=\"round\" d=\"M18 12.2 L21 9.3 L24 12.2 L21 15.1Z M24 12.2 L27 9.3 L30 12.2 L27 15.1Z M30 13.2 L33 10.3 L36 13.2 L33 16.1Z M33.2 19 L36.2 16.1 L39.2 19 L36.2 21.9Z M29 25.2 L32 22.3 L35 25.2 L32 28.1Z M23 26 L26 23.1 L29 26 L26 28.9Z M17 26 L20 23.1 L23 26 L20 28.9Z M11 26.6 L14 23.7 L17 26.6 L14 29.5Z M6.6 31.5 L9.6 28.6 L12.6 31.5 L9.6 34.4Z M10 37.3 L13 34.4 L16 37.3 L13 40.2Z M16 38 L19 35.1 L22 38 L19 40.9Z M22 38 L25 35.1 L28 38 L25 40.9Z M28 38.2 L31 35.3 L34 38.2 L31 41.1Z\"/>\n  <path stroke=\"#24262B\" stroke-width=\"1.5\" stroke-linecap=\"round\" d=\"M9.6 8.6 L15 10.6 M9.6 15.9 L15 13.9\"/>\n  <g fill=\"#24262B\"><circle cx=\"8.4\" cy=\"9\" r=\"1.3\"/><circle cx=\"8.4\" cy=\"15.5\" r=\"1.3\"/></g>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "muchi",
+   "name": {
+    "ja": "ムーチー",
+    "en": "Muchi (rice cake in shell ginger leaf)"
+   },
+   "category": "food",
+   "references": [
+    {
+     "title": "農林水産省 うちの郷土料理「カーサームーチー 沖縄県」",
+     "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/47_9_okinawa.html"
+    },
+    {
+     "title": "沖縄県 しまくとぅば読本「年中行事」68頁 むーちー（PDF）",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/011/776/tokuhonsyoup52-85.pdf"
+    }
+   ],
+   "unverified": [
+    "長方形にした餅を月桃の葉で包み、ひもで縛るという解説と、葉を開いた白い餅の写真を参照した。端だけを開いて餅を見せる構図と結び目の形は図案上の解釈。葉は蒸した後の褐色ではなく緑で描いた。黒糖や紅芋を入れた色のものもある。単色では伝わりにくいため名称の併記を推奨。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>ムーチー</title>\n  <g transform=\"translate(.1 .6) rotate(-24 12 12)\">\n    <path d=\"M15.3 7.8 H19 Q21.8 7.8 21.8 10.5 V13.6 Q21.8 16.3 19 16.3 H15.3\"/>\n    <path d=\"M17.8 4 Q13 4 11.5 7 H3 Q2 12 3 17.3 H11.5 Q13.5 20 17.5 20 Q14.5 16.5 14.5 12 Q14.5 7.5 17.8 4Z\"/>\n    <path d=\"M7.2 7 V17.3 M7.2 7 Q3.8 6 4.5 3.6 Q6.6 3 7.2 7 Q7.8 3 9.9 3.6 Q10.6 6 7.2 7\"/>\n  </g>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>ムーチー</title>\n  <path fill-rule=\"evenodd\" transform=\"translate(1 2.2) scale(.9) rotate(-24 12 12)\" d=\"M9 5.6 H11.4 Q14.5 2.6 21 2.4 Q23.4 7 23.4 12 Q23.4 17 21 21.8 Q14.5 21.4 11.4 18.6 H9Z\n    M15.6 8 Q13.6 12 15.6 16.2 H18.8 Q21.2 16.2 21.2 13.8 V10.4 Q21.2 8 18.8 8Z\"/>\n  <path transform=\"translate(1 2.2) scale(.9) rotate(-24 12 12)\" d=\"M6.8 5.6 H2 Q.8 12 2 18.6 H6.8Z M7.9 4.6 Q3.6 4.6 4 1.6 Q6.8 .6 7.9 2.8 Q9 .6 11.8 1.6 Q12.2 4.6 7.9 4.6Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>ムーチー</title>\n  <g transform=\"translate(.4 3.6) scale(.95) rotate(-24 24 24)\">\n    <path fill=\"#2C6B3A\" d=\"M22 24 Q26 10 42.5 7.5 Q47 15 47 24 Q47 33 42.5 40.5 Q26 38 22 24Z\"/>\n    <rect fill=\"#FBF3E3\" x=\"22\" y=\"14.8\" width=\"21.5\" height=\"18.4\" rx=\"5.5\"/>\n    <path fill=\"#BFE0E6\" d=\"M27 29.7 Q37 31 43.4 26 V27.7 Q43.4 33.2 38 33.2 H27Z\"/>\n    <path fill=\"#3E8E4E\" d=\"M36.5 6.5 Q27 7 23 13 H5 Q2.6 24 5 35 H23 Q27 41 36 41.5 Q29.5 34 29.5 24 Q29.5 14 36.5 6.5Z\"/>\n    <path fill=\"#2C6B3A\" d=\"M4 28 Q17 30 29.8 27.5 Q31 35.5 36 41.5 Q27 41 23 35 H5 Q4.2 31.5 4 28Z\"/>\n    <path stroke=\"#2C6B3A\" stroke-width=\"1.2\" stroke-linecap=\"round\" d=\"M6.5 18 H11 M18 18 Q26 17 30 11.5 M6 23 H11 M18 23 H27\"/>\n    <path stroke=\"#F0B23A\" stroke-width=\"2.4\" d=\"M14.5 12.6 Q13.2 24 14.5 35.4\"/>\n    <path stroke=\"#C98A1B\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M14.5 13 Q7.5 11.5 8.5 7 Q12.5 5.5 14.5 13 Q16.5 5.5 20.5 7 Q21.5 11.5 14.5 13\"/>\n  </g>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "bakudan-kamaboko",
+   "name": {
+    "ja": "ばくだんかまぼこ",
+    "en": "Bakudan kamaboko (fish cake around a rice ball)"
+   },
+   "category": "food",
+   "references": [
+    {
+     "title": "糸満市「いとまんの特産品・名産品」かまぼこ",
+     "url": "https://www.city.itoman.lg.jp/site/kankou-navi/15968.html"
+    }
+   ],
+   "unverified": [
+    "市は「ばくだん」と紹介し、おにぎりをかまぼこでくるんだものと説明している。題材名は「かまぼこ」を補ったもの。写真の断面を参考に、かまぼこ・米・中心の具を描いた。具の種類は確認できず、色は図案上の解釈。特定の店の商品を示さない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>ばくだんかまぼこ</title>\n  <path d=\"M10.5 5.6 A6.25 6.25 0 1 1 19.5 14 M14.8 5 L16 4.8 M19.3 8.4 L19.4 9.6\"/>\n  <circle cx=\"9.8\" cy=\"14.2\" r=\"8\"/>\n  <path stroke-width=\"1.3\" d=\"M8.2 9.6 L10 9.2 M12.6 10 L13.8 11.2 M14.6 13.8 L14.2 15.6 M12.8 17.8 L11.2 18.8 M8.6 19 L7 18.2 M5.4 16.2 L4.9 14.6 M5.4 12 L6.4 10.6\"/>\n  <path fill=\"currentColor\" stroke=\"none\" d=\"M9.6 12 Q12.1 11.7 12 14.2 Q11.8 16.7 9.4 16.5 Q7.3 16.1 7.5 14 Q7.7 12.2 9.6 12Z\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>ばくだんかまぼこ</title>\n  <g transform=\"translate(.2 .8) scale(.96)\">\n    <path fill-rule=\"evenodd\" d=\"M9.8 4.2 A7.2 7.2 0 1 1 20 13.6 A10.3 10.3 0 0 0 9.8 4.2Z M14.4 3.2 L16.8 2.8 L17 4.4 L14.6 4.8Z M19.4 6.8 L21 6.6 L21.2 9 L19.6 9.2Z\"/>\n    <path fill-rule=\"evenodd\" d=\"M9.7 5.8 A8.6 8.6 0 1 1 9.7 23 A8.6 8.6 0 1 1 9.7 5.8Z M9.7 7.8 Q7.6 7.4 6.6 9 Q4 9.4 4 12 Q2.4 13.8 3.4 16 Q3.4 18.8 6 19.4 Q7.4 21.6 9.8 20.8 Q12.6 21.6 13.8 19.4 Q16.2 18.6 16 16 Q17.2 13.6 15.6 12 Q15.4 9.2 12.8 9 Q11.8 7.4 9.7 7.8Z\"/>\n    <path d=\"M9.6 11.8 Q12.7 11.4 12.5 14.4 Q12.3 17.4 9.3 17.1 Q6.7 16.7 6.9 14 Q7.2 12 9.6 11.8Z\"/>\n  </g>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>ばくだんかまぼこ</title>\n  <circle fill=\"#C98A1B\" cx=\"32\" cy=\"16\" r=\"13.5\"/>\n  <path fill=\"#B06E38\" d=\"M45.5 16 A13.5 13.5 0 0 1 32 29.5 Q28 29.5 25 27.8 Q41 27 43 8.2 Q45.5 11.5 45.5 16Z\"/>\n  <path fill=\"#F0B23A\" d=\"M22 12 Q25 5 32 5 Q27 8 25 13Z\"/>\n  <path stroke=\"#C9552F\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M31 9 L34 8.4 M38.5 12.5 L39.5 15 M34 14.5 L36 16\"/>\n  <circle fill=\"#C98A1B\" cx=\"19\" cy=\"29\" r=\"16.5\"/>\n  <circle fill=\"#F0B23A\" cx=\"19\" cy=\"29\" r=\"14.8\"/>\n  <path stroke=\"#C9552F\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M8 20.6 L9.4 19 M31.6 32 L31 34.2 M14 41.6 L16.4 42.3\"/>\n  <path fill=\"#FFFFFF\" d=\"M19 17.2 Q23 15.8 25.6 19 Q30 20 30 24.4 Q32.4 28 29.8 31.6 Q30 36.4 25.6 37.6 Q22.6 41.6 18.4 39.8 Q13.6 41 12 36.8 Q7.4 35.6 8 31 Q5.6 27 8.6 24 Q9 19.4 13.4 19 Q15.6 15.8 19 17.2Z\"/>\n  <path stroke=\"#BFE0E6\" stroke-width=\"1.7\" stroke-linecap=\"round\" d=\"M25.71 28.86 L27.87 29.9 M27.09 33.1 L26.73 35.48 M22.97 34.8 L21.47 36.67 M18.55 37.21 L17.51 39.38 M15.61 35.14 L13.24 34.77 M11.05 33.36 L9.18 31.85 M12.29 28.34 L10.13 27.3 M10.91 24.1 L11.27 21.72 M15.03 22.4 L16.53 20.53 M19.45 19.99 L20.49 17.82 M22.39 22.06 L24.76 22.43 M26.95 23.84 L28.82 25.35\"/>\n  <path fill=\"#C9552F\" d=\"M18 23.4 Q22 22 24 25.6 Q26 29 23.4 32.4 Q20.6 35.4 16.8 33.8 Q12.8 32.6 13.2 28.6 Q13.6 24.4 18 23.4Z\"/>\n  <path fill=\"#9E3B22\" d=\"M17 26.4 L20 25.6 L22 28 L19.8 29.4 L21 31.6 L17.4 31.8 L16 29.4 L18 28.4Z\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "mozuku",
+   "name": {
+    "ja": "もずく",
+    "en": "Mozuku seaweed"
+   },
+   "category": "food",
+   "references": [
+    {
+     "title": "沖縄県「沖縄の主要水産物の紹介」モズク",
+     "url": "https://www.pref.okinawa.jp/shigoto/suisangyo/1011042/1011060.html"
+    },
+    {
+     "title": "沖縄県水産海洋研究センターニュース第8号 オキナワモズクの写真（PDF）",
+     "url": "https://www.pref.okinawa.jp/fish/kenkyu/kankobutu/suikennews-data/osnews8.pdf"
+    }
+   ],
+   "unverified": [
+    "褐色から黒褐色の枝が不規則に分岐するという解説と写真を参照した。養殖網から伸びる構図とし、藻は太く、数を減らして描いた。網の目の形と、網への付き方は図案上の解釈。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>もずく</title>\n  <path d=\"M1.8 19.2 H22.2 M4.5 19.2 L8.2 22.2 L12 19.2 L15.8 22.2 L19.5 19.2\"/>\n  <path d=\"M6.3 19.2 C3.6 16.05 9 13.35 6.3 10.2 C4.68 7.95 7.74 6.6 6.84 4.08 M7.11 13.26 C9.36 13.08 8.46 10.56 9.9 9.3 M12.8 19.2 C9.8 15.7 15.8 12.7 12.8 9.2 C11 6.7 14.4 5.2 13.4 2.4 M13.7 12.6 C16.2 12.4 15.2 9.6 16.8 8.2 M18.6 19.2 C16.05 16.22 21.15 13.68 18.6 10.7 C17.07 8.57 19.96 7.3 19.11 4.92 M5.4 16.4 C3.4 16 3.9 13.6 2.4 12.6 M19.4 13.6 C21.6 13.4 20.8 11 22.2 9.8\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>もずく</title>\n  <g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path stroke-width=\"2\" d=\"M2 20 H22\"/>\n    <path stroke-width=\"1.6\" d=\"M5 20 L8.5 22.1 L12 20 L15.5 22.1 L19 20\"/>\n    <path stroke-width=\"2.2\" d=\"M6 19.4 C3.15 16.07 8.85 13.22 6 9.9 C4.29 7.52 7.52 6.1 6.57 3.44 M6.86 13.13 C9.23 12.94 8.28 10.28 9.8 8.95 M12.4 19.4 C9.31 15.79 15.49 12.7 12.4 9.1 C10.55 6.52 14.05 4.98 13.02 2.1 M18.2 19.4 C15.44 16.18 20.96 13.42 18.2 10.2 C16.54 7.9 19.67 6.52 18.75 3.94 M19.03 13.33 C21.33 13.14 20.41 10.57 21.88 9.28 M11.4 16.4 C9.6 16 10.2 14.4 9.4 13.4 M5.1 16.6 C3.2 16 3.8 13.4 2.2 12.4\"/>\n  </g>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>もずく</title>\n  <path stroke=\"#647383\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M4 39 L12 45 L20 39 L28 45 L36 39 L44 45 M4 45 L12 39 L20 45 L28 39 L36 45 L44 39\"/>\n  <path stroke=\"#7D4926\" stroke-width=\"2.4\" stroke-linecap=\"round\" d=\"M17.5 41 C22.75 34.88 12.25 29.62 17.5 23.5 C20.65 19.12 14.7 16.5 16.45 11.6 M15.93 29.45 C11.55 29.1 13.3 24.2 10.5 21.75 M19.07 35.75 C23.45 34.7 21.35 29.45 24.15 27 M34 41 C38.8 35.4 29.2 30.6 34 25 C36.88 21 31.44 18.6 33.04 14.12 M32.56 30.44 C28.56 30.12 30.16 25.64 27.6 23.4 M35.44 36.2 C39.44 35.24 37.52 30.44 40.08 28.2\"/>\n  <path stroke=\"#B06E38\" stroke-width=\"2.8\" stroke-linecap=\"round\" d=\"M10.5 41 C4.65 34.17 16.35 28.33 10.5 21.5 C6.99 16.62 13.62 13.7 11.67 8.24 M12.25 28.13 C17.13 27.74 15.18 22.28 18.3 19.55 M8.75 35.15 C3.87 33.98 6.21 28.13 3.09 25.4 M24.5 41 C17.75 33.12 31.25 26.38 24.5 18.5 C20.45 12.88 28.1 9.5 25.85 3.2 M26.52 26.15 C32.15 25.7 29.9 19.4 33.5 16.25 M22.48 34.25 C16.85 32.9 19.55 26.15 15.95 23 M37 41 C31.3 34.35 42.7 28.65 37 22 C33.58 17.25 40.04 14.4 38.14 9.08 M38.71 28.46 C43.46 28.08 41.56 22.76 44.6 20.1 M35.29 35.3 C30.54 34.16 32.82 28.46 29.78 25.8\"/>\n  <path stroke=\"#647383\" stroke-width=\"2.6\" stroke-linecap=\"round\" d=\"M3 42 H45\"/>\n</svg>\n"
+   }
   }
  ],
  "held": [
