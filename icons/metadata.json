@@ -130,6 +130,11 @@
       "name": "紅いも",
       "hex": "#995098",
       "use": "inner"
+    },
+    {
+      "name": "焼き菓子",
+      "hex": "#E9C58C",
+      "use": "inner"
     }
   ],
   "icons": [
@@ -805,6 +810,149 @@
       ],
       "unverified": [
         "琉球石灰岩を加工した壁の例と、石を多角形に整えて組み合わせる解説を参照した。大隅郭の石材は古期石灰岩。石の組み方や表面のくぼみ、色は図案上の表現で、特定の史跡や工法は示さない。"
+      ]
+    },
+    {
+      "slug": "ryukyu-hanagasa",
+      "name": {
+        "ja": "琉球舞踊の花笠",
+        "en": "Hanagasa (flower hat of Ryukyuan dance)"
+      },
+      "category": "culture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄の伝統芸能」琉球舞踊四つ竹の写真",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002688/1002691.html"
+        },
+        {
+          "title": "首里城公園「舞への誘い 特別公演」2018年、花笠をかぶった踊りの写真（PDF）",
+          "url": "https://oki-park.jp/shurijo_fes2018/pdf/181015_mai.pdf"
+        }
+      ],
+      "unverified": [
+        "四つ竹の写真で、赤い花弁、縁に並ぶ青い三角の模様、中央のひだのある赤い部分を確認した。笠だけでは用途が伝わりにくいため、かぶった姿で表した。模様の数と金色の線、人物の衣装は簡略化した。各部の名称と意味、流派や演目による違いは確認していない。"
+      ]
+    },
+    {
+      "slug": "yachimun",
+      "name": {
+        "ja": "やちむん",
+        "en": "Yachimun (Okinawan pottery, dachibin flask)"
+      },
+      "category": "culture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄の伝統工芸」焼物（ヤチムン）の説明",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002688/1002692.html"
+        },
+        {
+          "title": "沖縄県「令和6年度 工芸産業振興施策の概要」工芸品産地概況、陶器の製品の特性（抱瓶など、PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/036/233/05.pdf"
+        },
+        {
+          "title": "沖縄県「令和6年度 工芸産業振興施策の概要」壺屋焼の技術・技法（線彫りなど、PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/036/233/bunkatuban001.pdf"
+        },
+        {
+          "title": "首里城公園「泡盛をめぐる歴史と文化展」線彫線条文抱瓶の写真と解説",
+          "url": "https://oki-park.jp/shurijo/events/detail/8151"
+        }
+      ],
+      "unverified": [
+        "沖縄独特の器として県の資料が挙げる抱瓶（だちびん）で表した。三日月形の胴、口の広い首、端の注ぎ口、紐を通す耳を写真で確認し、単色では耳を省いた。首は長めに、胴の弧は浅くした。魚の図は独自に描いたもので、抱瓶の代表的な文様かは確認していない。色は図案上の解釈で、特定の作品、作家、窯元を示さない。"
+      ]
+    },
+    {
+      "slug": "shuri-castle",
+      "name": {
+        "ja": "首里城正殿",
+        "en": "Shuri Castle Seiden (main hall)"
+      },
+      "category": "architecture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県の首里城学習教材（2025年、PDF）2頁 正殿の正面の図版と「唐破風」の説明",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/031/843/kyouzai2025.pdf"
+        },
+        {
+          "title": "首里城公園「首里城正殿・正殿遺構」外観と龍柱の解説",
+          "url": "https://oki-park.jp/shurijo/info/6466/6471"
+        }
+      ],
+      "unverified": [
+        "2026年12月に、2025年の教材の図版と、2019年に焼失した正殿の解説を参照した。図版の時点と、2026年に完成した正殿との細部の違いは確認していない。外観2階建て（内部は3階）の二重の屋根、中央の唐破風、石段を残し、Colorには屋根の龍の飾りと石の龍柱も描いた。横幅を縮めて柱と窓の数を減らした。公式のロゴや図柄は参照していない。"
+      ]
+    },
+    {
+      "slug": "okinawa-rail",
+      "name": {
+        "ja": "ヤンバルクイナ",
+        "en": "Okinawa rail (Yanbaru kuina)"
+      },
+      "category": "nature",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「美ら島沖縄」おきなわの彩鳥「ヤンバルクイナ」の写真と解説（PDF）",
+          "url": "https://www.pref.okinawa.jp/churahome/pdf/1003/12-13.pdf"
+        },
+        {
+          "title": "環境省「第5次レッドデータブック」ヤンバルクイナ、形態の記述（PDF）",
+          "url": "https://www.env.go.jp/nature/kisho/5th-rl-2026/BI0018_RDB5th.pdf"
+        }
+      ],
+      "unverified": [
+        "写真で、赤い嘴と脚、目の後ろの白い線、黒地に白い横縞の胸と腹、褐色の背を確認した。縞は太くして数を減らし、足の指は省いた。資料で暗いオリーブ褐色とされる背は、パレットの茶で代用した。単色では目の後ろの白い線を省いた。"
+      ]
+    },
+    {
+      "slug": "chinsuko",
+      "name": {
+        "ja": "ちんすこう",
+        "en": "Chinsuko (Okinawan shortbread)"
+      },
+      "category": "food",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「優良県産品」2020年版 2頁 石垣の塩ちんすこうの写真（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/040/124/2020_yuryokensanhinguide.pdf"
+        },
+        {
+          "title": "沖縄県「優良県産品」2018年版 10頁 やんばる緑茶ちんすこうの写真（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/040/124/2018_yuryokensanhinguide.pdf"
+        }
+      ],
+      "unverified": [
+        "商品の写真で、細長く、縁に細かな凹凸がある形を確認した。凹凸は大きくして数を減らした。割れた形と表面の点は、もろい食感を表す図案上の表現。形は製造者により異なり、代表的な形の定義は確認していない。"
       ]
     },
     {
