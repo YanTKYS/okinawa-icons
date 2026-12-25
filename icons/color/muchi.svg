@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>ムーチー</title>
+  <g transform="translate(.4 3.6) scale(.95) rotate(-24 24 24)">
+    <path fill="#2C6B3A" d="M22 24 Q26 10 42.5 7.5 Q47 15 47 24 Q47 33 42.5 40.5 Q26 38 22 24Z"/>
+    <rect fill="#FBF3E3" x="22" y="14.8" width="21.5" height="18.4" rx="5.5"/>
+    <path fill="#BFE0E6" d="M27 29.7 Q37 31 43.4 26 V27.7 Q43.4 33.2 38 33.2 H27Z"/>
+    <path fill="#3E8E4E" d="M36.5 6.5 Q27 7 23 13 H5 Q2.6 24 5 35 H23 Q27 41 36 41.5 Q29.5 34 29.5 24 Q29.5 14 36.5 6.5Z"/>
+    <path fill="#2C6B3A" d="M4 28 Q17 30 29.8 27.5 Q31 35.5 36 41.5 Q27 41 23 35 H5 Q4.2 31.5 4 28Z"/>
+    <path stroke="#2C6B3A" stroke-width="1.2" stroke-linecap="round" d="M6.5 18 H11 M18 18 Q26 17 30 11.5 M6 23 H11 M18 23 H27"/>
+    <path stroke="#F0B23A" stroke-width="2.4" d="M14.5 12.6 Q13.2 24 14.5 35.4"/>
+    <path stroke="#C98A1B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M14.5 13 Q7.5 11.5 8.5 7 Q12.5 5.5 14.5 13 Q16.5 5.5 20.5 7 Q21.5 11.5 14.5 13"/>
+  </g>
+</svg>

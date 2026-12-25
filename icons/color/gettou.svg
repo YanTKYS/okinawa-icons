@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>月桃</title>
+  <path fill="#3E8E4E" d="M16 46 Q-3 28 5 3 Q22 18 17 46Z"/>
+  <path fill="#2C6B3A" d="M16 46 Q-3 28 5 3 Q8 26 16 46Z"/>
+  <path fill="#3E8E4E" d="M15 46 C11 22 22 4 45 2 C50 24 42 44 15 46Z"/>
+  <path fill="#2C6B3A" d="M15 46 C42 44 50 24 45 2 Q41 30 15 46Z"/>
+  <path stroke="#F0B23A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M16 44 C14 24 20 9 28 8 Q34 8 33 18 V28"/>
+  <g>
+    <g transform="translate(32 9.5) rotate(48)"><path fill="#FBF3E3" d="M0 0 C4.5 2 5 7 0 11.5 C-5 7-4.5 2 0 0Z"/><path fill="#DD3C41" d="M1.9 9.5 Q1.1 10.6 0 11.5 Q-1.1 10.6-1.9 9.5 Q0 8.4 1.9 9.5Z"/></g>
+    <g transform="translate(33.5 11) rotate(-28)"><path fill="#FBF3E3" d="M0 0 C4.5 2 5 7 0 11.5 C-5 7-4.5 2 0 0Z"/><path fill="#DD3C41" d="M1.9 9.5 Q1.1 10.6 0 11.5 Q-1.1 10.6-1.9 9.5 Q0 8.4 1.9 9.5Z"/></g>
+    <g transform="translate(33 18) rotate(42)"><path fill="#FBF3E3" d="M0 0 C4.5 2 5 7 0 11.5 C-5 7-4.5 2 0 0Z"/><path fill="#DD3C41" d="M1.9 9.5 Q1.1 10.6 0 11.5 Q-1.1 10.6-1.9 9.5 Q0 8.4 1.9 9.5Z"/></g>
+    <g transform="translate(33.2 19.5) rotate(-24)"><path fill="#FBF3E3" d="M0 0 C4.5 2 5 7 0 11.5 C-5 7-4.5 2 0 0Z"/><path fill="#DD3C41" d="M1.9 9.5 Q1.1 10.6 0 11.5 Q-1.1 10.6-1.9 9.5 Q0 8.4 1.9 9.5Z"/></g>
+    <g transform="translate(32.6 27) rotate(14)"><path fill="#FBF3E3" d="M0 0 C4.5 2 5 7 0 11.5 C-5 7-4.5 2 0 0Z"/><path fill="#DD3C41" d="M1.9 9.5 Q1.1 10.6 0 11.5 Q-1.1 10.6-1.9 9.5 Q0 8.4 1.9 9.5Z"/></g>
+  </g>
+</svg>

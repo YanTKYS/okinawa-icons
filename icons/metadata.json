@@ -956,6 +956,137 @@
       ]
     },
     {
+      "slug": "gettou",
+      "name": {
+        "ja": "月桃",
+        "en": "Shell ginger"
+      },
+      "category": "nature",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「労働おきなわ」2020年夏号（No.150）目次頁 月桃の写真と解説（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/012/037/roudouokinawa2020summer.pdf"
+        },
+        {
+          "title": "林野庁 西表森林生態系保全センター「西表島の似たもの植物」ゲットウ（PDF）",
+          "url": "https://www.rinya.maff.go.jp/kyusyu/iriomote_fc/attach/pdf/furesen5-10.pdf"
+        }
+      ],
+      "unverified": [
+        "垂れ下がる花房、先が淡紅色の白い花、長楕円形の葉という解説と写真を参照した。つぼみの先は既存パレットの赤で代用し、実物より濃い。茎の色は図案上の解釈。つぼみの数は減らし、葉は花の背景として大きく描いた。開いた花の内側は省いた。"
+      ]
+    },
+    {
+      "slug": "habu",
+      "name": {
+        "ja": "ハブ",
+        "en": "Habu pit viper"
+      },
+      "category": "nature",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県衛生環境研究所「ヘビの特徴を覚えましょう」",
+          "url": "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005049/1005054.html"
+        },
+        {
+          "title": "沖縄県衛生環境研究所「ハブの見分け方」",
+          "url": "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005049/1005055.html"
+        }
+      ],
+      "unverified": [
+        "黄色か白の地に黒い網目模様という解説と写真を参照し、模様をひし形の連なりに置き換えた。頭と首の幅の差は強調した。姿勢は独自の構図。実物のヘビを見分ける用途には使えない。"
+      ]
+    },
+    {
+      "slug": "muchi",
+      "name": {
+        "ja": "ムーチー",
+        "en": "Muchi (rice cake in shell ginger leaf)"
+      },
+      "category": "food",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "農林水産省 うちの郷土料理「カーサームーチー 沖縄県」",
+          "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/47_9_okinawa.html"
+        },
+        {
+          "title": "沖縄県 しまくとぅば読本「年中行事」68頁 むーちー（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/011/776/tokuhonsyoup52-85.pdf"
+        }
+      ],
+      "unverified": [
+        "長方形にした餅を月桃の葉で包み、ひもで縛るという解説と、葉を開いた白い餅の写真を参照した。端だけを開いて餅を見せる構図と結び目の形は図案上の解釈。葉は蒸した後の褐色ではなく緑で描いた。黒糖や紅芋を入れた色のものもある。単色では伝わりにくいため名称の併記を推奨。"
+      ]
+    },
+    {
+      "slug": "bakudan-kamaboko",
+      "name": {
+        "ja": "ばくだんかまぼこ",
+        "en": "Bakudan kamaboko (fish cake around a rice ball)"
+      },
+      "category": "food",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "糸満市「いとまんの特産品・名産品」かまぼこ",
+          "url": "https://www.city.itoman.lg.jp/site/kankou-navi/15968.html"
+        }
+      ],
+      "unverified": [
+        "市は「ばくだん」と紹介し、おにぎりをかまぼこでくるんだものと説明している。題材名は「かまぼこ」を補ったもの。写真の断面を参考に、かまぼこ・米・中心の具を描いた。具の種類は確認できず、色は図案上の解釈。特定の店の商品を示さない。"
+      ]
+    },
+    {
+      "slug": "mozuku",
+      "name": {
+        "ja": "もずく",
+        "en": "Mozuku seaweed"
+      },
+      "category": "food",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄の主要水産物の紹介」モズク",
+          "url": "https://www.pref.okinawa.jp/shigoto/suisangyo/1011042/1011060.html"
+        },
+        {
+          "title": "沖縄県水産海洋研究センターニュース第8号 オキナワモズクの写真（PDF）",
+          "url": "https://www.pref.okinawa.jp/fish/kenkyu/kankobutu/suikennews-data/osnews8.pdf"
+        }
+      ],
+      "unverified": [
+        "褐色から黒褐色の枝が不規則に分岐するという解説と写真を参照した。養殖網から伸びる構図とし、藻は太く、数を減らして描いた。網の目の形と、網への付き方は図案上の解釈。"
+      ]
+    },
+    {
       "slug": "itoman-outline",
       "name": {
         "ja": "糸満市の輪郭",
