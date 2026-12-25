@@ -1,91 +1,108 @@
-# 沖縄・糸満アイコン
+<p align="center">
+  <a href="https://yantkys.github.io/okinawa-icons/"><img src="docs/images/readme-banner.svg" width="100%" alt="シーサー、三線、ハイビスカス、ハーレー舟など、収録アイコンの一部"></a>
+</p>
 
-沖縄県と糸満市を題材にした、SVGアイコンのライブラリです。広報資料やWebで、地域らしさを伝えるために使うことを目指しています。
+<h1 align="center">沖縄・糸満アイコン</h1>
 
-## 使ってみる
+<p align="center">
+  沖縄と糸満の文化・自然・食・海・建築を描いた、無料のアイコン素材です。<br>
+  広報紙、掲示物、資料、Webに、個人でも仕事でも使えます。
+</p>
 
-- **探して1点ずつ使う**：[ギャラリー](https://yantkys.github.io/okinawa-icons/)で検索し、SVGか透過PNGで取得する。色も変えられる。
-- **まとめて使う**：[Releases](https://github.com/YanTKYS/okinawa-icons/releases)の `okinawa-icons-（版）-svg.zip` に、全アイコンのSVGと使い方が入っている。「Source code」は開発用で、素材集ではない。
-
-アイコンは **CC0 1.0** で、作者の表示なしに、改変や商用も含めて使えます。コードと文書はMITです。試作品と保留中の題材は対象外です。詳しくは [LICENSE.md](LICENSE.md) をご覧ください。
-
-自治体や団体の公式素材ではなく、公認を受けたものでもありません。県章・市章は扱っていません。
-
-## 収録状況
-
-| 題材 | Outline | Solid | Color |
-|---|:---:|:---:|:---:|
-| シーサー `shisa` | [収録](icons/outline/shisa.svg) | [収録](icons/solid/shisa.svg) | <img src="icons/color/shisa.svg" width="48" alt="Color"> [収録](icons/color/shisa.svg) |
-| 三線 `sanshin` | [収録](icons/outline/sanshin.svg) | [収録](icons/solid/sanshin.svg) | <img src="icons/color/sanshin.svg" width="48" alt="Color"> [収録](icons/color/sanshin.svg) |
-| ハイビスカス `hibiscus` | [収録](icons/outline/hibiscus.svg) | [収録](icons/solid/hibiscus.svg) | <img src="icons/color/hibiscus.svg" width="48" alt="Color"> [収録](icons/color/hibiscus.svg) |
-| ハーレー舟 `hare-boat` | [収録](icons/outline/hare-boat.svg) | [収録](icons/solid/hare-boat.svg) | <img src="icons/color/hare-boat.svg" width="48" alt="Color"> [収録](icons/color/hare-boat.svg) |
-| ミーカガン `mikagan` | [収録](icons/outline/mikagan.svg) | [収録](icons/solid/mikagan.svg) | <img src="icons/color/mikagan.svg" width="48" alt="Color"> [収録](icons/color/mikagan.svg) |
-| ゴーヤー `goya` | [収録](icons/outline/goya.svg) | [収録](icons/solid/goya.svg) | <img src="icons/color/goya.svg" width="48" alt="Color"> [収録](icons/color/goya.svg) |
-| シークヮーサー `shikuwasa` | [収録](icons/outline/shikuwasa.svg) | [収録](icons/solid/shikuwasa.svg) | <img src="icons/color/shikuwasa.svg" width="48" alt="Color"> [収録](icons/color/shikuwasa.svg) |
-| 沖縄そば `okinawa-soba` | [収録](icons/outline/okinawa-soba.svg) | [収録](icons/solid/okinawa-soba.svg) | <img src="icons/color/okinawa-soba.svg" width="48" alt="Color"> [収録](icons/color/okinawa-soba.svg) |
-| サーターアンダギー `sata-andagi` | [収録](icons/outline/sata-andagi.svg) | [収録](icons/solid/sata-andagi.svg) | <img src="icons/color/sata-andagi.svg" width="48" alt="Color"> [収録](icons/color/sata-andagi.svg) |
-| ガジュマル `gajumaru` | [収録](icons/outline/gajumaru.svg) | [収録](icons/solid/gajumaru.svg) | <img src="icons/color/gajumaru.svg" width="48" alt="Color"> [収録](icons/color/gajumaru.svg) |
-| 赤瓦屋根 `akagawara-roof` | [収録](icons/outline/akagawara-roof.svg) | [収録](icons/solid/akagawara-roof.svg) | <img src="icons/color/akagawara-roof.svg" width="48" alt="Color"> [収録](icons/color/akagawara-roof.svg) |
-| 石敢當 `ishiganto` | [収録](icons/outline/ishiganto.svg) | [収録](icons/solid/ishiganto.svg) | <img src="icons/color/ishiganto.svg" width="48" alt="Color"> [収録](icons/color/ishiganto.svg) |
-| エイサー `eisa` | [収録](icons/outline/eisa.svg) | [収録](icons/solid/eisa.svg) | <img src="icons/color/eisa.svg" width="48" alt="Color"> [収録](icons/color/eisa.svg) |
-| 糸満大綱引き `itoman-tug-of-war` | [収録](icons/outline/itoman-tug-of-war.svg) | [収録](icons/solid/itoman-tug-of-war.svg) | <img src="icons/color/itoman-tug-of-war.svg" width="48" alt="Color"> [収録](icons/color/itoman-tug-of-war.svg) |
-| 白銀堂 `hakugindo` | [収録](icons/outline/hakugindo.svg) | [収録](icons/solid/hakugindo.svg) | <img src="icons/color/hakugindo.svg" width="48" alt="Color"> [収録](icons/color/hakugindo.svg) |
-| デイゴ `deigo` | [収録](icons/outline/deigo.svg) | [収録](icons/solid/deigo.svg) | <img src="icons/color/deigo.svg" width="48" alt="Color"> [収録](icons/color/deigo.svg) |
-| サトウキビ `sugarcane` | [収録](icons/outline/sugarcane.svg) | [収録](icons/solid/sugarcane.svg) | <img src="icons/color/sugarcane.svg" width="48" alt="Color"> [収録](icons/color/sugarcane.svg) |
-| サンゴ `coral` | [収録](icons/outline/coral.svg) | [収録](icons/solid/coral.svg) | <img src="icons/color/coral.svg" width="48" alt="Color"> [収録](icons/color/coral.svg) |
-| 琉球ガラス `ryukyu-glass` | [収録](icons/outline/ryukyu-glass.svg) | [収録](icons/solid/ryukyu-glass.svg) | <img src="icons/color/ryukyu-glass.svg" width="48" alt="Color"> [収録](icons/color/ryukyu-glass.svg) |
-| サバニ `sabani` | [収録](icons/outline/sabani.svg) | [収録](icons/solid/sabani.svg) | <img src="icons/color/sabani.svg" width="48" alt="Color"> [収録](icons/color/sabani.svg) |
-| 紅いも `beni-imo` | [収録](icons/outline/beni-imo.svg) | [収録](icons/solid/beni-imo.svg) | <img src="icons/color/beni-imo.svg" width="48" alt="Color"> [収録](icons/color/beni-imo.svg) |
-| 海ぶどう `umi-budo` | [収録](icons/outline/umi-budo.svg) | [収録](icons/solid/umi-budo.svg) | <img src="icons/color/umi-budo.svg" width="48" alt="Color"> [収録](icons/color/umi-budo.svg) |
-| 泡盛 `awamori` | [収録](icons/outline/awamori.svg) | [収録](icons/solid/awamori.svg) | <img src="icons/color/awamori.svg" width="48" alt="Color"> [収録](icons/color/awamori.svg) |
-| 紅型 `bingata` | [収録](icons/outline/bingata.svg) | [収録](icons/solid/bingata.svg) | <img src="icons/color/bingata.svg" width="48" alt="Color"> [収録](icons/color/bingata.svg) |
-| 石垣（琉球石灰岩） `ryukyu-stone-wall` | [収録](icons/outline/ryukyu-stone-wall.svg) | [収録](icons/solid/ryukyu-stone-wall.svg) | <img src="icons/color/ryukyu-stone-wall.svg" width="48" alt="Color"> [収録](icons/color/ryukyu-stone-wall.svg) |
-| 糸満市の輪郭 `itoman-outline` | 保留 | 保留 | 保留 |
-
-糸満市の輪郭は、地理データの手続きを確認できていないため保留しています（[理由](docs/licensing.md#2-糸満市の輪郭保留)）。題材ごとの参考資料と未確認事項は [metadata.json](icons/metadata.json) にあります。
+<p align="center">
+  <b><a href="https://yantkys.github.io/okinawa-icons/">ギャラリーで探す</a></b>
+  ・ <b><a href="https://github.com/YanTKYS/okinawa-icons/releases/latest">SVGをまとめてダウンロード</a></b>
+  ・ <a href="LICENSE.md">利用条件</a>
+</p>
 
 ## 3つのスタイル
 
-| スタイル | 特徴 | 推奨サイズ | 色 |
-|---|---|---|---|
-| Outline | 線で描く。細部を見せたいとき | 24px以上 | 文字色に合わせられる |
-| Solid | 面で描く。文字に添えるとき | 16px以上 | 文字色に合わせられる |
-| Color | 広報物や見出しの装飾に | 48px以上 | 固定 |
+| Outline | Solid | Color |
+|:---:|:---:|:---:|
+| <img src="docs/images/style-outline.svg" width="260" alt="線で描いたシーサー、三線、ハイビスカス、ハーレー舟"> | <img src="docs/images/style-solid.svg" width="260" alt="面で描いたシーサー、三線、ハイビスカス、ハーレー舟"> | <img src="docs/images/style-color.svg" width="260" alt="配色つきのシーサー、三線、ハイビスカス、ハーレー舟"> |
+| 線で描く。細部を見せたいとき | 面で描く。文字に添えるとき | 配色つき。見出しや広報物の装飾に |
+| 24px以上・色を変えられる | 16px以上・色を変えられる | 48px以上・配色は固定 |
+
+## 収録アイコン
+
+25題材・75点を収録しています。検索や3スタイルの比較は、[ギャラリー](https://yantkys.github.io/okinawa-icons/)が便利です。
+
+| | |
+|---|---|
+| 文化・芸能 | <a href="icons/color/shisa.svg"><img src="icons/color/shisa.svg" width="48" height="48" alt="シーサー" title="シーサー"></a> <a href="icons/color/sanshin.svg"><img src="icons/color/sanshin.svg" width="48" height="48" alt="三線" title="三線"></a> <a href="icons/color/ishiganto.svg"><img src="icons/color/ishiganto.svg" width="48" height="48" alt="石敢當" title="石敢當"></a> <a href="icons/color/eisa.svg"><img src="icons/color/eisa.svg" width="48" height="48" alt="エイサー" title="エイサー"></a> <a href="icons/color/itoman-tug-of-war.svg"><img src="icons/color/itoman-tug-of-war.svg" width="48" height="48" alt="糸満大綱引き" title="糸満大綱引き"></a> <a href="icons/color/ryukyu-glass.svg"><img src="icons/color/ryukyu-glass.svg" width="48" height="48" alt="琉球ガラス" title="琉球ガラス"></a> <a href="icons/color/bingata.svg"><img src="icons/color/bingata.svg" width="48" height="48" alt="紅型" title="紅型"></a> |
+| 自然 | <a href="icons/color/hibiscus.svg"><img src="icons/color/hibiscus.svg" width="48" height="48" alt="ハイビスカス" title="ハイビスカス"></a> <a href="icons/color/goya.svg"><img src="icons/color/goya.svg" width="48" height="48" alt="ゴーヤー" title="ゴーヤー"></a> <a href="icons/color/shikuwasa.svg"><img src="icons/color/shikuwasa.svg" width="48" height="48" alt="シークヮーサー" title="シークヮーサー"></a> <a href="icons/color/gajumaru.svg"><img src="icons/color/gajumaru.svg" width="48" height="48" alt="ガジュマル" title="ガジュマル"></a> <a href="icons/color/deigo.svg"><img src="icons/color/deigo.svg" width="48" height="48" alt="デイゴ" title="デイゴ"></a> <a href="icons/color/sugarcane.svg"><img src="icons/color/sugarcane.svg" width="48" height="48" alt="サトウキビ" title="サトウキビ"></a> <a href="icons/color/coral.svg"><img src="icons/color/coral.svg" width="48" height="48" alt="サンゴ" title="サンゴ"></a> |
+| 海・漁業 | <a href="icons/color/hare-boat.svg"><img src="icons/color/hare-boat.svg" width="48" height="48" alt="ハーレー舟" title="ハーレー舟"></a> <a href="icons/color/mikagan.svg"><img src="icons/color/mikagan.svg" width="48" height="48" alt="ミーカガン" title="ミーカガン"></a> <a href="icons/color/sabani.svg"><img src="icons/color/sabani.svg" width="48" height="48" alt="サバニ" title="サバニ"></a> |
+| 食文化 | <a href="icons/color/okinawa-soba.svg"><img src="icons/color/okinawa-soba.svg" width="48" height="48" alt="沖縄そば" title="沖縄そば"></a> <a href="icons/color/sata-andagi.svg"><img src="icons/color/sata-andagi.svg" width="48" height="48" alt="サーターアンダギー" title="サーターアンダギー"></a> <a href="icons/color/beni-imo.svg"><img src="icons/color/beni-imo.svg" width="48" height="48" alt="紅いも" title="紅いも"></a> <a href="icons/color/umi-budo.svg"><img src="icons/color/umi-budo.svg" width="48" height="48" alt="海ぶどう" title="海ぶどう"></a> <a href="icons/color/awamori.svg"><img src="icons/color/awamori.svg" width="48" height="48" alt="泡盛" title="泡盛"></a> |
+| 建築 | <a href="icons/color/akagawara-roof.svg"><img src="icons/color/akagawara-roof.svg" width="48" height="48" alt="赤瓦屋根" title="赤瓦屋根"></a> <a href="icons/color/hakugindo.svg"><img src="icons/color/hakugindo.svg" width="48" height="48" alt="白銀堂" title="白銀堂"></a> <a href="icons/color/ryukyu-stone-wall.svg"><img src="icons/color/ryukyu-stone-wall.svg" width="48" height="48" alt="石垣（琉球石灰岩）" title="石垣（琉球石灰岩）"></a> |
+
+<details>
+<summary>全題材の名前とSVGファイル</summary>
+
+| 題材 | ファイル名 | Outline | Solid | Color |
+|---|---|:---:|:---:|:---:|
+| シーサー | `shisa` | [SVG](icons/outline/shisa.svg) | [SVG](icons/solid/shisa.svg) | [SVG](icons/color/shisa.svg) |
+| 三線 | `sanshin` | [SVG](icons/outline/sanshin.svg) | [SVG](icons/solid/sanshin.svg) | [SVG](icons/color/sanshin.svg) |
+| ハイビスカス | `hibiscus` | [SVG](icons/outline/hibiscus.svg) | [SVG](icons/solid/hibiscus.svg) | [SVG](icons/color/hibiscus.svg) |
+| ハーレー舟 | `hare-boat` | [SVG](icons/outline/hare-boat.svg) | [SVG](icons/solid/hare-boat.svg) | [SVG](icons/color/hare-boat.svg) |
+| ミーカガン | `mikagan` | [SVG](icons/outline/mikagan.svg) | [SVG](icons/solid/mikagan.svg) | [SVG](icons/color/mikagan.svg) |
+| ゴーヤー | `goya` | [SVG](icons/outline/goya.svg) | [SVG](icons/solid/goya.svg) | [SVG](icons/color/goya.svg) |
+| シークヮーサー | `shikuwasa` | [SVG](icons/outline/shikuwasa.svg) | [SVG](icons/solid/shikuwasa.svg) | [SVG](icons/color/shikuwasa.svg) |
+| 沖縄そば | `okinawa-soba` | [SVG](icons/outline/okinawa-soba.svg) | [SVG](icons/solid/okinawa-soba.svg) | [SVG](icons/color/okinawa-soba.svg) |
+| サーターアンダギー | `sata-andagi` | [SVG](icons/outline/sata-andagi.svg) | [SVG](icons/solid/sata-andagi.svg) | [SVG](icons/color/sata-andagi.svg) |
+| ガジュマル | `gajumaru` | [SVG](icons/outline/gajumaru.svg) | [SVG](icons/solid/gajumaru.svg) | [SVG](icons/color/gajumaru.svg) |
+| 赤瓦屋根 | `akagawara-roof` | [SVG](icons/outline/akagawara-roof.svg) | [SVG](icons/solid/akagawara-roof.svg) | [SVG](icons/color/akagawara-roof.svg) |
+| 石敢當 | `ishiganto` | [SVG](icons/outline/ishiganto.svg) | [SVG](icons/solid/ishiganto.svg) | [SVG](icons/color/ishiganto.svg) |
+| エイサー | `eisa` | [SVG](icons/outline/eisa.svg) | [SVG](icons/solid/eisa.svg) | [SVG](icons/color/eisa.svg) |
+| 糸満大綱引き | `itoman-tug-of-war` | [SVG](icons/outline/itoman-tug-of-war.svg) | [SVG](icons/solid/itoman-tug-of-war.svg) | [SVG](icons/color/itoman-tug-of-war.svg) |
+| 白銀堂 | `hakugindo` | [SVG](icons/outline/hakugindo.svg) | [SVG](icons/solid/hakugindo.svg) | [SVG](icons/color/hakugindo.svg) |
+| デイゴ | `deigo` | [SVG](icons/outline/deigo.svg) | [SVG](icons/solid/deigo.svg) | [SVG](icons/color/deigo.svg) |
+| サトウキビ | `sugarcane` | [SVG](icons/outline/sugarcane.svg) | [SVG](icons/solid/sugarcane.svg) | [SVG](icons/color/sugarcane.svg) |
+| サンゴ | `coral` | [SVG](icons/outline/coral.svg) | [SVG](icons/solid/coral.svg) | [SVG](icons/color/coral.svg) |
+| 琉球ガラス | `ryukyu-glass` | [SVG](icons/outline/ryukyu-glass.svg) | [SVG](icons/solid/ryukyu-glass.svg) | [SVG](icons/color/ryukyu-glass.svg) |
+| サバニ | `sabani` | [SVG](icons/outline/sabani.svg) | [SVG](icons/solid/sabani.svg) | [SVG](icons/color/sabani.svg) |
+| 紅いも | `beni-imo` | [SVG](icons/outline/beni-imo.svg) | [SVG](icons/solid/beni-imo.svg) | [SVG](icons/color/beni-imo.svg) |
+| 海ぶどう | `umi-budo` | [SVG](icons/outline/umi-budo.svg) | [SVG](icons/solid/umi-budo.svg) | [SVG](icons/color/umi-budo.svg) |
+| 泡盛 | `awamori` | [SVG](icons/outline/awamori.svg) | [SVG](icons/solid/awamori.svg) | [SVG](icons/color/awamori.svg) |
+| 紅型 | `bingata` | [SVG](icons/outline/bingata.svg) | [SVG](icons/solid/bingata.svg) | [SVG](icons/color/bingata.svg) |
+| 石垣（琉球石灰岩） | `ryukyu-stone-wall` | [SVG](icons/outline/ryukyu-stone-wall.svg) | [SVG](icons/solid/ryukyu-stone-wall.svg) | [SVG](icons/color/ryukyu-stone-wall.svg) |
+
+</details>
+
+題材ごとの参考資料と未確認事項は、ギャラリーの詳細画面か [metadata.json](icons/metadata.json) にあります。糸満市の輪郭は、地理データの手続きを確認できていないため保留しています（[理由](docs/licensing.md#2-糸満市の輪郭保留)）。
 
 ## 使い方
 
-- **資料に貼る**：SVGファイルを画像として挿入する。OutlineとSolidは黒で表示される。
-- **Webで色を変える**：OutlineとSolidは、SVGのコードをHTMLに直接書くと、CSSの `color` で色が変わる。`<img>` で読み込むと黒のまま。
+| 形式 | 取得方法 | 向いている用途 |
+|---|---|---|
+| **透過PNG** | [ギャラリー](https://yantkys.github.io/okinawa-icons/)で64〜512pxを選ぶ | 文書や資料に貼る |
+| **SVG** | ギャラリーで1点ずつ、または[まとめてZIP](https://github.com/YanTKYS/okinawa-icons/releases/latest)で | 大きく載せる、Webで使う、後から編集する |
+
+- **色を変える**：OutlineとSolidは、ギャラリーで色を指定できる。Webでは、SVGをHTMLに直接書くとCSSの `color` に合わせて変わる。`<img>` で読み込むと黒になる。
 - **名称を添える**：ミーカガンのように、形だけでは伝わりにくい題材がある。
+- ZIPは `okinawa-icons-（版）-svg.zip` を選ぶ。「Source code」は開発用で、素材集ではない。
 
-### 取得できる形式
+## 利用条件
 
-- **SVG**：拡大しても粗くならない。Webや、後から編集する用途に。
-- **PNG**：背景が透明な正方形の画像。文書や資料に貼る用途に。大きさは64・128・256・512pxから選ぶ。大きく載せるときは512pxを使う。OutlineとSolidは、色を指定しなければ黒になる。出典の表示が必要な素材は、出典が失われるためPNGでは取得できない。
+- **アイコンは CC0 1.0**。作者の表示なしに、改変や商用も含めて使えます。
+- **コードと文書は MIT** です。試作品、保留中の題材、第三者のデータや資料は、どちらの対象でもありません。
+- **非公式の素材です。** 自治体や団体の公認を受けたものではありません。公式と誤解される使い方は避けてください。県章・市章は扱っていません。
+
+範囲と例外は [LICENSE.md](LICENSE.md) をご覧ください。
 
 ## 開発
 
-ギャラリーは、リポジトリをダウンロードして [gallery/index.html](gallery/index.html) を開いても使えます。インターネット接続は不要です。
-
-`icons/` を変えたら、次のコマンドで表示内容を更新します。`gallery/data.js` は直接編集しません。
+`icons/` を変えたら、検査とギャラリーの更新を行います。どちらもPythonの標準ライブラリだけで動きます。
 
 ```bash
-python3 tools/build_gallery.py
+python3 tools/validate.py && python3 tools/build_gallery.py
 ```
 
-サイトの公開とリリースは、GitHub Actionsから手動で行います（[手順](docs/release.md)）。
+ギャラリーは [gallery/index.html](gallery/index.html) を直接開いても使えます。
 
-## 文書とフォルダ
-
-| 場所 | 内容 |
+| 知りたいこと | 場所 |
 |---|---|
-| [LICENSE.md](LICENSE.md) | 利用条件と対象の範囲。全文は [LICENSES/](LICENSES/) |
-| [icons/](icons/) | 収録SVGとメタデータ |
-| [docs/design-guidelines.md](docs/design-guidelines.md) | デザイン仕様 |
-| [docs/licensing.md](docs/licensing.md) | ライセンスの決定内容と地理データの整理 |
-| [docs/release.md](docs/release.md) | サイトの公開とリリースの手順 |
-| [AGENTS.md](AGENTS.md) | 実装者向けの案内 |
-| [gallery/](gallery/) | ギャラリー |
-| [tools/build_gallery.py](tools/build_gallery.py) | ギャラリーの更新（Python標準ライブラリのみ） |
-| [tools/validate.py](tools/validate.py) | SVGとメタデータの検査（Python標準ライブラリのみ） |
-| [prototypes/](prototypes/) | 試作と制作の記録：[単色](prototypes/monochrome/)、[カラー](prototypes/color/)、初稿（[Codex](prototypes/codex/)、[Claude](prototypes/claude/)） |
+| 作業のルール | [AGENTS.md](AGENTS.md) |
+| デザイン・命名・題材の追加方法 | [docs/design-guidelines.md](docs/design-guidelines.md) |
+| 公開とリリースの手順 | [docs/release.md](docs/release.md) |
+| ライセンスの経緯と地理データ | [docs/licensing.md](docs/licensing.md) |
+| 試作と制作の記録 | [prototypes/](prototypes/) |

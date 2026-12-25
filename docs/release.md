@@ -61,7 +61,7 @@
 
 | | 入るもの |
 |---|---|
-| サイト | `index.html`、`license.html`、`style.css`、`app.js`、`data.js` の5ファイルだけ。ギャラリーで使うファイルを増やしたときは [stage_release.py](../tools/stage_release.py) の許可リストに加える |
+| サイト | `index.html`、`license.html`、`favicon.svg`、`style.css`、`app.js`、`data.js` の6ファイルだけ。`favicon.svg` はサイト用の図で、収録アイコンには数えない。ギャラリーで使うファイルを増やしたときは [stage_release.py](../tools/stage_release.py) の許可リストに加える |
 | ZIP | 収録SVG（原本と同じ内容・同じフォルダ）、使い方の `README.md`、`LICENSE.md`、`LICENSES/`、収録題材だけの `icons/metadata.json` |
 
 保留中の題材、`prototypes/`、開発用のコードと文書は、どちらにも入りません。ただし、公開リポジトリなので、GitHub上では閲覧できます。
