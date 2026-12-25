@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 GALLERY = ROOT / "gallery"
-SITE_FILES = ("index.html", "license.html", "style.css", "app.js")
+SITE_FILES = ("index.html", "license.html", "favicon.svg", "style.css", "app.js")
 
 
 def read_source(path):
