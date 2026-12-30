@@ -52,6 +52,9 @@ window.ICON_DATA = {
    "unverified": [
     "棹は実物より短い。蛇皮の斑紋の数と並び、胴巻きの赤は図案上の解釈。特定の型を再現したものではない。"
    ],
+   "keywords": [
+    "さんしん"
+   ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>三線</title>\n  <g transform=\"rotate(35 12 12)\">\n    <path d=\"M 11 12 V 2 Q 11 -1 14 0 L 13 2 V 12 M 11 4 H 8 M 13 2.7 H 16 M 13 6.5 H 16\"/>\n    <path stroke-width=\"2\" d=\"M 8 3.3 V 4.7 M 16 2 V 3.4 M 16 5.8 V 7.2\"/>\n    <path d=\"M 12 12 C 16.8 12 18 13.5 18 17 S 16.8 22 12 22 S 6 20.5 6 17 S 7.2 12 12 12 Z M 12 22 V 23.5\"/>\n    <path fill=\"currentColor\" stroke=\"none\" d=\"M 12 13.9 L 13.9 17 L 12 20.1 L 10.1 17 Z\"/>\n  </g>\n</svg>\n",
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>三線</title>\n  <g transform=\"rotate(35 12 12)\">\n    <path fill-rule=\"evenodd\" d=\"M 10.5 12 V 1.8 Q 10.5 -1.5 14.5 -.5 L 13.5 2 V 12\n      Q 18.6 12 18.6 17.2 Q 18.6 22.6 13.3 22.6 V 24 H 10.7 V 22.6\n      Q 5.4 22.6 5.4 17.2 Q 5.4 12 10.5 12 Z\n      M 12 14 L 14.4 17.2 L 12 20.4 L 9.6 17.2 Z\"/>\n    <path d=\"M 11 3.7 L 6.8 3 V 6.5 L 11 5.8 Z M 13 1.5 L 17 .8 V 4 L 13 3.6 Z M 13 6 L 17 5.8 V 9 L 13 8 Z\"/>\n  </g>\n</svg>\n",
@@ -101,6 +104,10 @@ window.ICON_DATA = {
     "漕ぎ手の人数は省略している。漕ぎ方と櫂の持ち方は、専門家や現地で確認していない。",
     "Color版の衣装の藍色が、特定のムラや役割を表すかどうかは確認していない。",
     "英語名の表記は仮。"
+   ],
+   "keywords": [
+    "はーれーぶね",
+    "ハーリー"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>ハーレー舟</title>\n  <path d=\"M 1.8 10.6 Q 11.6 14.6 22.2 9 Q 21 13.5 17.7 16 H 5.8 Q 3.4 14.4 1.8 10.6 Z\"/>\n  <g fill=\"currentColor\" stroke=\"none\">\n    <circle cx=\"5.6\" cy=\"5\" r=\"1.55\"/>\n    <circle cx=\"11.8\" cy=\"6.3\" r=\"1.5\"/>\n    <circle cx=\"17.5\" cy=\"5.8\" r=\"1.5\"/>\n  </g>\n  <path d=\"M 5.6 5 L 4.4 11.4 M 11.8 6.3 L 8.8 12 M 17.5 5.8 L 14.5 11.8 M 11 8 L 13.8 10 M 16.7 7.5 L 19.5 9.5\n    M 3.4 13 L 1.8 18.5 M 10.8 16 L 8.4 20 M 16.5 16 L 14.1 20\"/>\n</svg>\n",
@@ -195,6 +202,9 @@ window.ICON_DATA = {
    "unverified": [
     "複数の掲載例を参考に、太い麺、豚肉、白いかまぼこを一杯に組み合わせた。写真だけでは白い具の材料を特定できない。具の組み合わせや器の配色は一例。"
    ],
+   "keywords": [
+    "おきなわそば"
+   ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>沖縄そば</title>\n  <path d=\"M2 12 H22 Q21 18 15.5 19.5 V21 H8.5 V19.5 Q3 18 2 12Z\"/>\n  <path d=\"M4 12 L2.5 7 Q2 5.5 3.5 5 L9 3.5 Q10.5 3 11 4.5 L12 8 M3.5 8.5 L11 6.5\"/>\n  <path d=\"M12 9 L15 4.5 Q20 4 21 9 L19 12 M15 12 Q17 7.5 20.5 8.5\"/>\n  <path d=\"M5.8 12 Q8 7.6 11.6 9.5 Q13.5 10.5 15 9 M7 15 Q12 17.5 17 15\"/>\n</svg>\n",
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>沖縄そば</title>\n  <path fill-rule=\"evenodd\" d=\"M1 12 Q6 8 11.5 11 Q17 14 23 10.5 Q22 18.5 16.5 20 V22 H7.5 V20 Q2 18.5 1 12Z\n    M3.7 13 Q7 11 11.5 13.5 Q15 15.5 20.3 13 L19.7 15 Q15 18 10.7 15.2 Q7 13 4.4 15Z\"/>\n  <path fill-rule=\"evenodd\" d=\"M2.3 9.3 L1.4 5.8 Q1 4 3 3.5 L9 2 Q11 1.5 11.5 3.5 L13 9.4 Q8 6.3 2.3 9.3Z\n    M4 5.8 L10 4.2 L10.4 5.9 L4.5 7.4Z\"/>\n  <path d=\"M13 3 Q18 .8 20.5 4 Q17 3.4 14.4 6.8Z M14.5 10 Q17.5 3 22.4 6.8 L21.4 9 Q18 10.4 14.5 10Z\"/>\n</svg>\n",
@@ -270,6 +280,9 @@ window.ICON_DATA = {
     "写真の寄棟屋根、丸い瓦の列、弓形の漆喰、縁側の柱を整理した。瓦の列数、漆喰の数と並び、柱の数は図案上の省略。屋根の勾配は実物より急にしている。",
     "特定の建物を描いたものではない。"
    ],
+   "keywords": [
+    "あかがわらやね"
+   ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>赤瓦屋根</title>\n  <path d=\"M5.5 3.5H18.5M7 3.5 1.75 13H22.25L17 3.5\"/>\n  <path d=\"M8.1 6.7Q9.5 8.3 10.9 6.7M13.1 6.7Q14.5 8.3 15.9 6.7M5.6 9.7Q7 11.3 8.4 9.7M10.6 9.7Q12 11.3 13.4 9.7M15.6 9.7Q17 11.3 18.4 9.7\"/>\n  <g fill=\"currentColor\" stroke=\"none\"><circle cx=\"3.7\" cy=\"14.2\" r=\"1.4\"/><circle cx=\"7.85\" cy=\"14.2\" r=\"1.4\"/><circle cx=\"12\" cy=\"14.2\" r=\"1.4\"/><circle cx=\"16.15\" cy=\"14.2\" r=\"1.4\"/><circle cx=\"20.3\" cy=\"14.2\" r=\"1.4\"/></g>\n  <path d=\"M5 17.5V21.25M9.7 17.5V21.25M14.3 17.5V21.25M19 17.5V21.25M3.5 21.25H20.5\"/>\n</svg>\n",
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>赤瓦屋根</title>\n  <path fill-rule=\"evenodd\" d=\"M5 1.5H19V4.2H18L23 13H1L6 4.2H5ZM8.15 6.2Q9.7 7.7 11.25 6.2V7.45Q9.7 8.95 8.15 7.45ZM12.75 6.2Q14.3 7.7 15.85 6.2V7.45Q14.3 8.95 12.75 7.45ZM5.85 9.4Q7.4 10.9 8.95 9.4V10.65Q7.4 12.15 5.85 10.65ZM10.45 9.4Q12 10.9 13.55 9.4V10.65Q12 12.15 10.45 10.65ZM15.05 9.4Q16.6 10.9 18.15 9.4V10.65Q16.6 12.15 15.05 10.65Z\"/>\n  <path d=\"M1.9 14H5.5A1.8 1.8 0 0 1 1.9 14ZM6.05 14H9.65A1.8 1.8 0 0 1 6.05 14ZM10.2 14H13.8A1.8 1.8 0 0 1 10.2 14ZM14.35 14H17.95A1.8 1.8 0 0 1 14.35 14ZM18.5 14H22.1A1.8 1.8 0 0 1 18.5 14Z\"/>\n  <path d=\"M4 17H6.3V20.7H8.7V17H10.7V20.7H13.3V17H15.3V20.7H17.7V17H20V20.7H21.5V22.7H2.5V20.7H4Z\"/>\n</svg>\n",
@@ -296,6 +309,10 @@ window.ICON_DATA = {
    "unverified": [
     "OutlineとSolidは、小さなサイズで読めるように刻字を先頭の「石」1字に省略した。3字がそろうのはColorだけ。",
     "文字は図案として独自に描いたもので、特定の石敢當の書体や書風を再現していない。石の形と台座は一例。"
+   ],
+   "keywords": [
+    "いしがんとう",
+    "いしがんどう"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>石敢當</title>\n  <path d=\"M6.5 18.5C5.5 14 5.7 9 6.5 5.5 7.5 2.5 10 1.8 12.5 2 15.5 2 17.3 3.5 17.7 6.5 18.3 10.5 18 15 17.5 18.5\"/>\n  <path d=\"M4 18.5H20V22H4Z\"/>\n  <path d=\"M9 7H15M12 7C11.5 9 10.5 10.5 8.8 11.8M10.7 11H14.8V15H10.7Z\"/>\n</svg>\n",
@@ -354,7 +371,11 @@ window.ICON_DATA = {
    "unverified": [
     "綱の先の大きな輪と、雄綱・雌綱を合わせることは糸満大綱引きの資料で確認した。棒（カヌチ棒）を差し込む記述は、市内の与座大綱曳の資料による。輪の通し方と棒の向きは図案上の整理で、現地では確認していない。",
     "OutlineとSolidは輪を省略し、太い綱と中央の棒で表した。人数、綱の太さ、撚りの向きは実際と異なる。",
-    "衣装の色は南北の組を示す意図のない図案上の配色。組や地区との関係は確認していない。"
+    "衣装の色は南北の組を示す意図のない図案上の配色。組や地区との関係は確認していない。",
+    "OutlineとSolidは、小さなサイズでは綱引きと伝わりにくい。名称の併記を推奨。"
+   ],
+   "keywords": [
+    "いとまんおおつなひき"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>糸満大綱引き</title>\n  <path d=\"M1.75 12.5H22.25M1.75 19.75H22.25M2.7 19 5.2 13.25M6.9 19 9.4 13.25M21.3 19 18.8 13.25M17.1 19 14.6 13.25\"/>\n  <path stroke-width=\"2.2\" d=\"M12 3V21.9\"/>\n  <path d=\"M4.7 7.3 4.2 12M4.7 7.7 9 11.8M19.3 7.3 19.8 12M19.3 7.7 15 11.8\"/>\n  <g fill=\"currentColor\" stroke=\"none\"><circle cx=\"4\" cy=\"4.5\" r=\"2.1\"/><circle cx=\"20\" cy=\"4.5\" r=\"2.1\"/></g>\n</svg>\n",
@@ -383,6 +404,9 @@ window.ICON_DATA = {
     "正面中央が弓なりに持ち上がる赤瓦の屋根、白い柱、背後の岩と木々を写真から整理した。屋根の細部、柱の数、周囲の鳥居や石灯籠は省略した。",
     "信仰の場であるため、堂内の氏神は描いていない。アイコンとしての利用について、管理者への確認はしていない。",
     "OutlineとSolidは、形だけでは他の社殿と見分けにくい。名称の併記を推奨。"
+   ],
+   "keywords": [
+    "はくぎんどう"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>白銀堂</title>\n  <path d=\"M1.75 11.75C5 11.5 6.7 9.5 7.7 6H9.7L12 3.25 14.3 6H16.3C17.3 9.5 19 11.5 22.25 11.75\"/>\n  <path d=\"M1.75 11.75H6.2C8.3 11.75 8.7 8.75 12 8.75S15.7 11.75 17.8 11.75H22.25\"/>\n  <path d=\"M5.25 12V20.5M18.75 12V20.5M5.25 15H18.75M2.5 21H21.5\"/>\n</svg>\n",
@@ -488,6 +512,9 @@ window.ICON_DATA = {
    "unverified": [
     "色の付いた器の作例を参考にし、厚い口縁、曲線の帯、大小の気泡を組み合わせた。気泡の大きさや配置は図案上の表現。特定の商品や製法、再生ガラスの使用を示さない。"
    ],
+   "keywords": [
+    "りゅうきゅうがらす"
+   ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>琉球ガラス</title>\n  <ellipse cx=\"12\" cy=\"5\" rx=\"8.5\" ry=\"2.6\"/>\n  <path d=\"M3.5 5 L5 18.5 C5.5 22.5 18.5 22.5 19 18.5 L20.5 5\"/>\n  <path d=\"M5 16 Q10 18 19.8 10\"/>\n  <circle cx=\"9\" cy=\"12\" r=\"1.6\"/>\n  <circle cx=\"15.3\" cy=\"17.3\" r=\"1.1\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"14\" cy=\"10\" r=\"1\"/>\n</svg>\n",
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>琉球ガラス</title>\n  <path fill-rule=\"evenodd\" d=\"M2.5 5 C2.5 .5 21.5 .5 21.5 5 L21.1 8 Q15 15.2 4 15.6Z\n    M5 5 C5 3 19 3 19 5 C19 7 5 7 5 5Z\n    M7 11 A2 2 0 1 0 11 11 A2 2 0 1 0 7 11Z M13 9.5 A1.2 1.2 0 1 0 15.4 9.5 A1.2 1.2 0 1 0 13 9.5Z\"/>\n  <path fill-rule=\"evenodd\" d=\"M4.3 17.5 Q14 17 20.7 11 L19.5 19 Q19 23 12 22.7 Q5 23 4.3 19Z\n    M13 18.5 A1.6 1.6 0 1 0 16.2 18.5 A1.6 1.6 0 1 0 13 18.5Z\"/>\n</svg>\n",
@@ -536,6 +563,9 @@ window.ICON_DATA = {
    "unverified": [
     "県育成品種の断面写真を参考に、紫の果肉を明るい縁で皮と分けた。塊根の形と皮の色は簡略化し、品種は特定していない。単色では一般のさつまいもと区別しにくいため名称の併記を推奨。"
    ],
+   "keywords": [
+    "べにいも"
+   ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>紅いも</title>\n  <path d=\"M10 17 Q5 18 2 20 C4 17 2 15 5 11 C7 7 11 7 15 4 Q20 1 22 3 Q21 5 21 9 M7 13 L8 12 M13 8 L14 7\"/>\n  <ellipse cx=\"16.5\" cy=\"15.5\" rx=\"5.5\" ry=\"6\" transform=\"rotate(32 16.5 15.5)\"/>\n  <path d=\"M14 17 Q13 14 16 13\"/>\n</svg>\n",
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>紅いも</title>\n  <path fill-rule=\"evenodd\" d=\"M1 21 C5 16 0 13 10 8 Q13 6 16 3 Q20 0 23 2 L22 9 Q13 3 9 16 Q5 17 1 21Z\n    M5 14 L7 11 L8.5 12 L6.5 15Z M12 7 L14 5.5 L14.8 6.5 L13 8Z\"/>\n  <path fill-rule=\"evenodd\" transform=\"rotate(32 16.5 15.5)\" d=\"M22.5 15.5 a6 7 0 1 1-12 0 a6 7 0 1 1 12 0 M20 15.5 a3.5 4.5 0 1 1-7 0 a3.5 4.5 0 1 1 7 0\"/>\n</svg>\n",
@@ -557,6 +587,9 @@ window.ICON_DATA = {
    ],
    "unverified": [
     "養殖の写真で緑色の細い房が集まる様子を確認した。枝分かれした茎に沿う粒は拡大し、数を減らした。小枝の付き方や粒の間隔は写真から正確に読み取れない。"
+   ],
+   "keywords": [
+    "うみぶどう"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>海ぶどう</title>\n  <path d=\"M2 22 Q11 21 12 7 M8 20 Q14 21 18.5 16 M6 21 L5.5 15.5 M4.8 11.6 L6.2 12.5 M10.5 7 L12 8 M16.3 6.8 L16.7 6.3 M17.2 15.2 L18.5 16 L20 13.6 M5 16 L5.7 15.2 M12 10 L13.5 9 M12 7 L12.5 5.1\"/>\n  <circle cx=\"4\" cy=\"10\" r=\"1.75\"/>\n  <circle cx=\"7\" cy=\"14\" r=\"1.75\"/>\n  <circle cx=\"3.6\" cy=\"17\" r=\"1.75\"/>\n  <circle cx=\"9\" cy=\"6\" r=\"1.75\"/>\n  <circle cx=\"13\" cy=\"3.5\" r=\"1.75\"/>\n  <circle cx=\"15\" cy=\"8\" r=\"1.75\"/>\n  <circle cx=\"18\" cy=\"5\" r=\"1.75\"/>\n  <circle cx=\"16\" cy=\"14\" r=\"1.75\"/>\n  <circle cx=\"20.5\" cy=\"12\" r=\"1.75\"/>\n  <circle cx=\"20\" cy=\"17\" r=\"1.75\"/>\n</svg>\n",
@@ -584,6 +617,9 @@ window.ICON_DATA = {
    "unverified": [
     "仕次ぎに使う貯蔵用の甕に、飲用を表す盃を添えた。器の丸みは県の焼物の写真を参考にした。写真の器の用途は未確認。蓋や口の形、釉薬の色は図案上の解釈で、特定の銘柄や窯元を示さない。"
    ],
+   "keywords": [
+    "あわもり"
+   ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>泡盛</title>\n  <path d=\"M6 3 Q10 1 14 3 V6 H6Z M7 6 C0 9 1 17 6 21 H13 M13 6 Q18 8 18 13 M4 9 Q9 12 16 9 M7 13 L6 16\"/>\n  <path d=\"M14 15 H22 Q22 20 18 20 Q14 20 14 15Z M16 22 H20\"/>\n</svg>\n",
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>泡盛</title>\n  <path d=\"M5 5 V3 Q10 0 15 3 V5Z M6 6.5 H14 L17 9 Q10 11 3 9Z\"/>\n  <path fill-rule=\"evenodd\" d=\"M2 11 Q10 13 18 11 L18.4 13 H12 Q11 18 14 22 H5 Q0 17 2 11Z M5 13 L7 13.5 L6.5 17 H4.5Z\"/>\n  <path d=\"M14 15 H23 Q23 19 20 20 L21 22 H16 L17 20 Q14 19 14 15Z\"/>\n</svg>\n",
@@ -605,6 +641,9 @@ window.ICON_DATA = {
    ],
    "unverified": [
     "鮮やかな地色、白い境界、花の内側の濃淡を参考に、波打つ布に一輪の花と葉を独自に配置した。特定の文様名や染色工程は確認していない。単色ではほかの花柄の布とも読めるため名称の併記を推奨。"
+   ],
+   "keywords": [
+    "びんがた"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>紅型</title>\n  <path d=\"M3 3 C10 6 14 0 21 3 V21 C14 18 10 24 3 21Z M3 17 Q5 17 7 21 M16 3 Q17 6 21 7 M13 17 Q18 18 21 13\"/>\n  <path d=\"M9 9 C7 5 14 4 13 9 C18 7 18 14 14 13 C17 17 11 19 11 15 C9 20 4 15 8 13 C3 13 5 7 9 9Z\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"11\" cy=\"11.5\" r=\"1.3\"/>\n</svg>\n",
@@ -632,6 +671,10 @@ window.ICON_DATA = {
    "unverified": [
     "琉球石灰岩を加工した壁の例と、石を多角形に整えて組み合わせる解説を参照した。大隅郭の石材は古期石灰岩。石の組み方や表面のくぼみ、色は図案上の表現で、特定の史跡や工法は示さない。"
    ],
+   "keywords": [
+    "いしがき",
+    "りゅうきゅうせっかいがん"
+   ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>石垣（琉球石灰岩）</title>\n  <path d=\"M2 20 L4 6 L10 5 L16 3 L20 4 L22 20Z M3.5 10 L8 12 L13 9 L10 5 M13 9 L17 11 L20.5 8 M8 12 L6 16 L9 20 M6 16 H3 M17 11 L16 15 L13 17 L12 20 M16 15 L22 17\"/>\n  <path d=\"M10 14 h.2 M16 7 h.2\"/>\n</svg>\n",
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>石垣（琉球石灰岩）</title>\n  <path d=\"M3 6 L9 4.7 L11.5 8.5 L7.5 11 L2.5 9Z M11 4 L16 2 L21 3 L21.5 7 L17 10 L13.5 8Z\n    M2.4 11 L6.5 12.5 L5 15 H1.8Z M8.5 12.5 L13 10 L16 11.5 L15 14.5 L11 17 L10 21 L7 16Z\n    M18 11.5 L21.5 9 L22.4 16 L17 14.5Z M1.5 17 H5.5 L8 21 H1Z M13 18 L16 16 L22.5 18 L23 21 H12Z\"/>\n</svg>\n",
@@ -657,6 +700,9 @@ window.ICON_DATA = {
    ],
    "unverified": [
     "四つ竹の写真で、赤い花弁、縁に並ぶ青い三角の模様、中央のひだのある赤い部分を確認した。笠だけでは用途が伝わりにくいため、かぶった姿で表した。模様の数と金色の線、人物の衣装は簡略化した。各部の名称と意味、流派や演目による違いは確認していない。"
+   ],
+   "keywords": [
+    "りゅうきゅうぶようのはながさ"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>琉球舞踊の花笠</title>\n  <path d=\"M6.5 4.3C3.6 5.3 1.75 7.2 1.75 9.5 1.75 12.1 6.3 14.1 12 14.1S22.25 12.1 22.25 9.5C22.25 7.2 20.4 5.3 17.5 4.3\"/>\n  <path d=\"M6.5 4.6C5.9 3 7.3 2.1 8.7 2.6 9.6 1.5 11.2 1.5 12 2.4 12.8 1.5 14.4 1.5 15.3 2.6 16.7 2.1 18.1 3 17.5 4.6 16.8 6 14.6 6.5 12 6.5S7.2 6 6.5 4.6Z\"/>\n  <path d=\"M4.6 12.3 6.3 9.1 9 13.6 12 9.8 15 13.6 17.7 9.1 19.4 12.3\"/>\n  <path d=\"M7.7 14.3C7.9 17.2 9.6 19.2 12 19.2S16.1 17.2 16.3 14.3M3.6 22.25C4.1 20.3 6 19.2 8.6 18.6M20.4 22.25C19.9 20.3 18 19.2 15.4 18.6M8.6 18.6 12 22.25 15.4 18.6\"/>\n</svg>\n",
@@ -718,6 +764,9 @@ window.ICON_DATA = {
    "unverified": [
     "2026年12月に、2025年の教材の図版と、2019年に焼失した正殿の解説を参照した。図版の時点と、2026年に完成した正殿との細部の違いは確認していない。外観2階建て（内部は3階）の二重の屋根、中央の唐破風、石段を残し、Colorには屋根の龍の飾りと石の龍柱も描いた。横幅を縮めて柱と窓の数を減らした。公式のロゴや図柄は参照していない。"
    ],
+   "keywords": [
+    "しゅりじょうせいでん"
+   ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>首里城正殿</title>\n  <path d=\"M3 2.5C4.4 3.5 6 3.2 7 2H17C18 3.2 19.6 3.5 21 2.5 20.4 4.7 19 5.8 17 5.8H7C5 5.8 3.6 4.7 3 2.5Z\"/>\n  <path d=\"M1.75 9.2C2.6 12 4.4 13.4 6.8 13.4 9.4 13.4 8.8 8.4 12 8.4S14.6 13.4 17.2 13.4C19.6 13.4 21.4 12 22.25 9.2M6.6 5.8V8.6M17.4 5.8V8.6\"/>\n  <path d=\"M4.2 13.4V18.3M19.8 13.4V18.3M9.6 13.2V18.3M14.4 13.2V18.3M1.75 18.3H22.25M7.6 18.3 5.8 22.25H18.2L16.4 18.3\"/>\n</svg>\n",
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>首里城正殿</title>\n  <path d=\"M2.4 1.6C4.4 2.9 6 2.6 7 1.2H17C18 2.6 19.6 2.9 21.6 1.6 21.2 4.6 19.4 6.4 16.8 6.8 15.6 5.8 14.1 5.2 12 5.2S8.4 5.8 7.2 6.8C4.6 6.4 2.8 4.6 2.4 1.6Z\"/>\n  <path d=\"M1 8C3 9.2 4.8 9 6.6 8.2 7.8 7.4 9.2 6.5 12 6.5S16.2 7.4 17.4 8.2C19.2 9 21 9.2 23 8 22.6 11.4 20.6 13.4 17.6 13.4 14 13.4 14.8 9.4 12 9.4S10 13.4 6.4 13.4C3.4 13.4 1.4 11.4 1 8Z\"/>\n  <path d=\"M3 14.6H8.2V18H3ZM21 14.6H15.8V18H21ZM9.5 14 10.6 12C11 11.2 11.4 10.8 12 10.8S13 11.2 13.4 12L14.5 14V18H9.5ZM1 19.2H7.6L5.8 23H1ZM23 19.2H16.4L18.2 23H23ZM9.1 19.2H14.9L16.7 23H7.3Z\"/>\n</svg>\n",
@@ -771,7 +820,7 @@ window.ICON_DATA = {
     "商品の写真で、細長く、縁に細かな凹凸がある形を確認した。凹凸は大きくして数を減らした。割れた形と表面の点は、もろい食感を表す図案上の表現。形は製造者により異なり、代表的な形の定義は確認していない。"
    ],
    "svg": {
-    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>ちんすこう</title>\n  <path d=\"M3.86 8.53Q4.73 6.87 6.6 7.07Q7.47 5.42 9.33 5.62Q10.21 3.96 12.07 4.16Q12.95 2.51 14.81 2.71C17.18 1.44 19.72 6.21 17.34 7.47Q16.47 9.13 14.6 8.93Q13.73 10.58 11.87 10.38Q10.99 12.04 9.13 11.84Q8.25 13.49 6.39 13.29C4.02 14.56 1.48 9.79 3.86 8.53Z\"/>\n  <path d=\"M6.66 16.53Q7.53 14.87 9.4 15.07Q10.27 13.42 12.13 13.62Q13.01 11.96 14.87 12.16Q15.75 10.51 17.61 10.71C19.98 9.44 22.52 14.21 20.14 15.47Q19.27 17.13 17.4 16.93Q16.53 18.58 14.67 18.38Q13.79 20.04 11.93 19.84Q11.05 21.49 9.19 21.29C6.82 22.56 4.28 17.79 6.66 16.53Z\"/>\n  <g fill=\"currentColor\" stroke=\"none\"><circle cx=\"8.13\" cy=\"9.31\" r=\"0.85\"/><circle cx=\"13.07\" cy=\"6.69\" r=\"0.85\"/><circle cx=\"10.93\" cy=\"17.31\" r=\"0.85\"/><circle cx=\"15.87\" cy=\"14.69\" r=\"0.85\"/></g>\n</svg>\n",
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>ちんすこう</title>\n  <path d=\"M3.36 7.93Q4.23 6.27 6.1 6.47Q6.97 4.82 8.83 5.02Q9.71 3.36 11.57 3.56Q12.45 1.91 14.31 2.11C16.68 0.84 19.22 5.61 16.84 6.87Q15.97 8.53 14.1 8.33Q13.23 9.98 11.37 9.78Q10.49 11.44 8.63 11.24Q7.75 12.89 5.89 12.69C3.52 13.96 0.98 9.19 3.36 7.93Z\"/>\n  <path d=\"M5.16 17.18Q6.03 15.52 7.9 15.72Q8.77 14.07 10.63 14.27L11.1 16.95L12.7 17.35L13.17 19.03Q12.29 20.69 10.43 20.49Q9.55 22.14 7.69 21.94C5.32 23.21 2.78 18.44 5.16 17.18Z\"/>\n  <path d=\"M13.18 13.42Q14.06 11.76 15.92 11.96Q16.8 10.31 18.66 10.51C21.03 9.24 23.57 14.01 21.19 15.27Q20.32 16.93 18.45 16.73Q17.58 18.38 15.72 18.18L15.25 16.5L13.65 16.1Z\"/>\n  <g fill=\"currentColor\" stroke=\"none\"><circle cx=\"7.63\" cy=\"8.71\" r=\"0.85\"/><circle cx=\"12.57\" cy=\"6.09\" r=\"0.85\"/><circle cx=\"9.2\" cy=\"18.2\" r=\"0.85\"/><circle cx=\"17.65\" cy=\"14\" r=\"0.85\"/></g>\n</svg>\n",
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>ちんすこう</title>\n  <path fill-rule=\"evenodd\" d=\"M2.96 7.73Q3.8 5.75 5.92 6.15Q6.76 4.17 8.87 4.58Q9.72 2.6 11.83 3.01Q12.68 1.03 14.79 1.43C17.65 -0.09 20.7 5.65 17.84 7.17Q17 9.15 14.88 8.75Q14.04 10.73 11.93 10.32Q11.08 12.3 8.97 11.89Q8.12 13.87 6.01 13.47C3.15 14.99 0.1 9.25 2.96 7.73ZM6.2 9.77A0.9 0.9 0 1 0 8 9.77 0.9 0.9 0 1 0 6.2 9.77ZM9.27 7.01A0.9 0.9 0 1 0 11.07 7.01 0.9 0.9 0 1 0 9.27 7.01ZM13.27 6.01A0.9 0.9 0 1 0 15.07 6.01 0.9 0.9 0 1 0 13.27 6.01Z\"/>\n  <path d=\"M6.06 16.83Q6.79 14.91 8.8 15.37Q9.53 13.45 11.53 13.92L13.17 15.07L12.51 16.89L14.46 17.88L14.58 19.65Q13.85 21.57 11.85 21.11Q11.11 23.03 9.11 22.57C6.25 24.09 3.2 18.35 6.06 16.83ZM12.89 13.19Q13.63 11.27 15.63 11.74Q16.36 9.82 18.37 10.28C21.23 8.76 24.28 14.5 21.42 16.02Q20.68 17.94 18.68 17.48Q17.95 19.4 15.94 18.93L15.82 17.16L13.87 16.17L14.53 14.35Z\"/>\n</svg>\n",
     "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>ちんすこう</title>\n  <path fill=\"#C08050\" d=\"M6.65 17.57Q7.28 14.29 10.35 15.6Q10.99 12.32 14.06 13.63Q14.7 10.35 17.77 11.66Q18.4 8.37 21.48 9.68Q22.11 6.4 25.19 7.71Q25.82 4.43 28.9 5.74C33.83 3.12 39.09 13.01 34.15 15.63Q33.52 18.91 30.45 17.6Q29.81 20.88 26.74 19.57Q26.1 22.85 23.03 21.54Q22.4 24.83 19.32 23.52Q18.69 26.8 15.61 25.49Q14.98 28.77 11.9 27.46C6.97 30.08 1.71 20.19 6.65 17.57ZM13.45 32.37Q14.01 29.13 17.01 30.48Q17.57 27.23 20.57 28.58Q21.13 25.34 24.13 26.69L26.9 28.71L25.83 31.81L29.13 33.54L29.39 36.58Q28.83 39.82 25.83 38.47Q25.27 41.72 22.27 40.37Q21.71 43.61 18.7 42.26C13.77 44.88 8.51 34.99 13.45 32.37ZM25.81 25.8Q26.37 22.56 29.37 23.9Q29.93 20.66 32.93 22.01Q33.49 18.77 36.49 20.12C41.42 17.5 46.68 27.38 41.75 30.01Q41.19 33.25 38.19 31.9Q37.63 35.14 34.63 33.79Q34.07 37.04 31.07 35.69L30.81 32.65L27.51 30.92L28.58 27.81Z\"/>\n  <path fill=\"#E9C58C\" d=\"M7.05 18.2Q8.15 15.8 10.76 16.22Q11.86 13.82 14.47 14.25Q15.57 11.85 18.18 12.28Q19.28 9.88 21.88 10.31Q22.99 7.91 25.59 8.34Q26.69 5.94 29.3 6.36C32.91 4.44 36.76 11.68 33.15 13.6Q32.05 16 29.44 15.58Q28.34 17.98 25.73 17.55Q24.63 19.95 22.02 19.52Q20.92 21.92 18.32 21.49Q17.21 23.89 14.61 23.46Q13.51 25.86 10.9 25.44C7.29 27.36 3.44 20.12 7.05 18.2ZM13.85 33Q14.75 30.71 17.15 31.24Q18.04 28.95 20.44 29.49Q21.34 27.2 23.74 27.74L26.03 29.07L24.83 31.57L27.62 32.64L27.59 34.98Q26.69 37.27 24.29 36.73Q23.4 39.02 21 38.48Q20.1 40.77 17.7 40.24C14.09 42.16 10.24 34.92 13.85 33ZM26.95 26.03Q27.85 23.74 30.25 24.28Q31.15 21.99 33.55 22.52Q34.44 20.23 36.84 20.77C40.45 18.85 44.3 26.09 40.69 28.01Q39.79 30.3 37.4 29.76Q36.5 32.05 34.1 31.52Q33.2 33.8 30.8 33.27L30.83 30.93L28.04 29.86L29.25 27.36Z\"/>\n  <g fill=\"#C08050\"><circle cx=\"11.7\" cy=\"19.41\" r=\"0.8\"/><circle cx=\"16.98\" cy=\"19.55\" r=\"0.8\"/><circle cx=\"19.55\" cy=\"15.01\" r=\"0.8\"/><circle cx=\"24.84\" cy=\"15.15\" r=\"0.8\"/><circle cx=\"28.22\" cy=\"10.86\" r=\"0.8\"/><circle cx=\"19.18\" cy=\"36.34\" r=\"0.8\"/><circle cx=\"21.94\" cy=\"32.16\" r=\"0.8\"/><circle cx=\"33.23\" cy=\"29.1\" r=\"0.8\"/><circle cx=\"36.16\" cy=\"24.82\" r=\"0.8\"/><circle cx=\"38\" cy=\"40\" r=\"1.3\"/><circle cx=\"33.6\" cy=\"42.6\" r=\"1\"/></g>\n</svg>\n"
    }
@@ -795,6 +844,9 @@ window.ICON_DATA = {
    ],
    "unverified": [
     "垂れ下がる花房、先が淡紅色の白い花、長楕円形の葉という解説と写真を参照した。つぼみの先は既存パレットの赤で代用し、実物より濃い。茎の色は図案上の解釈。つぼみの数は減らし、葉は花の背景として大きく描いた。開いた花の内側は省いた。"
+   ],
+   "keywords": [
+    "げっとう"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>月桃</title>\n  <path d=\"M7 22 Q-.5 13 3.5 2 Q10.5 9 7 22 M7 22 Q9 2.5 15 2.5 Q18.3 2.5 18 7 V12.5 M6 15 L4.8 9.5\"/>\n  <path d=\"M17.6 5.5 Q12.5 6 12.2 12 Q17.8 11.5 17.6 5.5Z M18.3 5.5 Q22.5 7 22 12.5 Q17.8 11 18.3 5.5Z M18 12.5 Q14 16 17 21.5 Q21.8 17.5 18 12.5Z\"/>\n</svg>\n",
@@ -918,6 +970,9 @@ window.ICON_DATA = {
    "unverified": [
     "日差しを遮り風を通す壁の写真から、斜めの桟と繰り返す開口に注目した。四つの花弁状の穴を一枚にまとめた創作で、特定の製品の型や寸法は再現していない。"
    ],
+   "keywords": [
+    "はなぶろっく"
+   ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>花ブロック</title>\n  <rect x=\"2.5\" y=\"2.5\" width=\"19\" height=\"19\" rx=\"1\"/>\n  <path d=\"M2.5 12H21.5M12 2.5V21.5M3 3Q11 3 12 12Q3 11 3 3ZM21 3Q13 3 12 12Q21 11 21 3ZM3 21Q11 21 12 12Q3 13 3 21ZM21 21Q13 21 12 12Q21 13 21 21Z\"/>\n</svg>\n",
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>花ブロック</title>\n  <path fill-rule=\"evenodd\" d=\"M3 2H21Q22 2 22 3V21Q22 22 21 22H3Q2 22 2 21V3Q2 2 3 2ZM5 5Q11 5 11 11Q5 11 5 5ZM19 5Q13 5 13 11Q19 11 19 5ZM5 19Q11 19 11 13Q5 13 5 19ZM19 19Q13 19 13 13Q19 13 19 19Z\"/>\n</svg>\n",
@@ -940,10 +995,13 @@ window.ICON_DATA = {
    "unverified": [
     "糸芭蕉の原皮から繊維を採る織物。大宜味村喜如嘉などでの生産を紹介する資料を参照し、反物に原料を連想させる葉を添えた。葉を織り込む意味ではなく、布の色と縞は創作。繊維の細さは表していない。"
    ],
+   "keywords": [
+    "ばしょうふ"
+   ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>芭蕉布</title>\n  <path d=\"M10 13Q1 13 2.5 2.5Q13 2 12 9M6 6 10.5 11M11.5 5H18.5A3 3 0 0 1 21.5 8V18M15.5 18V9Q15.5 5 18.5 5M15.5 9H12L6 21H18.5A3 3 0 1 0 15.5 18M9 15H15.5M7.5 18H15.5\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"18.5\" cy=\"18\" r=\"1\"/>\n</svg>\n",
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>芭蕉布</title>\n  <path d=\"M11 10 5 5 9 11Q1 11 1.5 1.5Q12 1 11 10ZM13 4H19A3.5 3.5 0 0 1 22.5 7.5V14.5Q20 12 16 13V8H13Z\"/>\n  <path fill-rule=\"evenodd\" d=\"M12.5 9.5H14.5V14.5H19A3.5 3.5 0 0 1 19 21.5H4ZM17.5 18a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0ZM9.5 17H15V19H8Z\"/>\n</svg>\n",
-    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>芭蕉布</title>\n  <path fill=\"#3E8E4E\" d=\"M24 24Q2 26 4 4Q26 3 24 24Z\"/>\n  <path fill=\"#2C6B3A\" d=\"M4 4Q2 26 24 24Z\"/>\n  <path stroke=\"#BFE0E6\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M11 11 25 25M18 18V11M15 15H10\"/>\n  <path fill=\"#B06E38\" d=\"M25 9H37A7 7 0 0 1 44 16V36H30V16Z\"/>\n  <path fill=\"#C08050\" d=\"M25 9H37Q31 10 30 17L30 35H11L19 16Q21 9 25 9Z\"/>\n  <path fill=\"#E9C58C\" d=\"M19 16Q26 13 30 16V36Q30 42 37 43H10L6 41Z\"/>\n  <path fill=\"#B06E38\" d=\"M16 22H30V25H14.5ZM10 34H30V38H8ZM12 30H30V31H11.5Z\"/>\n  <path fill=\"#FBF3E3\" d=\"M21 16 9 40H11L23 16Z\"/>\n  <circle fill=\"#B06E38\" cx=\"37\" cy=\"36\" r=\"7\"/>\n  <circle fill=\"#E9C58C\" cx=\"37\" cy=\"36\" r=\"4\"/>\n  <circle fill=\"#7D4926\" cx=\"37\" cy=\"36\" r=\"2\"/>\n</svg>\n"
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>芭蕉布</title>\n  <path fill=\"#3E8E4E\" d=\"M24 24Q2 26 4 4Q26 3 24 24Z\"/>\n  <path fill=\"#2C6B3A\" d=\"M4 4Q2 26 24 24Z\"/>\n  <path stroke=\"#BFE0E6\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M11 11 25 25M18 18V11M15 15H10\"/>\n  <path fill=\"#B06E38\" d=\"M25 9H37A7 7 0 0 1 44 16V36H30V16Z\"/>\n  <path fill=\"#C08050\" d=\"M25 9H37Q31 10 30 17L30 35H11L19 16Q21 9 25 9Z\"/>\n  <path fill=\"#C08050\" d=\"M19 16H30V36Q30 42 37 43H10L6 41Z\"/>\n  <path fill=\"#E9C58C\" d=\"M21.3 16Q26 14 30 16V36Q30 39 32 41H11L8.8 40Z\"/>\n  <path fill=\"#B06E38\" d=\"M16 22H30V25H14.5ZM10 34H30V38H8ZM12 30H30V31H11.5Z\"/>\n  <path fill=\"#FBF3E3\" d=\"M21 16 9 40H11L23 16Z\"/>\n  <circle fill=\"#B06E38\" cx=\"37\" cy=\"36\" r=\"7\"/>\n  <circle fill=\"#E9C58C\" cx=\"37\" cy=\"36\" r=\"4\"/>\n  <circle fill=\"#7D4926\" cx=\"37\" cy=\"36\" r=\"2\"/>\n</svg>\n"
    }
   },
   {
@@ -964,7 +1022,11 @@ window.ICON_DATA = {
     }
    ],
    "unverified": [
-    "八重山の藍染めの木綿の細帯を横向きに示した。「いつ」「よ」にちなむ五つと四つのまとまりを拡大。絣のにじみ、縞の幅や色、実際の織り方は再現せず、特定の工房の図柄は使用していない。"
+    "八重山の藍染めの木綿の細帯を横向きに示した。「いつ」「よ」にちなむ五つと四つのまとまりを拡大。絣のにじみ、縞の幅や色、実際の織り方は再現せず、特定の工房の図柄は使用していない。",
+    "単色の小さな表示では、ほかの織物や模様と見分けにくい。名称の併記を推奨。"
+   ],
+   "keywords": [
+    "やえやまみんさーおり"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>八重山ミンサー織</title>\n  <rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"1\"/>\n  <path d=\"M2 7H22M2 17H22\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"5\" cy=\"9\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"10\" cy=\"9\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"7.5\" cy=\"12\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"5\" cy=\"15\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"10\" cy=\"15\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"15\" cy=\"10\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"19\" cy=\"10\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"15\" cy=\"14\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"19\" cy=\"14\" r=\"0.9\"/>\n</svg>\n",
@@ -986,7 +1048,12 @@ window.ICON_DATA = {
     }
    ],
    "unverified": [
-    "糸満大綱引の前に行われる道ズネーの写真を参照。長い竿に下げた縦長の旗と上の葉飾りを残し、既存の綱の図と区別した。葉の数や吹き流しは簡略化し、実際の旗の文字や地区の意匠は入れていない。"
+    "糸満大綱引の前に行われる道ズネーの写真を参照。長い竿に下げた縦長の旗と上の葉飾りを残し、既存の綱の図と区別した。葉の数や吹き流しは簡略化し、実際の旗の文字や地区の意匠は入れていない。",
+    "単色の小さな表示では、文字や標識に見えることがある。名称の併記を推奨。"
+   ],
+   "keywords": [
+    "はたがしら",
+    "いとまんのみちずねー"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>旗頭（糸満の道ズネー）</title>\n  <path d=\"M14 8V22M14 8Q10 5 14 2Q18 5 14 8ZM14 8Q10 9 7 5Q12 4 14 8Q16 4 21 5Q18 9 14 8ZM5 10 15 8M7 10V20L14 17M4 10 2 15M10.5 12V15\"/>\n</svg>\n",
@@ -1012,7 +1079,8 @@ window.ICON_DATA = {
     }
    ],
    "unverified": [
-    "写真に写る薄い手持ちの太鼓とばちに注目し、踊り手を描いたエイサーと区別した。市の写真に個々の楽器名の明記はなく、パーランクーと解釈した。鋲の数、胴の厚みやばちの配色は図案上のもの。"
+    "写真に写る薄い手持ちの太鼓とばちに注目し、踊り手を描いたエイサーと区別した。市の写真に個々の楽器名の明記はなく、パーランクーと解釈した。鋲の数、胴の厚みやばちの配色は図案上のもの。",
+    "単色の小さな表示では、虫眼鏡などに見えることがある。名称の併記を推奨。"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>パーランクー</title>\n  <g transform=\"rotate(-18 10 11)\"><ellipse cx=\"10\" cy=\"11\" rx=\"7.5\" ry=\"8.5\"/><ellipse cx=\"10\" cy=\"11\" rx=\"4.7\" ry=\"5.7\"/><path d=\"M14 3.8Q23 10 15 18Q12 21 7 19\"/></g>\n  <path d=\"M14.5 22 22 14\"/>\n</svg>\n",
@@ -1035,6 +1103,9 @@ window.ICON_DATA = {
    ],
    "unverified": [
     "かつて家を囲むように植えたという県の説明と道沿いの写真を参照。密な樹冠の列と、その奥に見える赤瓦の家で用途を表した。木の本数、剪定の形や家との配置は創作。"
+   ],
+   "keywords": [
+    "ふくぎのやしきりん"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>フクギの屋敷林</title>\n  <path d=\"M5 21V13M11 21V15M8 16C8 19 2 19 2 16Q2 3 5 3T8 16ZM8 13Q9 6 11 6T14 16Q14 19 11 19T8 16ZM14 14H22L18 9 13.5 12M15 21H21V14M18 21V18\"/>\n</svg>\n",
@@ -1080,6 +1151,10 @@ window.ICON_DATA = {
    "unverified": [
     "県が紹介する電照栽培の菊から、黄色い花と切り込みのある葉を選んだ。横から見た花弁の重なりを数段に整理した。照明設備は省略しており、栽培法や品種は花の形だけでは判断できない。"
    ],
+   "keywords": [
+    "きく",
+    "でんしょうぎく"
+   ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>菊（電照菊）</title>\n  <path d=\"M5 7Q2 3 6 4Q6 1 9 3Q12 1 15 3Q18 1 18 4Q22 3 19 7M8 6Q12 3 16 6M3 6Q4 14 12 14T21 6Q18 6 16 9Q15 7 12 7T8 9Q6 6 3 6ZM8 9Q9 12 12 14Q15 12 16 9M12 14V22M12 21Q4 22 3 16L7 17 8 16ZM12 19Q15 15 20 15L19 18Q17 20 12 19Z\"/>\n</svg>\n",
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>菊（電照菊）</title>\n  <path d=\"M4 6Q2 3 6 4Q6 1 9 3Q12 0 15 3Q18 1 18 4Q22 3 20 6Q18 5 16 7Q12 3 8 7Q6 5 4 6ZM2 7Q6 7 8 10L10 13Q8 7 12 7T14 13L16 10Q18 7 22 7Q21 14 13 15V17Q17 14 22 15L20 18 21 19Q18 21 13 20V23H11V22Q3 22 2 16L7 17 8 16 11 19V15Q3 14 2 7Z\"/>\n</svg>\n",
@@ -1101,6 +1176,9 @@ window.ICON_DATA = {
    ],
    "unverified": [
     "県の解説に従い、マングローブ林を構成する一種を題材にした。水面へ斜めに広がる支柱根を強調し、ガジュマルの垂れる根と区別。根の分岐や本数、水位は模式的で、同属の種の識別には使えない。"
+   ],
+   "keywords": [
+    "マングローブ"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>ヤエヤマヒルギ</title>\n  <path d=\"M7 12Q2 13 2 9T7 5C8 1 16 1 17 5Q22 5 22 9T17 12Q12 15 7 12ZM12 13.5V10L9 8M12 10 15 7M10 13Q6 14 4 20M14 13Q18 14 20 20M12 13.5 9 22M12 13.5 15 20M2 21Q4.5 19 7 21T12 21T17 21T22 21\"/>\n</svg>\n",
@@ -1126,7 +1204,8 @@ window.ICON_DATA = {
     }
    ],
    "unverified": [
-    "糸満で水揚げされるマグロの一種。県の写真を参考に、紡錘形の胴、鎌形の尾びれ、黄色いひれを取り入れた。ひれを大きくし、小離鰭は一部だけをColorに描いた。糸満だけの魚ではない。"
+    "糸満で水揚げされるマグロの一種。県の写真を参考に、紡錘形の胴、鎌形の尾びれ、黄色いひれを取り入れた。ひれを大きくし、小離鰭は一部だけをColorに描いた。糸満だけの魚ではない。",
+    "単色の小さな表示では、グルクンなどほかの魚と見分けにくい。名称の併記を推奨。"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>マグロ（キハダ）</title>\n  <path d=\"M2 12Q4 9 7 8L10.5 4.5 11 8Q12 8 13 8.5L16 6.5 15.5 10 18 11 22 7Q20 12 22 17L18 13Q15 15 12 15.5V19L8 16Q5 16 2 12ZM8 10Q10 12 8 14M11 12.5 14 11.5\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"5.5\" cy=\"11.7\" r=\"0.85\"/>\n</svg>\n",
@@ -1152,7 +1231,8 @@ window.ICON_DATA = {
     }
    ],
    "unverified": [
-    "かまぼこにも使われる沖縄の食用魚として描いた。水揚げ後の写真で見える赤い体と暗い尾の先を採用し、横帯を強調した。生時の色の変化や鱗は表していない。県の標章や図案は使用していない。"
+    "かまぼこにも使われる沖縄の食用魚として描いた。水揚げ後の写真で見える赤い体と暗い尾の先を採用し、横帯を強調した。生時の色の変化や鱗は表していない。県の標章や図案は使用していない。",
+    "単色の小さな表示では、マグロなどほかの魚と見分けにくい。名称の併記を推奨。"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>グルクン（タカサゴ）</title>\n  <path d=\"M2 12Q6 6 12 8.5L17 11 22 8 20 12 22 16 17 13Q7 20 2 12ZM6 8.2 9 5 15 7 13 9M6.5 15.5 11 18.5 11 15.8M8 10.5 16 12M8 13.5H12\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"5\" cy=\"11.7\" r=\"1\"/>\n</svg>\n",
@@ -1226,11 +1306,12 @@ window.ICON_DATA = {
     }
    ],
    "unverified": [
-    "市が紹介する果物の断面から、厚い皮の内側と種を包むゼリー状の果肉を描いた。種の数を減らして間を空け、シークヮーサーの放射状の房と区別した。品種や糸満独自の栽培法は確認していない。"
+    "市が紹介する果物の断面から、厚い皮の内側と種を包むゼリー状の果肉を描いた。種の数を減らして間を空け、シークヮーサーの放射状の房と区別した。品種や糸満独自の栽培法は確認していない。",
+    "単色の小さな表示では、ボタンなどに見えることがある。名称の併記を推奨。"
    ],
    "svg": {
     "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>パッションフルーツ</title>\n  <circle cx=\"12\" cy=\"12\" r=\"10\"/>\n  <circle cx=\"12\" cy=\"12\" r=\"7\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"8\" cy=\"10\" r=\"0.95\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"11\" cy=\"8\" r=\"0.95\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"15\" cy=\"9\" r=\"0.95\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"16\" cy=\"13\" r=\"0.95\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"13\" cy=\"16\" r=\"0.95\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"9\" cy=\"15\" r=\"0.95\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"12\" cy=\"12\" r=\"0.95\"/>\n</svg>\n",
-    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>パッションフルーツ</title>\n  <path fill-rule=\"evenodd\" d=\"M1.5 12a10.5 10.5 0 1 0 21.0 0a10.5 10.5 0 1 0 -21.0 0ZM4.2 12a7.8 7.8 0 1 0 15.6 0a7.8 7.8 0 1 0 -15.6 0Z\"/>\n  <path fill-rule=\"evenodd\" d=\"M5.8 12a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM7.9 10a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0ZM11.9 9a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0ZM13.9 13a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0ZM9.4 14.5a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0Z\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>パッションフルーツ</title>\n  <path fill-rule=\"evenodd\" d=\"M1.5 12a10.5 10.5 0 1 0 21 0a10.5 10.5 0 1 0 -21 0ZM4.2 12a7.8 7.8 0 1 0 15.6 0a7.8 7.8 0 1 0 -15.6 0Z\"/>\n  <path fill-rule=\"evenodd\" d=\"M5.8 12a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM9.36 8.45A0.95 1.5 40 1 0 7.44 10.75A0.95 1.5 40 1 0 9.36 8.45ZM11.64 7.67A0.95 1.5 -65 1 0 14.36 8.93A0.95 1.5 -65 1 0 11.64 7.67ZM15.96 10.92A0.95 1.5 10 1 0 15.44 13.88A0.95 1.5 10 1 0 15.96 10.92ZM10.55 11.50A0.95 1.5 -30 1 0 12.05 14.10A0.95 1.5 -30 1 0 10.55 11.50ZM14.35 15.91A0.95 1.5 75 1 0 11.45 16.69A0.95 1.5 75 1 0 14.35 15.91Z\"/>\n</svg>\n",
     "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>パッションフルーツ</title>\n  <circle fill=\"#C9552F\" cx=\"24\" cy=\"24\" r=\"21\"/>\n  <circle fill=\"#FBF3E3\" cx=\"24\" cy=\"24\" r=\"18\"/>\n  <circle fill=\"#C98A1B\" cx=\"24\" cy=\"24\" r=\"14\"/>\n  <g transform=\"rotate(35 16 20)\"><ellipse fill=\"#F0B23A\" cx=\"16\" cy=\"20\" rx=\"3.4\" ry=\"4\"/><ellipse fill=\"#24262B\" cx=\"16\" cy=\"20\" rx=\"1.5\" ry=\"2.1\"/></g>\n  <g transform=\"rotate(-20 22 16)\"><ellipse fill=\"#F0B23A\" cx=\"22\" cy=\"16\" rx=\"3.4\" ry=\"4\"/><ellipse fill=\"#24262B\" cx=\"22\" cy=\"16\" rx=\"1.5\" ry=\"2.1\"/></g>\n  <g transform=\"rotate(-50 30 18)\"><ellipse fill=\"#F0B23A\" cx=\"30\" cy=\"18\" rx=\"3.4\" ry=\"4\"/><ellipse fill=\"#24262B\" cx=\"30\" cy=\"18\" rx=\"1.5\" ry=\"2.1\"/></g>\n  <g transform=\"rotate(45 32 26)\"><ellipse fill=\"#F0B23A\" cx=\"32\" cy=\"26\" rx=\"3.4\" ry=\"4\"/><ellipse fill=\"#24262B\" cx=\"32\" cy=\"26\" rx=\"1.5\" ry=\"2.1\"/></g>\n  <g transform=\"rotate(10 26 32)\"><ellipse fill=\"#F0B23A\" cx=\"26\" cy=\"32\" rx=\"3.4\" ry=\"4\"/><ellipse fill=\"#24262B\" cx=\"26\" cy=\"32\" rx=\"1.5\" ry=\"2.1\"/></g>\n  <g transform=\"rotate(-40 18 30)\"><ellipse fill=\"#F0B23A\" cx=\"18\" cy=\"30\" rx=\"3.4\" ry=\"4\"/><ellipse fill=\"#24262B\" cx=\"18\" cy=\"30\" rx=\"1.5\" ry=\"2.1\"/></g>\n  <g transform=\"rotate(30 24 24)\"><ellipse fill=\"#F0B23A\" cx=\"24\" cy=\"24\" rx=\"3.4\" ry=\"4\"/><ellipse fill=\"#24262B\" cx=\"24\" cy=\"24\" rx=\"1.5\" ry=\"2.1\"/></g>\n</svg>\n"
    }
   },

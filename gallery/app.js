@@ -75,7 +75,7 @@
     .replace(/當/g, "当")
     .replace(/[ー\-‐–—_・()（）]/g, "");
   const index = new Map(data.icons.map((icon) =>
-    [icon, normalize([icon.name.ja, icon.name.en, icon.slug].join("\n"))]));
+    [icon, normalize([icon.name.ja, icon.name.en, icon.slug, ...(icon.keywords || [])].join("\n"))]));
 
   const matches = () => {
     const words = state.q.split(/\s+/).map(normalize).filter(Boolean);

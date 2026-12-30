@@ -64,6 +64,26 @@ def check_svg(path, style, spec, title, palette):
         check(root.get("stroke-width") is not None, f"{rel}: ルートに stroke-width がない")
 
 
+def check_readme(icons, cats):
+    """README.md の件数・分野別の一覧・全題材の表が、収録内容と食い違わないようにする"""
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    lines = text.splitlines()
+    want = (len(icons), sum(len(i["styles"]) for i in icons))
+    shown = [(int(a), int(b)) for a, b in re.findall(r"(\d+)題材・(\d+)点", text)]
+    check(shown and set(shown) == {want}, f"README.md: 件数が「{want[0]}題材・{want[1]}点」ではない")
+    for cat, label in cats.items():
+        row = "".join(x for x in lines if x.startswith(f"| {label} |"))
+        have = re.findall(r'href="icons/[a-z]+/([^"/]+)\.svg"', row)
+        need = [i["slug"] for i in icons if i["category"] == cat]
+        check(sorted(have) == sorted(need), f"README.md: 分野「{label}」の一覧が収録内容と異なる {sorted(set(have) ^ set(need))}")
+    for icon in icons:
+        slug = icon["slug"]
+        row = "".join(x for x in lines if x.startswith(f"| {icon['name']['ja']} | `{slug}` |"))
+        have = re.findall(r"\]\((icons/[^)]+)\)", row)
+        check(sorted(have) == sorted(f"icons/{s}/{slug}.svg" for s in icon["styles"]),
+              f"README.md: 全題材の表に {slug} の行がないか、SVGへのリンクが収録内容と異なる")
+
+
 def main():
     meta = json.loads((ICONS / "metadata.json").read_text(encoding="utf-8"))
     styles, cats = meta["styles"], meta["categories"]
@@ -80,6 +100,9 @@ def main():
         check(slug not in seen, f"{slug}: slug が重複")
         seen.add(slug)
         check(icon["name"].get("ja") and icon["name"].get("en"), f"{slug}: 日本語名か英語名がない")
+        words = icon.get("keywords", [])
+        check(isinstance(words, list) and all(isinstance(w, str) and w.strip() for w in words),
+              f"{slug}: keywords は空でない文字列の配列にする")
         check(icon["category"] in cats, f"{slug}: 未定義のカテゴリ {icon['category']}")
         check(icon["references"], f"{slug}: references がない")
         check(set(icon["styles"]) <= set(styles), f"{slug}: 未定義のスタイル")
@@ -108,6 +131,8 @@ def main():
     for p in sorted(ICONS.rglob("*")):
         if p.is_file() and p.name != "metadata.json":
             check(p in expected, f"{p.relative_to(ROOT)}: metadata.json の収録対象にない")
+
+    check_readme([i for i in meta["icons"] if i["status"] == "included"], cats)
 
     # ギャラリーに載せたライセンス全文が、LICENSES/ と食い違わないようにする
     page = (ROOT / "gallery/license.html").read_text(encoding="utf-8")
