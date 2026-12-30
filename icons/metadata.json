@@ -1087,6 +1087,375 @@
       ]
     },
     {
+      "slug": "hana-block",
+      "name": {
+        "ja": "花ブロック",
+        "en": "Okinawan breeze block"
+      },
+      "category": "architecture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「風土に根ざした家づくりのくふう」17頁 花ブロック（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/012/304/03_r4fuudo_dai2shou.pdf"
+        }
+      ],
+      "unverified": [
+        "日差しを遮り風を通す壁の写真から、斜めの桟と繰り返す開口に注目した。四つの花弁状の穴を一枚にまとめた創作で、特定の製品の型や寸法は再現していない。"
+      ]
+    },
+    {
+      "slug": "bashofu",
+      "name": {
+        "ja": "芭蕉布",
+        "en": "Bashofu (banana fiber cloth)"
+      },
+      "category": "culture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「令和6年度 工芸産業振興施策の概要」53頁 芭蕉布（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/036/233/05.pdf"
+        }
+      ],
+      "unverified": [
+        "糸芭蕉の原皮から繊維を採る織物。大宜味村喜如嘉などでの生産を紹介する資料を参照し、反物に原料を連想させる葉を添えた。葉を織り込む意味ではなく、布の色と縞は創作。繊維の細さは表していない。"
+      ]
+    },
+    {
+      "slug": "yaeyama-minsa",
+      "name": {
+        "ja": "八重山ミンサー織",
+        "en": "Yaeyama minsa woven sash"
+      },
+      "category": "culture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「令和6年度 工芸産業振興施策の概要」61頁 八重山ミンサー（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/036/233/05.pdf"
+        },
+        {
+          "title": "沖縄県「令和2年度 優良県産品ガイド」三線ティーガーの解説（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/040/124/2020_yuryokensanhinguide.pdf"
+        }
+      ],
+      "unverified": [
+        "八重山の藍染めの木綿の細帯を横向きに示した。「いつ」「よ」にちなむ五つと四つのまとまりを拡大。絣のにじみ、縞の幅や色、実際の織り方は再現せず、特定の工房の図柄は使用していない。"
+      ]
+    },
+    {
+      "slug": "hatagashira",
+      "name": {
+        "ja": "旗頭（糸満の道ズネー）",
+        "en": "Hatagashira festival banner (Itoman parade)"
+      },
+      "category": "culture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "糸満市「糸満大綱引行事」道ズネーの旗頭",
+          "url": "https://www.city.itoman.lg.jp/site/kankou-navi/18324.html"
+        }
+      ],
+      "unverified": [
+        "糸満大綱引の前に行われる道ズネーの写真を参照。長い竿に下げた縦長の旗と上の葉飾りを残し、既存の綱の図と区別した。葉の数や吹き流しは簡略化し、実際の旗の文字や地区の意匠は入れていない。"
+      ]
+    },
+    {
+      "slug": "paranku",
+      "name": {
+        "ja": "パーランクー",
+        "en": "Paranku (Okinawan hand drum)"
+      },
+      "category": "culture",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "糸満市「旧盆エイサー」",
+          "url": "https://www.city.itoman.lg.jp/site/toretateitorepo/18414.html"
+        },
+        {
+          "title": "糸満市「糸満大綱引行事」子どもエイサー",
+          "url": "https://www.city.itoman.lg.jp/site/kankou-navi/18324.html"
+        }
+      ],
+      "unverified": [
+        "写真に写る薄い手持ちの太鼓とばちに注目し、踊り手を描いたエイサーと区別した。市の写真に個々の楽器名の明記はなく、パーランクーと解釈した。鋲の数、胴の厚みやばちの配色は図案上のもの。"
+      ]
+    },
+    {
+      "slug": "fukugi",
+      "name": {
+        "ja": "フクギの屋敷林",
+        "en": "Fukugi windbreak"
+      },
+      "category": "nature",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「伝統的な民家の風景」フクギの木",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002657/1002666/1002667.html"
+        }
+      ],
+      "unverified": [
+        "かつて家を囲むように植えたという県の説明と道沿いの写真を参照。密な樹冠の列と、その奥に見える赤瓦の家で用途を表した。木の本数、剪定の形や家との配置は創作。"
+      ]
+    },
+    {
+      "slug": "adan",
+      "name": {
+        "ja": "アダン",
+        "en": "Adan (screw pine)"
+      },
+      "category": "nature",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄の動植物」アダン",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002681/1002685.html"
+        }
+      ],
+      "unverified": [
+        "県の解説にあるパインアップルに似た実を、細長い葉の下に垂らした。果実を上に載せるパインアップルと区別するための構図。資料にはアダンの写真がなく、葉の曲がり、実の区画や熟した色は図案上の想定。"
+      ]
+    },
+    {
+      "slug": "kiku",
+      "name": {
+        "ja": "菊（電照菊）",
+        "en": "Chrysanthemum grown under lights"
+      },
+      "category": "nature",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄の花」電照栽培とキクの花",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002669/1002673/1002676.html"
+        }
+      ],
+      "unverified": [
+        "県が紹介する電照栽培の菊から、黄色い花と切り込みのある葉を選んだ。横から見た花弁の重なりを数段に整理した。照明設備は省略しており、栽培法や品種は花の形だけでは判断できない。"
+      ]
+    },
+    {
+      "slug": "yaeyama-hirugi",
+      "name": {
+        "ja": "ヤエヤマヒルギ",
+        "en": "Yaeyama mangrove (Rhizophora stylosa)"
+      },
+      "category": "nature",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄の動植物」西表島のマングローブとヤエヤマヒルギの写真",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002681/1002685.html"
+        }
+      ],
+      "unverified": [
+        "県の解説に従い、マングローブ林を構成する一種を題材にした。水面へ斜めに広がる支柱根を強調し、ガジュマルの垂れる根と区別。根の分岐や本数、水位は模式的で、同属の種の識別には使えない。"
+      ]
+    },
+    {
+      "slug": "maguro",
+      "name": {
+        "ja": "マグロ（キハダ）",
+        "en": "Yellowfin tuna"
+      },
+      "category": "maritime",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "糸満市「いとまんの特産品・名産品」マグロ",
+          "url": "https://www.city.itoman.lg.jp/site/kankou-navi/15968.html"
+        },
+        {
+          "title": "沖縄県「沖縄の主要水産物の紹介」キハダ",
+          "url": "https://www.pref.okinawa.jp/shigoto/suisangyo/1011042/1011060.html"
+        }
+      ],
+      "unverified": [
+        "糸満で水揚げされるマグロの一種。県の写真を参考に、紡錘形の胴、鎌形の尾びれ、黄色いひれを取り入れた。ひれを大きくし、小離鰭は一部だけをColorに描いた。糸満だけの魚ではない。"
+      ]
+    },
+    {
+      "slug": "gurukun",
+      "name": {
+        "ja": "グルクン（タカサゴ）",
+        "en": "Gurukun (double-lined fusilier)"
+      },
+      "category": "maritime",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「沖縄のシンボル」タカサゴの写真",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002657/1002665.html"
+        },
+        {
+          "title": "沖縄県「沖縄県のシンボル」タカサゴの漁業と食文化",
+          "url": "https://www.pref.okinawa.jp/kensei/kengaiyo/1014098.html"
+        }
+      ],
+      "unverified": [
+        "かまぼこにも使われる沖縄の食用魚として描いた。水揚げ後の写真で見える赤い体と暗い尾の先を採用し、横帯を強調した。生時の色の変化や鱗は表していない。県の標章や図案は使用していない。"
+      ]
+    },
+    {
+      "slug": "sodeika",
+      "name": {
+        "ja": "ソデイカ（セーイカ）",
+        "en": "Diamondback squid"
+      },
+      "category": "maritime",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "糸満市「いとまんの特産品・名産品」セーイカ",
+          "url": "https://www.city.itoman.lg.jp/site/kankou-navi/15968.html"
+        },
+        {
+          "title": "沖縄県「沖縄の主要水産物の紹介」ソデイカ",
+          "url": "https://www.pref.okinawa.jp/shigoto/suisangyo/1011042/1011060.html"
+        }
+      ],
+      "unverified": [
+        "糸満市が特産品として紹介する沖縄の大型のイカ。県の写真から左右に広がるひれと長い二本の触腕を選び、胴を縦に配置した。短い腕は束にまとめ、実物より短く描いた。"
+      ]
+    },
+    {
+      "slug": "mango",
+      "name": {
+        "ja": "マンゴー",
+        "en": "Mango"
+      },
+      "category": "food",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "糸満市「いとまんの特産品・名産品」マンゴー",
+          "url": "https://www.city.itoman.lg.jp/site/kankou-navi/15968.html"
+        },
+        {
+          "title": "沖縄県「沖縄の果物」マンゴー",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002669/1002673/1002677.html"
+        }
+      ],
+      "unverified": [
+        "糸満市が拠点産地と紹介する果物。市の写真の格子状に切った果肉と、県が紹介する赤い果皮の実を組み合わせた。切れ目の数や葉の角度は図案上のもので、特定の品種は示さない。"
+      ]
+    },
+    {
+      "slug": "passion-fruit",
+      "name": {
+        "ja": "パッションフルーツ",
+        "en": "Passion fruit"
+      },
+      "category": "food",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "糸満市「いとまんの特産品・名産品」パッションフルーツ",
+          "url": "https://www.city.itoman.lg.jp/site/kankou-navi/15968.html"
+        }
+      ],
+      "unverified": [
+        "市が紹介する果物の断面から、厚い皮の内側と種を包むゼリー状の果肉を描いた。種の数を減らして間を空け、シークヮーサーの放射状の房と区別した。品種や糸満独自の栽培法は確認していない。"
+      ]
+    },
+    {
+      "slug": "taco-rice",
+      "name": {
+        "ja": "タコライス",
+        "en": "Okinawan taco rice"
+      },
+      "category": "food",
+      "status": "included",
+      "styles": [
+        "outline",
+        "solid",
+        "color"
+      ],
+      "references": [
+        {
+          "title": "沖縄県「令和2年度 優良県産品ガイド」8頁 タコライスの紹介と盛り付け例（PDF）",
+          "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/040/124/2020_yuryokensanhinguide.pdf"
+        }
+      ],
+      "unverified": [
+        "県のガイドでタコスミートを使う料理の説明と盛り付け例を参照した。浅い皿にご飯、レタス、肉、チーズ、トマトを重ねた見立てで、具材の組み合わせや順序は一例。特定の商品の包装やレシピは再現していない。"
+      ]
+    },
+    {
       "slug": "itoman-outline",
       "name": {
         "ja": "糸満市の輪郭",

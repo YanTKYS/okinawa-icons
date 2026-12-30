@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>パッションフルーツ</title>
+  <circle cx="12" cy="12" r="10"/>
+  <circle cx="12" cy="12" r="7"/>
+  <circle fill="currentColor" stroke="none" cx="8" cy="10" r="0.95"/>
+  <circle fill="currentColor" stroke="none" cx="11" cy="8" r="0.95"/>
+  <circle fill="currentColor" stroke="none" cx="15" cy="9" r="0.95"/>
+  <circle fill="currentColor" stroke="none" cx="16" cy="13" r="0.95"/>
+  <circle fill="currentColor" stroke="none" cx="13" cy="16" r="0.95"/>
+  <circle fill="currentColor" stroke="none" cx="9" cy="15" r="0.95"/>
+  <circle fill="currentColor" stroke="none" cx="12" cy="12" r="0.95"/>
+</svg>

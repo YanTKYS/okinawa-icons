@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>ソデイカ（セーイカ）</title>
+  <path fill="#C9552F" d="M24 3 4 23Q6 28 17 31H31Q42 28 44 23Z"/>
+  <path stroke="#C08050" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M20 33Q19 40 11 39M28 33Q29 40 37 39M22 34 19 44M26 34 29 44"/>
+  <rect fill="#C08050" x="15" y="26" width="18" height="11" rx="5"/>
+  <path fill="#DD3C41" d="M24 3Q13 13 15 30H33Q35 13 24 3Z"/>
+  <path fill="#E9C58C" d="M24 7Q17 16 19 27L26 28Z"/>
+  <path fill="#C08050" d="M24 7 26 28 30 27Q31 17 24 7Z"/>
+  <circle fill="#FBF3E3" cx="18.5" cy="33" r="2.8"/>
+  <circle fill="#FBF3E3" cx="29.5" cy="33" r="2.8"/>
+  <circle fill="#24262B" cx="18.5" cy="33" r="1.6"/>
+  <circle fill="#24262B" cx="29.5" cy="33" r="1.6"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>ソデイカ（セーイカ）</title>
+  <path d="M12 2 3 12 8 15H16L21 12ZM12 2Q7 7 8 15M12 2Q17 7 16 15M9 15V17L5 20M15 15V17L19 20M10.5 18 9 22M13.5 18 15 22"/>
+  <circle fill="currentColor" stroke="none" cx="9.8" cy="16.7" r="0.8"/>
+  <circle fill="currentColor" stroke="none" cx="14.2" cy="16.7" r="0.8"/>
+</svg>

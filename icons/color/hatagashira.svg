@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>旗頭（糸満の道ズネー）</title>
+  <path stroke="#B06E38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M28 14V44M8 20 30 15"/>
+  <path fill="#3F6FA3" d="M9 18Q2 21 3 34L7 29Q5 24 11 20Z"/>
+  <path fill="#DD3C41" d="M11 20 27 16V34L11 42Q14 30 11 20Z"/>
+  <path fill="#FBF3E3" d="M14 22 25 19V32L15 37Z"/>
+  <path fill="#C9552F" d="M15 24 25 21V23L15 26ZM18 32 20 26 22 30Z"/>
+  <path fill="#3E8E4E" d="M28 15Q19 11 28 2Q37 11 28 15ZM26 15Q16 16 11 8Q22 6 26 15ZM30 15Q34 6 45 8Q40 16 30 15Z"/>
+  <path stroke="#E9C58C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M28 7V15M18 11 28 15 38 11"/>
+  <circle fill="#DD3C41" cx="28" cy="15" r="3"/>
+  <circle fill="#F0B23A" cx="28" cy="15" r="1.5"/>
+</svg>

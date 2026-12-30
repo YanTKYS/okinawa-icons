@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>フクギの屋敷林</title>
+  <path fill="#B06E38" d="M24 26H43V42H24Z"/>
+  <path fill="#FBF3E3" d="M27 28H41V39H27Z"/>
+  <path fill="#7D4926" d="M29 30H36V40H29Z"/>
+  <path fill="#C9552F" d="M20 27 34 16 46 27Z"/>
+  <path fill="#9E3B22" d="M21 27H46L44 30H21Z"/>
+  <path fill="#B06E38" d="M8 31H13V44H8ZM20 32H25V44H20Z"/>
+  <path fill="#3E8E4E" d="M13 29Q15 9 22 9T30 31C30 41 12 41 13 29Z"/>
+  <path fill="#2C6B3A" d="M22 9Q29 9 30 31Q30 38 22 38Z"/>
+  <path fill="#3E8E4E" d="M3 30Q3 4 10 4T18 30C18 40 3 40 3 30Z"/>
+  <path fill="#2C6B3A" d="M10 4Q18 4 18 30Q18 37 10 37Z"/>
+  <path stroke="#B06E38" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M10 40V26M10 32 6 28M22 40V29M22 34 26 30"/>
+</svg>

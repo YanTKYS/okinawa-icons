@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>タコライス</title>
+  <path fill="#3F6FA3" d="M2 25C2 12 46 12 46 25Q44 41 24 41T2 25Z"/>
+  <ellipse fill="#BFE0E6" cx="24" cy="25" rx="20" ry="9"/>
+  <ellipse fill="#FBF3E3" cx="24" cy="24" rx="17" ry="8"/>
+  <path fill="#3E8E4E" d="M6 24Q2 16 10 16Q8 10 16 12Q20 6 26 12Q32 6 36 14Q45 12 41 20Q47 25 36 27L31 23 25 28 18 24 12 28Z"/>
+  <path fill="#7D4926" d="M10 23Q9 17 16 17Q16 12 23 14Q29 10 33 16Q38 15 38 23Q35 27 30 25Q26 30 20 26Q13 28 10 23Z"/>
+  <path fill="#F0B23A" d="M11 21 17 17 19 19 13 23ZM17 23 24 20 25 23 18 26ZM24 14 31 17 30 20 23 17ZM29 23 36 20 37 23 30 26Z"/>
+  <path fill="#DD3C41" d="M13 11 21 9 22 15 15 17ZM27 9 34 11 32 16 25 14ZM21 16 28 17 27 22 20 21Z"/>
+  <path fill="#FBF3E3" d="M15 12 19 11 16 14ZM28 11 32 12 28 13ZM22 18H26L22 20Z"/>
+</svg>
