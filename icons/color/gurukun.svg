@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>グルクン（タカサゴ）</title>
+  <path fill="#C9552F" d="M12 19 18 12Q26 13 33 17L27 20ZM12 29 22 36 21 29Z"/>
+  <path fill="#DD3C41" d="M3 24Q11 12 26 18L34 21 45 14 41 24 45 34 34 27Q13 38 3 24Z"/>
+  <path fill="#FBF3E3" d="M6 26Q20 28 35 25Q14 36 6 26Z"/>
+  <path fill="#F0B23A" d="M13 20Q21 18 35 23L14 22ZM15 24H32L17 26Z"/>
+  <path fill="#647383" d="M39 18 45 14 42 20ZM39 30 45 34 42 28Z"/>
+  <path fill="#B02A33" d="M14 23 22 26 15 28Z"/>
+  <circle fill="#FBF3E3" cx="10" cy="22" r="2.7"/>
+  <circle fill="#24262B" cx="10" cy="22" r="1.6"/>
+</svg>

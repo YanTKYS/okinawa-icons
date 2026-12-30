@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>ヤエヤマヒルギ</title>
+  <path fill="#3E8E4E" d="M13 25C-1 28 -1 9 12 10C16 0 31 0 35 10C49 8 49 28 35 25Q24 31 13 25Z"/>
+  <path fill="#2C6B3A" d="M5 19Q10 23 17 19Q23 27 31 19Q37 24 44 18Q42 27 35 25Q24 32 13 25Q6 26 5 19Z"/>
+  <path stroke="#B06E38" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M24 27V19L16 14M24 20 31 13M24 25Q12 27 7 40M24 25Q36 27 41 40M24 26 17 41M24 26 31 41"/>
+  <path stroke="#B06E38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 31 14 38M34 31 35 39"/>
+  <path fill="#17899B" d="M3 39Q8 35 14 39T24 39T34 39T45 39V44Q40 40 34 44T24 44T14 44T3 44Z"/>
+</svg>

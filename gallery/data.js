@@ -901,6 +901,360 @@ window.ICON_DATA = {
     "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>もずく</title>\n  <g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path stroke-width=\"2\" d=\"M2 20 H22\"/>\n    <path stroke-width=\"1.6\" d=\"M5 20 L8.5 22.1 L12 20 L15.5 22.1 L19 20\"/>\n    <path stroke-width=\"2.2\" d=\"M6 19.4 C3.15 16.07 8.85 13.22 6 9.9 C4.29 7.52 7.52 6.1 6.57 3.44 M6.86 13.13 C9.23 12.94 8.28 10.28 9.8 8.95 M12.4 19.4 C9.31 15.79 15.49 12.7 12.4 9.1 C10.55 6.52 14.05 4.98 13.02 2.1 M18.2 19.4 C15.44 16.18 20.96 13.42 18.2 10.2 C16.54 7.9 19.67 6.52 18.75 3.94 M19.03 13.33 C21.33 13.14 20.41 10.57 21.88 9.28 M11.4 16.4 C9.6 16 10.2 14.4 9.4 13.4 M5.1 16.6 C3.2 16 3.8 13.4 2.2 12.4\"/>\n  </g>\n</svg>\n",
     "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>もずく</title>\n  <path stroke=\"#647383\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M4 39 L12 45 L20 39 L28 45 L36 39 L44 45 M4 45 L12 39 L20 45 L28 39 L36 45 L44 39\"/>\n  <path stroke=\"#7D4926\" stroke-width=\"2.4\" stroke-linecap=\"round\" d=\"M17.5 41 C22.75 34.88 12.25 29.62 17.5 23.5 C20.65 19.12 14.7 16.5 16.45 11.6 M15.93 29.45 C11.55 29.1 13.3 24.2 10.5 21.75 M19.07 35.75 C23.45 34.7 21.35 29.45 24.15 27 M34 41 C38.8 35.4 29.2 30.6 34 25 C36.88 21 31.44 18.6 33.04 14.12 M32.56 30.44 C28.56 30.12 30.16 25.64 27.6 23.4 M35.44 36.2 C39.44 35.24 37.52 30.44 40.08 28.2\"/>\n  <path stroke=\"#B06E38\" stroke-width=\"2.8\" stroke-linecap=\"round\" d=\"M10.5 41 C4.65 34.17 16.35 28.33 10.5 21.5 C6.99 16.62 13.62 13.7 11.67 8.24 M12.25 28.13 C17.13 27.74 15.18 22.28 18.3 19.55 M8.75 35.15 C3.87 33.98 6.21 28.13 3.09 25.4 M24.5 41 C17.75 33.12 31.25 26.38 24.5 18.5 C20.45 12.88 28.1 9.5 25.85 3.2 M26.52 26.15 C32.15 25.7 29.9 19.4 33.5 16.25 M22.48 34.25 C16.85 32.9 19.55 26.15 15.95 23 M37 41 C31.3 34.35 42.7 28.65 37 22 C33.58 17.25 40.04 14.4 38.14 9.08 M38.71 28.46 C43.46 28.08 41.56 22.76 44.6 20.1 M35.29 35.3 C30.54 34.16 32.82 28.46 29.78 25.8\"/>\n  <path stroke=\"#647383\" stroke-width=\"2.6\" stroke-linecap=\"round\" d=\"M3 42 H45\"/>\n</svg>\n"
    }
+  },
+  {
+   "slug": "hana-block",
+   "name": {
+    "ja": "花ブロック",
+    "en": "Okinawan breeze block"
+   },
+   "category": "architecture",
+   "references": [
+    {
+     "title": "沖縄県「風土に根ざした家づくりのくふう」17頁 花ブロック（PDF）",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/012/304/03_r4fuudo_dai2shou.pdf"
+    }
+   ],
+   "unverified": [
+    "日差しを遮り風を通す壁の写真から、斜めの桟と繰り返す開口に注目した。四つの花弁状の穴を一枚にまとめた創作で、特定の製品の型や寸法は再現していない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>花ブロック</title>\n  <rect x=\"2.5\" y=\"2.5\" width=\"19\" height=\"19\" rx=\"1\"/>\n  <path d=\"M2.5 12H21.5M12 2.5V21.5M3 3Q11 3 12 12Q3 11 3 3ZM21 3Q13 3 12 12Q21 11 21 3ZM3 21Q11 21 12 12Q3 13 3 21ZM21 21Q13 21 12 12Q21 13 21 21Z\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>花ブロック</title>\n  <path fill-rule=\"evenodd\" d=\"M3 2H21Q22 2 22 3V21Q22 22 21 22H3Q2 22 2 21V3Q2 2 3 2ZM5 5Q11 5 11 11Q5 11 5 5ZM19 5Q13 5 13 11Q19 11 19 5ZM5 19Q11 19 11 13Q5 13 5 19ZM19 19Q13 19 13 13Q19 13 19 19Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>花ブロック</title>\n  <path fill=\"#647383\" fill-rule=\"evenodd\" d=\"M6 4H42Q44 4 44 6V42Q44 44 42 44H6Q4 44 4 42V6Q4 4 6 4ZM9 9Q22 9 22 22Q9 22 9 9ZM39 9Q26 9 26 22Q39 22 39 9ZM9 39Q22 39 22 26Q9 26 9 39ZM39 39Q26 39 26 26Q39 26 39 39Z\"/>\n  <path fill=\"#BFE0E6\" d=\"M7 6H41L38 8Q26 8 24 19Q22 8 10 8ZM6 41V7L8 10Q8 22 19 24Q8 26 8 38ZM42 7V41L40 38Q40 26 29 24Q40 22 40 10ZM41 42H7L10 40Q22 40 24 29Q26 40 38 40Z\"/>\n  <path fill=\"#FBF3E3\" d=\"M7 6H41V7.5H7ZM6 7H7.5V41H6Z\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "bashofu",
+   "name": {
+    "ja": "芭蕉布",
+    "en": "Bashofu (banana fiber cloth)"
+   },
+   "category": "culture",
+   "references": [
+    {
+     "title": "沖縄県「令和6年度 工芸産業振興施策の概要」53頁 芭蕉布（PDF）",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/036/233/05.pdf"
+    }
+   ],
+   "unverified": [
+    "糸芭蕉の原皮から繊維を採る織物。大宜味村喜如嘉などでの生産を紹介する資料を参照し、反物に原料を連想させる葉を添えた。葉を織り込む意味ではなく、布の色と縞は創作。繊維の細さは表していない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>芭蕉布</title>\n  <path d=\"M10 13Q1 13 2.5 2.5Q13 2 12 9M6 6 10.5 11M11.5 5H18.5A3 3 0 0 1 21.5 8V18M15.5 18V9Q15.5 5 18.5 5M15.5 9H12L6 21H18.5A3 3 0 1 0 15.5 18M9 15H15.5M7.5 18H15.5\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"18.5\" cy=\"18\" r=\"1\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>芭蕉布</title>\n  <path d=\"M11 10 5 5 9 11Q1 11 1.5 1.5Q12 1 11 10ZM13 4H19A3.5 3.5 0 0 1 22.5 7.5V14.5Q20 12 16 13V8H13Z\"/>\n  <path fill-rule=\"evenodd\" d=\"M12.5 9.5H14.5V14.5H19A3.5 3.5 0 0 1 19 21.5H4ZM17.5 18a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0ZM9.5 17H15V19H8Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>芭蕉布</title>\n  <path fill=\"#3E8E4E\" d=\"M24 24Q2 26 4 4Q26 3 24 24Z\"/>\n  <path fill=\"#2C6B3A\" d=\"M4 4Q2 26 24 24Z\"/>\n  <path stroke=\"#BFE0E6\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M11 11 25 25M18 18V11M15 15H10\"/>\n  <path fill=\"#B06E38\" d=\"M25 9H37A7 7 0 0 1 44 16V36H30V16Z\"/>\n  <path fill=\"#C08050\" d=\"M25 9H37Q31 10 30 17L30 35H11L19 16Q21 9 25 9Z\"/>\n  <path fill=\"#E9C58C\" d=\"M19 16Q26 13 30 16V36Q30 42 37 43H10L6 41Z\"/>\n  <path fill=\"#B06E38\" d=\"M16 22H30V25H14.5ZM10 34H30V38H8ZM12 30H30V31H11.5Z\"/>\n  <path fill=\"#FBF3E3\" d=\"M21 16 9 40H11L23 16Z\"/>\n  <circle fill=\"#B06E38\" cx=\"37\" cy=\"36\" r=\"7\"/>\n  <circle fill=\"#E9C58C\" cx=\"37\" cy=\"36\" r=\"4\"/>\n  <circle fill=\"#7D4926\" cx=\"37\" cy=\"36\" r=\"2\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "yaeyama-minsa",
+   "name": {
+    "ja": "八重山ミンサー織",
+    "en": "Yaeyama minsa woven sash"
+   },
+   "category": "culture",
+   "references": [
+    {
+     "title": "沖縄県「令和6年度 工芸産業振興施策の概要」61頁 八重山ミンサー（PDF）",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/036/233/05.pdf"
+    },
+    {
+     "title": "沖縄県「令和2年度 優良県産品ガイド」三線ティーガーの解説（PDF）",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/040/124/2020_yuryokensanhinguide.pdf"
+    }
+   ],
+   "unverified": [
+    "八重山の藍染めの木綿の細帯を横向きに示した。「いつ」「よ」にちなむ五つと四つのまとまりを拡大。絣のにじみ、縞の幅や色、実際の織り方は再現せず、特定の工房の図柄は使用していない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>八重山ミンサー織</title>\n  <rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"1\"/>\n  <path d=\"M2 7H22M2 17H22\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"5\" cy=\"9\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"10\" cy=\"9\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"7.5\" cy=\"12\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"5\" cy=\"15\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"10\" cy=\"15\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"15\" cy=\"10\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"19\" cy=\"10\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"15\" cy=\"14\" r=\"0.9\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"19\" cy=\"14\" r=\"0.9\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>八重山ミンサー織</title>\n  <path fill-rule=\"evenodd\" d=\"M1.5 5h21v14h-21ZM3.9 7.9h2.2v2.2h-2.2ZM8.9 7.9h2.2v2.2h-2.2ZM6.4 10.9h2.2v2.2h-2.2ZM3.9 13.9h2.2v2.2h-2.2ZM8.9 13.9h2.2v2.2h-2.2ZM13.9 8.9h2.2v2.2h-2.2ZM17.9 8.9h2.2v2.2h-2.2ZM13.9 12.9h2.2v2.2h-2.2ZM17.9 12.9h2.2v2.2h-2.2Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>八重山ミンサー織</title>\n  <rect fill=\"#3F6FA3\" x=\"3\" y=\"10\" width=\"42\" height=\"28\" rx=\"1\"/>\n  <path fill=\"#F0B23A\" d=\"M3 13H45V15H3ZM3 33H45V35H3Z\"/>\n  <path fill=\"#FBF3E3\" d=\"M8 16h4v4h-4ZM18 16h4v4h-4ZM13.0 22h4v4h-4ZM8 28h4v4h-4ZM18 28h4v4h-4ZM28 18h4v4h-4ZM36 18h4v4h-4ZM28 26h4v4h-4ZM36 26h4v4h-4Z\"/>\n  <path fill=\"#BFE0E6\" d=\"M4 11H44V12H4ZM4 36H44V37H4Z\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "hatagashira",
+   "name": {
+    "ja": "旗頭（糸満の道ズネー）",
+    "en": "Hatagashira festival banner (Itoman parade)"
+   },
+   "category": "culture",
+   "references": [
+    {
+     "title": "糸満市「糸満大綱引行事」道ズネーの旗頭",
+     "url": "https://www.city.itoman.lg.jp/site/kankou-navi/18324.html"
+    }
+   ],
+   "unverified": [
+    "糸満大綱引の前に行われる道ズネーの写真を参照。長い竿に下げた縦長の旗と上の葉飾りを残し、既存の綱の図と区別した。葉の数や吹き流しは簡略化し、実際の旗の文字や地区の意匠は入れていない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>旗頭（糸満の道ズネー）</title>\n  <path d=\"M14 8V22M14 8Q10 5 14 2Q18 5 14 8ZM14 8Q10 9 7 5Q12 4 14 8Q16 4 21 5Q18 9 14 8ZM5 10 15 8M7 10V20L14 17M4 10 2 15M10.5 12V15\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>旗頭（糸満の道ズネー）</title>\n  <path d=\"M13 7Q9 4 14 1Q18 4 15 7Q17 3 22 4Q20 9 14 8L5 10 2 16 2 12 4 8 11 7Q7 7 6 3Q11 3 13 7ZM13.5 9.5 15.5 9V23H13.5Z\"/>\n  <path fill-rule=\"evenodd\" d=\"M6 11.5 12 10V18L6 21ZM8 12.5h2v4h-2Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>旗頭（糸満の道ズネー）</title>\n  <path stroke=\"#B06E38\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M28 14V44M8 20 30 15\"/>\n  <path fill=\"#3F6FA3\" d=\"M9 18Q2 21 3 34L7 29Q5 24 11 20Z\"/>\n  <path fill=\"#DD3C41\" d=\"M11 20 27 16V34L11 42Q14 30 11 20Z\"/>\n  <path fill=\"#FBF3E3\" d=\"M14 22 25 19V32L15 37Z\"/>\n  <path fill=\"#C9552F\" d=\"M15 24 25 21V23L15 26ZM18 32 20 26 22 30Z\"/>\n  <path fill=\"#3E8E4E\" d=\"M28 15Q19 11 28 2Q37 11 28 15ZM26 15Q16 16 11 8Q22 6 26 15ZM30 15Q34 6 45 8Q40 16 30 15Z\"/>\n  <path stroke=\"#E9C58C\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M28 7V15M18 11 28 15 38 11\"/>\n  <circle fill=\"#DD3C41\" cx=\"28\" cy=\"15\" r=\"3\"/>\n  <circle fill=\"#F0B23A\" cx=\"28\" cy=\"15\" r=\"1.5\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "paranku",
+   "name": {
+    "ja": "パーランクー",
+    "en": "Paranku (Okinawan hand drum)"
+   },
+   "category": "culture",
+   "references": [
+    {
+     "title": "糸満市「旧盆エイサー」",
+     "url": "https://www.city.itoman.lg.jp/site/toretateitorepo/18414.html"
+    },
+    {
+     "title": "糸満市「糸満大綱引行事」子どもエイサー",
+     "url": "https://www.city.itoman.lg.jp/site/kankou-navi/18324.html"
+    }
+   ],
+   "unverified": [
+    "写真に写る薄い手持ちの太鼓とばちに注目し、踊り手を描いたエイサーと区別した。市の写真に個々の楽器名の明記はなく、パーランクーと解釈した。鋲の数、胴の厚みやばちの配色は図案上のもの。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>パーランクー</title>\n  <g transform=\"rotate(-18 10 11)\"><ellipse cx=\"10\" cy=\"11\" rx=\"7.5\" ry=\"8.5\"/><ellipse cx=\"10\" cy=\"11\" rx=\"4.7\" ry=\"5.7\"/><path d=\"M14 3.8Q23 10 15 18Q12 21 7 19\"/></g>\n  <path d=\"M14.5 22 22 14\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>パーランクー</title>\n  <g transform=\"rotate(-18 10 11)\"><path fill-rule=\"evenodd\" d=\"M2 11A8 9 0 1 1 18 11A8 9 0 1 1 2 11ZM5 11a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z\"/><circle cx=\"10\" cy=\"11\" r=\"3\"/></g>\n  <path d=\"M13 21.5 21 12 23 14 15 23Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>パーランクー</title>\n  <g transform=\"rotate(-18 19 21)\"><ellipse fill=\"#C9552F\" cx=\"23\" cy=\"23\" rx=\"16\" ry=\"18\"/><ellipse fill=\"#DD3C41\" cx=\"19\" cy=\"21\" rx=\"16\" ry=\"18\"/><ellipse fill=\"#FBF3E3\" cx=\"19\" cy=\"21\" rx=\"12\" ry=\"14\"/><ellipse fill=\"#E9C58C\" cx=\"19\" cy=\"21\" rx=\"9\" ry=\"11\"/><circle fill=\"#FBF3E3\" cx=\"19\" cy=\"5\" r=\"1\"/><circle fill=\"#FBF3E3\" cx=\"29\" cy=\"10\" r=\"1\"/><circle fill=\"#FBF3E3\" cx=\"33\" cy=\"21\" r=\"1\"/><circle fill=\"#FBF3E3\" cx=\"29\" cy=\"32\" r=\"1\"/><circle fill=\"#FBF3E3\" cx=\"19\" cy=\"37\" r=\"1\"/><circle fill=\"#FBF3E3\" cx=\"9\" cy=\"32\" r=\"1\"/><circle fill=\"#FBF3E3\" cx=\"5\" cy=\"21\" r=\"1\"/><circle fill=\"#FBF3E3\" cx=\"9\" cy=\"10\" r=\"1\"/></g>\n  <path stroke=\"#B06E38\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M27 43 43 24\"/>\n  <path stroke=\"#DD3C41\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M37 31 43 24\"/>\n  <path fill=\"#FBF3E3\" d=\"M36 28 40 31 41 29 37 26ZM39 25 43 28 44 26 40 23Z\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "fukugi",
+   "name": {
+    "ja": "フクギの屋敷林",
+    "en": "Fukugi windbreak"
+   },
+   "category": "nature",
+   "references": [
+    {
+     "title": "沖縄県「伝統的な民家の風景」フクギの木",
+     "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002657/1002666/1002667.html"
+    }
+   ],
+   "unverified": [
+    "かつて家を囲むように植えたという県の説明と道沿いの写真を参照。密な樹冠の列と、その奥に見える赤瓦の家で用途を表した。木の本数、剪定の形や家との配置は創作。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>フクギの屋敷林</title>\n  <path d=\"M5 21V13M11 21V15M8 16C8 19 2 19 2 16Q2 3 5 3T8 16ZM8 13Q9 6 11 6T14 16Q14 19 11 19T8 16ZM14 14H22L18 9 13.5 12M15 21H21V14M18 21V18\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>フクギの屋敷林</title>\n  <path d=\"M4 22V19Q1 18 1.5 14Q2 2 5 2T8.5 14Q9 18 6 19V22ZM10.5 22V19L9.5 18Q11 14 9.5 8Q13 1 14.5 14Q15 18 12.5 19V22ZM15 11 18.5 8 23 14H16ZM16 15.5H22V22H20V18H18V22H15Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>フクギの屋敷林</title>\n  <path fill=\"#B06E38\" d=\"M24 26H43V42H24Z\"/>\n  <path fill=\"#FBF3E3\" d=\"M27 28H41V39H27Z\"/>\n  <path fill=\"#7D4926\" d=\"M29 30H36V40H29Z\"/>\n  <path fill=\"#C9552F\" d=\"M20 27 34 16 46 27Z\"/>\n  <path fill=\"#9E3B22\" d=\"M21 27H46L44 30H21Z\"/>\n  <path fill=\"#B06E38\" d=\"M8 31H13V44H8ZM20 32H25V44H20Z\"/>\n  <path fill=\"#3E8E4E\" d=\"M13 29Q15 9 22 9T30 31C30 41 12 41 13 29Z\"/>\n  <path fill=\"#2C6B3A\" d=\"M22 9Q29 9 30 31Q30 38 22 38Z\"/>\n  <path fill=\"#3E8E4E\" d=\"M3 30Q3 4 10 4T18 30C18 40 3 40 3 30Z\"/>\n  <path fill=\"#2C6B3A\" d=\"M10 4Q18 4 18 30Q18 37 10 37Z\"/>\n  <path stroke=\"#B06E38\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M10 40V26M10 32 6 28M22 40V29M22 34 26 30\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "adan",
+   "name": {
+    "ja": "アダン",
+    "en": "Adan (screw pine)"
+   },
+   "category": "nature",
+   "references": [
+    {
+     "title": "沖縄県「沖縄の動植物」アダン",
+     "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002681/1002685.html"
+    }
+   ],
+   "unverified": [
+    "県の解説にあるパインアップルに似た実を、細長い葉の下に垂らした。果実を上に載せるパインアップルと区別するための構図。資料にはアダンの写真がなく、葉の曲がり、実の区画や熟した色は図案上の想定。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>アダン</title>\n  <path d=\"M12 9V6Q6 5 2 11Q3 4 10 4L7 2Q13 2 14 5Q19 3 22 10Q17 6 12 6M6 15Q6 9 12 9T18 15Q18 22 12 22T6 15ZM7 12 16 20M17 12 8 20M6 16 13 9M18 16 11 9\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>アダン</title>\n  <path fill-rule=\"evenodd\" d=\"M11 9V6Q6 7 1 13Q2 5 9 4L5 1.5Q12 1 14 4Q21 3 23 12Q19 7 13 6V9Q19 10 19 15Q19 22.5 12 23Q5 22.5 5 15Q5 10 11 9ZM12 10 10 12 12 14 14 12ZM9 14 7 16 9 18 11 16ZM15 14 13 16 15 18 17 16ZM12 17 10 19 12 21 14 19Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>アダン</title>\n  <path fill=\"#3E8E4E\" d=\"M22 23V12Q11 13 3 25Q5 7 20 8L12 3Q24 1 29 9Q40 6 45 24Q36 13 26 13V23Z\"/>\n  <path fill=\"#2C6B3A\" d=\"M8 25Q12 10 24 11Q40 12 40 26L29 15 26 22H22V14Z\"/>\n  <path fill=\"#C9552F\" d=\"M10 30Q10 18 24 17Q38 18 38 30Q38 43 24 46Q10 43 10 30Z\"/>\n  <path fill=\"#F0B23A\" d=\"M24 19 29 22 24 27 19 22ZM16 23 21 28 17 32 12 28ZM32 23 36 28 31 32 27 28ZM24 29 29 34 24 39 19 34Z\"/>\n  <path fill=\"#E9C58C\" d=\"M12 31 16 35 20 41Q13 39 12 31ZM36 31 32 35 28 41Q35 39 36 31Z\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "kiku",
+   "name": {
+    "ja": "菊（電照菊）",
+    "en": "Chrysanthemum grown under lights"
+   },
+   "category": "nature",
+   "references": [
+    {
+     "title": "沖縄県「沖縄の花」電照栽培とキクの花",
+     "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002669/1002673/1002676.html"
+    }
+   ],
+   "unverified": [
+    "県が紹介する電照栽培の菊から、黄色い花と切り込みのある葉を選んだ。横から見た花弁の重なりを数段に整理した。照明設備は省略しており、栽培法や品種は花の形だけでは判断できない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>菊（電照菊）</title>\n  <path d=\"M5 7Q2 3 6 4Q6 1 9 3Q12 1 15 3Q18 1 18 4Q22 3 19 7M8 6Q12 3 16 6M3 6Q4 14 12 14T21 6Q18 6 16 9Q15 7 12 7T8 9Q6 6 3 6ZM8 9Q9 12 12 14Q15 12 16 9M12 14V22M12 21Q4 22 3 16L7 17 8 16ZM12 19Q15 15 20 15L19 18Q17 20 12 19Z\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>菊（電照菊）</title>\n  <path d=\"M4 6Q2 3 6 4Q6 1 9 3Q12 0 15 3Q18 1 18 4Q22 3 20 6Q18 5 16 7Q12 3 8 7Q6 5 4 6ZM2 7Q6 7 8 10L10 13Q8 7 12 7T14 13L16 10Q18 7 22 7Q21 14 13 15V17Q17 14 22 15L20 18 21 19Q18 21 13 20V23H11V22Q3 22 2 16L7 17 8 16 11 19V15Q3 14 2 7Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>菊（電照菊）</title>\n  <path fill=\"#3E8E4E\" d=\"M22 25H26V34Q29 29 34 30L35 32 43 29 40 35 42 36Q35 41 26 38V45H22V42Q12 44 6 38L8 37 5 31 14 34 15 31Q20 32 22 38Z\"/>\n  <path fill=\"#2C6B3A\" d=\"M23 42 10 36 23 39ZM25 38 38 33 25 35Z\"/>\n  <path fill=\"#C98A1B\" d=\"M7 14Q4 7 11 8Q10 3 17 6Q20 1 24 5Q29 1 31 6Q38 3 37 8Q44 6 41 14Q44 10 45 13Q43 29 24 30Q5 29 3 13Q4 10 7 14Z\"/>\n  <path fill=\"#F0B23A\" d=\"M11 15Q8 5 18 9Q24 2 30 9Q40 5 37 15L24 23ZM6 15Q15 17 21 27Q10 26 6 15ZM42 15Q33 17 27 27Q38 26 42 15Z\"/>\n  <path fill=\"#C98A1B\" d=\"M14 14Q24 6 34 14L24 25Z\"/>\n  <path fill=\"#F0B23A\" d=\"M24 27Q8 12 24 13Q40 12 24 27Z\"/>\n  <path fill=\"#FBF3E3\" d=\"M17 16Q20 12 24 15Q28 12 31 16L28 22 28 17 25 24 24 17 21 23 20 17 19 21Z\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "yaeyama-hirugi",
+   "name": {
+    "ja": "ヤエヤマヒルギ",
+    "en": "Yaeyama mangrove (Rhizophora stylosa)"
+   },
+   "category": "nature",
+   "references": [
+    {
+     "title": "沖縄県「沖縄の動植物」西表島のマングローブとヤエヤマヒルギの写真",
+     "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002681/1002685.html"
+    }
+   ],
+   "unverified": [
+    "県の解説に従い、マングローブ林を構成する一種を題材にした。水面へ斜めに広がる支柱根を強調し、ガジュマルの垂れる根と区別。根の分岐や本数、水位は模式的で、同属の種の識別には使えない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>ヤエヤマヒルギ</title>\n  <path d=\"M7 12Q2 13 2 9T7 5C8 1 16 1 17 5Q22 5 22 9T17 12Q12 15 7 12ZM12 13.5V10L9 8M12 10 15 7M10 13Q6 14 4 20M14 13Q18 14 20 20M12 13.5 9 22M12 13.5 15 20M2 21Q4.5 19 7 21T12 21T17 21T22 21\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>ヤエヤマヒルギ</title>\n  <path fill-rule=\"evenodd\" d=\"M9 13C-1 15 -1 4 6 5C8 0 16 0 18 5C25 4 25 15 15 13Q20 15 21 19H18Q17 16 14 15L16 19H13.5L12 15 10.5 19H8L10 15Q7 16 6 19H3Q4 15 9 13ZM11 12V10L7 8 8 6 12 8 16 5 17 7 13 10V12Z\"/>\n  <path d=\"M1.5 20.5Q4 19.5 7 20.5T12 20.5T17 20.5T22.5 20.5V22.5Q20 21.5 17 22.5T12 22.5T7 22.5T1.5 22.5Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>ヤエヤマヒルギ</title>\n  <path fill=\"#3E8E4E\" d=\"M13 25C-1 28 -1 9 12 10C16 0 31 0 35 10C49 8 49 28 35 25Q24 31 13 25Z\"/>\n  <path fill=\"#2C6B3A\" d=\"M5 19Q10 23 17 19Q23 27 31 19Q37 24 44 18Q42 27 35 25Q24 32 13 25Q6 26 5 19Z\"/>\n  <path stroke=\"#B06E38\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M24 27V19L16 14M24 20 31 13M24 25Q12 27 7 40M24 25Q36 27 41 40M24 26 17 41M24 26 31 41\"/>\n  <path stroke=\"#B06E38\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M14 31 14 38M34 31 35 39\"/>\n  <path fill=\"#17899B\" d=\"M3 39Q8 35 14 39T24 39T34 39T45 39V44Q40 40 34 44T24 44T14 44T3 44Z\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "maguro",
+   "name": {
+    "ja": "マグロ（キハダ）",
+    "en": "Yellowfin tuna"
+   },
+   "category": "maritime",
+   "references": [
+    {
+     "title": "糸満市「いとまんの特産品・名産品」マグロ",
+     "url": "https://www.city.itoman.lg.jp/site/kankou-navi/15968.html"
+    },
+    {
+     "title": "沖縄県「沖縄の主要水産物の紹介」キハダ",
+     "url": "https://www.pref.okinawa.jp/shigoto/suisangyo/1011042/1011060.html"
+    }
+   ],
+   "unverified": [
+    "糸満で水揚げされるマグロの一種。県の写真を参考に、紡錘形の胴、鎌形の尾びれ、黄色いひれを取り入れた。ひれを大きくし、小離鰭は一部だけをColorに描いた。糸満だけの魚ではない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>マグロ（キハダ）</title>\n  <path d=\"M2 12Q4 9 7 8L10.5 4.5 11 8Q12 8 13 8.5L16 6.5 15.5 10 18 11 22 7Q20 12 22 17L18 13Q15 15 12 15.5V19L8 16Q5 16 2 12ZM8 10Q10 12 8 14M11 12.5 14 11.5\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"5.5\" cy=\"11.7\" r=\"0.85\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>マグロ（キハダ）</title>\n  <path fill-rule=\"evenodd\" d=\"M1 12Q4 9 7 8L11 4 11 8 13 8.5 17 6 15.5 10 18.5 11 23 6Q20 12 23 18L18.5 13 15.5 14 17 18 13 15.5 11 16 11 20 7 16Q4 15 1 12ZM4.35 11.8a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0ZM8 9Q12 12 8 15Q9 12 8 9ZM11 12 16 11 11 14Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>マグロ（キハダ）</title>\n  <path fill=\"#3F6FA3\" d=\"M12 18 21 9 22 17ZM35 23 46 13Q40 24 46 35L35 25Z\"/>\n  <path fill=\"#C98A1B\" d=\"M24 18 34 13 30 21ZM23 30 33 36 30 28ZM13 30 19 38 21 31Z\"/>\n  <path fill=\"#3F6FA3\" d=\"M2 24Q14 8 37 22V26Q14 40 2 24Z\"/>\n  <path fill=\"#BFE0E6\" d=\"M5 25Q17 20 36 24Q16 36 5 25Z\"/>\n  <path fill=\"#FBF3E3\" d=\"M10 28Q21 31 34 25Q21 33 10 28Z\"/>\n  <path fill=\"#F0B23A\" d=\"M18 23 29 22 20 27ZM32 20 35 18 34 21ZM32 28 35 30 34 27Z\"/>\n  <path fill=\"#647383\" d=\"M14 18Q21 23 14 30Q18 24 14 18Z\"/>\n  <circle fill=\"#FBF3E3\" cx=\"10\" cy=\"22\" r=\"2.7\"/>\n  <circle fill=\"#24262B\" cx=\"10\" cy=\"22\" r=\"1.6\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "gurukun",
+   "name": {
+    "ja": "グルクン（タカサゴ）",
+    "en": "Gurukun (double-lined fusilier)"
+   },
+   "category": "maritime",
+   "references": [
+    {
+     "title": "沖縄県「沖縄のシンボル」タカサゴの写真",
+     "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002657/1002665.html"
+    },
+    {
+     "title": "沖縄県「沖縄県のシンボル」タカサゴの漁業と食文化",
+     "url": "https://www.pref.okinawa.jp/kensei/kengaiyo/1014098.html"
+    }
+   ],
+   "unverified": [
+    "かまぼこにも使われる沖縄の食用魚として描いた。水揚げ後の写真で見える赤い体と暗い尾の先を採用し、横帯を強調した。生時の色の変化や鱗は表していない。県の標章や図案は使用していない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>グルクン（タカサゴ）</title>\n  <path d=\"M2 12Q6 6 12 8.5L17 11 22 8 20 12 22 16 17 13Q7 20 2 12ZM6 8.2 9 5 15 7 13 9M6.5 15.5 11 18.5 11 15.8M8 10.5 16 12M8 13.5H12\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"5\" cy=\"11.7\" r=\"1\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>グルクン（タカサゴ）</title>\n  <path fill-rule=\"evenodd\" d=\"M1 12Q3 9 6 8L9 5 16 7 14 9 17 10.5 22.5 7 20.5 12 22.5 17 17 13.5 11 16V19L6 16Q3 15 1 12ZM3.5999999999999996 11.6a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0ZM7 10 17 11.5 7 12ZM7 13H14L8 15Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>グルクン（タカサゴ）</title>\n  <path fill=\"#C9552F\" d=\"M12 19 18 12Q26 13 33 17L27 20ZM12 29 22 36 21 29Z\"/>\n  <path fill=\"#DD3C41\" d=\"M3 24Q11 12 26 18L34 21 45 14 41 24 45 34 34 27Q13 38 3 24Z\"/>\n  <path fill=\"#FBF3E3\" d=\"M6 26Q20 28 35 25Q14 36 6 26Z\"/>\n  <path fill=\"#F0B23A\" d=\"M13 20Q21 18 35 23L14 22ZM15 24H32L17 26Z\"/>\n  <path fill=\"#647383\" d=\"M39 18 45 14 42 20ZM39 30 45 34 42 28Z\"/>\n  <path fill=\"#B02A33\" d=\"M14 23 22 26 15 28Z\"/>\n  <circle fill=\"#FBF3E3\" cx=\"10\" cy=\"22\" r=\"2.7\"/>\n  <circle fill=\"#24262B\" cx=\"10\" cy=\"22\" r=\"1.6\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "sodeika",
+   "name": {
+    "ja": "ソデイカ（セーイカ）",
+    "en": "Diamondback squid"
+   },
+   "category": "maritime",
+   "references": [
+    {
+     "title": "糸満市「いとまんの特産品・名産品」セーイカ",
+     "url": "https://www.city.itoman.lg.jp/site/kankou-navi/15968.html"
+    },
+    {
+     "title": "沖縄県「沖縄の主要水産物の紹介」ソデイカ",
+     "url": "https://www.pref.okinawa.jp/shigoto/suisangyo/1011042/1011060.html"
+    }
+   ],
+   "unverified": [
+    "糸満市が特産品として紹介する沖縄の大型のイカ。県の写真から左右に広がるひれと長い二本の触腕を選び、胴を縦に配置した。短い腕は束にまとめ、実物より短く描いた。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>ソデイカ（セーイカ）</title>\n  <path d=\"M12 2 3 12 8 15H16L21 12ZM12 2Q7 7 8 15M12 2Q17 7 16 15M9 15V17L5 20M15 15V17L19 20M10.5 18 9 22M13.5 18 15 22\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"9.8\" cy=\"16.7\" r=\"0.8\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"14.2\" cy=\"16.7\" r=\"0.8\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>ソデイカ（セーイカ）</title>\n  <path fill-rule=\"evenodd\" d=\"M12 1 22 12 17 15V17L21 20 19 21 15 19 16 23H13.5L12 18 10.5 23H8L9 19 5 21 3 20 7 17V15L2 12ZM10 6 6 12 8.5 13ZM14 6 18 12 15.5 13ZM8.4 16a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0ZM13.4 16a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>ソデイカ（セーイカ）</title>\n  <path fill=\"#C9552F\" d=\"M24 3 4 23Q6 28 17 31H31Q42 28 44 23Z\"/>\n  <path stroke=\"#C08050\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M20 33Q19 40 11 39M28 33Q29 40 37 39M22 34 19 44M26 34 29 44\"/>\n  <rect fill=\"#C08050\" x=\"15\" y=\"26\" width=\"18\" height=\"11\" rx=\"5\"/>\n  <path fill=\"#DD3C41\" d=\"M24 3Q13 13 15 30H33Q35 13 24 3Z\"/>\n  <path fill=\"#E9C58C\" d=\"M24 7Q17 16 19 27L26 28Z\"/>\n  <path fill=\"#C08050\" d=\"M24 7 26 28 30 27Q31 17 24 7Z\"/>\n  <circle fill=\"#FBF3E3\" cx=\"18.5\" cy=\"33\" r=\"2.8\"/>\n  <circle fill=\"#FBF3E3\" cx=\"29.5\" cy=\"33\" r=\"2.8\"/>\n  <circle fill=\"#24262B\" cx=\"18.5\" cy=\"33\" r=\"1.6\"/>\n  <circle fill=\"#24262B\" cx=\"29.5\" cy=\"33\" r=\"1.6\"/>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "mango",
+   "name": {
+    "ja": "マンゴー",
+    "en": "Mango"
+   },
+   "category": "food",
+   "references": [
+    {
+     "title": "糸満市「いとまんの特産品・名産品」マンゴー",
+     "url": "https://www.city.itoman.lg.jp/site/kankou-navi/15968.html"
+    },
+    {
+     "title": "沖縄県「沖縄の果物」マンゴー",
+     "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002669/1002673/1002677.html"
+    }
+   ],
+   "unverified": [
+    "糸満市が拠点産地と紹介する果物。市の写真の格子状に切った果肉と、県が紹介する赤い果皮の実を組み合わせた。切れ目の数や葉の角度は図案上のもので、特定の品種は示さない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>マンゴー</title>\n  <path d=\"M16 12C19 4 8 2 6 10Q5 13 2 15Q3 20 9 19M11 6 14 2M13 4Q17 1 22 7Q17 8 13 4Z\"/>\n  <g transform=\"rotate(-18 16 16)\"><path d=\"M10 17Q10 12 16 12T22 17Q22 21 16 21T10 17ZM14 12.5V20.5M18 12.5V20.5M10 16.5H22\"/></g>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>マンゴー</title>\n  <path d=\"M16 10C17 5 8 2 5 10L1 16Q2 21 9 20Q6 13 16 10ZM10 5 13 1 15 2 14 3Q21 1 23 8Q16 9 13 4L12 5Z\"/>\n  <g transform=\"rotate(-18 16 16)\"><path fill-rule=\"evenodd\" d=\"M9 17Q9 11.5 16 11.5T22.5 17Q22.5 22 16 22T9 17ZM10 16H13V13H15V16H17V13H19V16H21.5V18H19V21H17V18H15V21H13V18H10Z\"/></g>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>マンゴー</title>\n  <path stroke=\"#B06E38\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M21 14 28 4\"/>\n  <path fill=\"#3E8E4E\" d=\"M26 7Q37 2 45 14Q32 17 26 7Z\"/>\n  <path fill=\"#2C6B3A\" d=\"M26 7Q32 17 45 14Z\"/>\n  <path fill=\"#DD3C41\" d=\"M33 24C33 7 14 7 10 21Q8 27 3 30C4 45 31 42 33 24Z\"/>\n  <path fill=\"#C9552F\" d=\"M3 30Q7 37 17 30L18 39Q5 41 3 30Z\"/>\n  <path fill=\"#E9C58C\" d=\"M12 23Q14 13 23 14Q16 16 15 23Z\"/>\n  <g transform=\"rotate(-20 31 33)\"><ellipse fill=\"#C9552F\" cx=\"31\" cy=\"33\" rx=\"14\" ry=\"10\"/><ellipse fill=\"#C98A1B\" cx=\"31\" cy=\"31\" rx=\"13\" ry=\"9\"/><path fill=\"#F0B23A\" d=\"M20 31 21 26 26 24V31ZM28 23H34V31H28ZM36 24 41 26 42 31H36ZM20 33H26V38L22 36ZM28 33H34V39H28ZM36 33H42L40 36 36 38Z\"/><path fill=\"#FBF3E3\" d=\"M28 23H34V25H28ZM21 26 26 24V26L21 28ZM36 24 41 26 41 28 36 26Z\"/></g>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "passion-fruit",
+   "name": {
+    "ja": "パッションフルーツ",
+    "en": "Passion fruit"
+   },
+   "category": "food",
+   "references": [
+    {
+     "title": "糸満市「いとまんの特産品・名産品」パッションフルーツ",
+     "url": "https://www.city.itoman.lg.jp/site/kankou-navi/15968.html"
+    }
+   ],
+   "unverified": [
+    "市が紹介する果物の断面から、厚い皮の内側と種を包むゼリー状の果肉を描いた。種の数を減らして間を空け、シークヮーサーの放射状の房と区別した。品種や糸満独自の栽培法は確認していない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>パッションフルーツ</title>\n  <circle cx=\"12\" cy=\"12\" r=\"10\"/>\n  <circle cx=\"12\" cy=\"12\" r=\"7\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"8\" cy=\"10\" r=\"0.95\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"11\" cy=\"8\" r=\"0.95\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"15\" cy=\"9\" r=\"0.95\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"16\" cy=\"13\" r=\"0.95\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"13\" cy=\"16\" r=\"0.95\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"9\" cy=\"15\" r=\"0.95\"/>\n  <circle fill=\"currentColor\" stroke=\"none\" cx=\"12\" cy=\"12\" r=\"0.95\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>パッションフルーツ</title>\n  <path fill-rule=\"evenodd\" d=\"M1.5 12a10.5 10.5 0 1 0 21.0 0a10.5 10.5 0 1 0 -21.0 0ZM4.2 12a7.8 7.8 0 1 0 15.6 0a7.8 7.8 0 1 0 -15.6 0Z\"/>\n  <path fill-rule=\"evenodd\" d=\"M5.8 12a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM7.9 10a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0ZM11.9 9a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0ZM13.9 13a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0ZM9.4 14.5a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>パッションフルーツ</title>\n  <circle fill=\"#C9552F\" cx=\"24\" cy=\"24\" r=\"21\"/>\n  <circle fill=\"#FBF3E3\" cx=\"24\" cy=\"24\" r=\"18\"/>\n  <circle fill=\"#C98A1B\" cx=\"24\" cy=\"24\" r=\"14\"/>\n  <g transform=\"rotate(35 16 20)\"><ellipse fill=\"#F0B23A\" cx=\"16\" cy=\"20\" rx=\"3.4\" ry=\"4\"/><ellipse fill=\"#24262B\" cx=\"16\" cy=\"20\" rx=\"1.5\" ry=\"2.1\"/></g>\n  <g transform=\"rotate(-20 22 16)\"><ellipse fill=\"#F0B23A\" cx=\"22\" cy=\"16\" rx=\"3.4\" ry=\"4\"/><ellipse fill=\"#24262B\" cx=\"22\" cy=\"16\" rx=\"1.5\" ry=\"2.1\"/></g>\n  <g transform=\"rotate(-50 30 18)\"><ellipse fill=\"#F0B23A\" cx=\"30\" cy=\"18\" rx=\"3.4\" ry=\"4\"/><ellipse fill=\"#24262B\" cx=\"30\" cy=\"18\" rx=\"1.5\" ry=\"2.1\"/></g>\n  <g transform=\"rotate(45 32 26)\"><ellipse fill=\"#F0B23A\" cx=\"32\" cy=\"26\" rx=\"3.4\" ry=\"4\"/><ellipse fill=\"#24262B\" cx=\"32\" cy=\"26\" rx=\"1.5\" ry=\"2.1\"/></g>\n  <g transform=\"rotate(10 26 32)\"><ellipse fill=\"#F0B23A\" cx=\"26\" cy=\"32\" rx=\"3.4\" ry=\"4\"/><ellipse fill=\"#24262B\" cx=\"26\" cy=\"32\" rx=\"1.5\" ry=\"2.1\"/></g>\n  <g transform=\"rotate(-40 18 30)\"><ellipse fill=\"#F0B23A\" cx=\"18\" cy=\"30\" rx=\"3.4\" ry=\"4\"/><ellipse fill=\"#24262B\" cx=\"18\" cy=\"30\" rx=\"1.5\" ry=\"2.1\"/></g>\n  <g transform=\"rotate(30 24 24)\"><ellipse fill=\"#F0B23A\" cx=\"24\" cy=\"24\" rx=\"3.4\" ry=\"4\"/><ellipse fill=\"#24262B\" cx=\"24\" cy=\"24\" rx=\"1.5\" ry=\"2.1\"/></g>\n</svg>\n"
+   }
+  },
+  {
+   "slug": "taco-rice",
+   "name": {
+    "ja": "タコライス",
+    "en": "Okinawan taco rice"
+   },
+   "category": "food",
+   "references": [
+    {
+     "title": "沖縄県「令和2年度 優良県産品ガイド」8頁 タコライスの紹介と盛り付け例（PDF）",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/040/124/2020_yuryokensanhinguide.pdf"
+    }
+   ],
+   "unverified": [
+    "県のガイドでタコスミートを使う料理の説明と盛り付け例を参照した。浅い皿にご飯、レタス、肉、チーズ、トマトを重ねた見立てで、具材の組み合わせや順序は一例。特定の商品の包装やレシピは再現していない。"
+   ],
+   "svg": {
+    "outline": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <title>タコライス</title>\n  <path d=\"M2 13Q12 17 22 13Q20 20 12 20T2 13ZM3 13Q1 9 5 9Q5 5 9 7L10 4 15 5 14 7Q20 5 19 9Q23 9 21 13M6 12 9 10 12 11M14 12 16 10 18 12M9 7 14 8\"/>\n</svg>\n",
+    "solid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n  <title>タコライス</title>\n  <path d=\"M1 14Q12 18 23 14Q21 21 12 21T1 14Z\"/>\n  <path fill-rule=\"evenodd\" d=\"M2 12Q1 8 5 8Q4 4 9 6L10 3 15 4 16 6Q20 4 19 8Q23 8 22 12Q12 16 2 12ZM5 11 8 8 10 9 7 12ZM11 5 11 7 14 8 14 6ZM12 11 16 8 19 11 17 12 16 11 13 13Z\"/>\n</svg>\n",
+    "color": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\">\n  <title>タコライス</title>\n  <path fill=\"#3F6FA3\" d=\"M2 25C2 12 46 12 46 25Q44 41 24 41T2 25Z\"/>\n  <ellipse fill=\"#BFE0E6\" cx=\"24\" cy=\"25\" rx=\"20\" ry=\"9\"/>\n  <ellipse fill=\"#FBF3E3\" cx=\"24\" cy=\"24\" rx=\"17\" ry=\"8\"/>\n  <path fill=\"#3E8E4E\" d=\"M6 24Q2 16 10 16Q8 10 16 12Q20 6 26 12Q32 6 36 14Q45 12 41 20Q47 25 36 27L31 23 25 28 18 24 12 28Z\"/>\n  <path fill=\"#7D4926\" d=\"M10 23Q9 17 16 17Q16 12 23 14Q29 10 33 16Q38 15 38 23Q35 27 30 25Q26 30 20 26Q13 28 10 23Z\"/>\n  <path fill=\"#F0B23A\" d=\"M11 21 17 17 19 19 13 23ZM17 23 24 20 25 23 18 26ZM24 14 31 17 30 20 23 17ZM29 23 36 20 37 23 30 26Z\"/>\n  <path fill=\"#DD3C41\" d=\"M13 11 21 9 22 15 15 17ZM27 9 34 11 32 16 25 14ZM21 16 28 17 27 22 20 21Z\"/>\n  <path fill=\"#FBF3E3\" d=\"M15 12 19 11 16 14ZM28 11 32 12 28 13ZM22 18H26L22 20Z\"/>\n</svg>\n"
+   }
   }
  ],
  "held": [

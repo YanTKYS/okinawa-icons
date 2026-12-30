@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>マンゴー</title>
+  <path stroke="#B06E38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M21 14 28 4"/>
+  <path fill="#3E8E4E" d="M26 7Q37 2 45 14Q32 17 26 7Z"/>
+  <path fill="#2C6B3A" d="M26 7Q32 17 45 14Z"/>
+  <path fill="#DD3C41" d="M33 24C33 7 14 7 10 21Q8 27 3 30C4 45 31 42 33 24Z"/>
+  <path fill="#C9552F" d="M3 30Q7 37 17 30L18 39Q5 41 3 30Z"/>
+  <path fill="#E9C58C" d="M12 23Q14 13 23 14Q16 16 15 23Z"/>
+  <g transform="rotate(-20 31 33)"><ellipse fill="#C9552F" cx="31" cy="33" rx="14" ry="10"/><ellipse fill="#C98A1B" cx="31" cy="31" rx="13" ry="9"/><path fill="#F0B23A" d="M20 31 21 26 26 24V31ZM28 23H34V31H28ZM36 24 41 26 42 31H36ZM20 33H26V38L22 36ZM28 33H34V39H28ZM36 33H42L40 36 36 38Z"/><path fill="#FBF3E3" d="M28 23H34V25H28ZM21 26 26 24V26L21 28ZM36 24 41 26 41 28 36 26Z"/></g>
+</svg>

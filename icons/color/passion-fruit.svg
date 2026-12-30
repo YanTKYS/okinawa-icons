@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>パッションフルーツ</title>
+  <circle fill="#C9552F" cx="24" cy="24" r="21"/>
+  <circle fill="#FBF3E3" cx="24" cy="24" r="18"/>
+  <circle fill="#C98A1B" cx="24" cy="24" r="14"/>
+  <g transform="rotate(35 16 20)"><ellipse fill="#F0B23A" cx="16" cy="20" rx="3.4" ry="4"/><ellipse fill="#24262B" cx="16" cy="20" rx="1.5" ry="2.1"/></g>
+  <g transform="rotate(-20 22 16)"><ellipse fill="#F0B23A" cx="22" cy="16" rx="3.4" ry="4"/><ellipse fill="#24262B" cx="22" cy="16" rx="1.5" ry="2.1"/></g>
+  <g transform="rotate(-50 30 18)"><ellipse fill="#F0B23A" cx="30" cy="18" rx="3.4" ry="4"/><ellipse fill="#24262B" cx="30" cy="18" rx="1.5" ry="2.1"/></g>
+  <g transform="rotate(45 32 26)"><ellipse fill="#F0B23A" cx="32" cy="26" rx="3.4" ry="4"/><ellipse fill="#24262B" cx="32" cy="26" rx="1.5" ry="2.1"/></g>
+  <g transform="rotate(10 26 32)"><ellipse fill="#F0B23A" cx="26" cy="32" rx="3.4" ry="4"/><ellipse fill="#24262B" cx="26" cy="32" rx="1.5" ry="2.1"/></g>
+  <g transform="rotate(-40 18 30)"><ellipse fill="#F0B23A" cx="18" cy="30" rx="3.4" ry="4"/><ellipse fill="#24262B" cx="18" cy="30" rx="1.5" ry="2.1"/></g>
+  <g transform="rotate(30 24 24)"><ellipse fill="#F0B23A" cx="24" cy="24" rx="3.4" ry="4"/><ellipse fill="#24262B" cx="24" cy="24" rx="1.5" ry="2.1"/></g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+  <title>マンゴー</title>
+  <path d="M16 10C17 5 8 2 5 10L1 16Q2 21 9 20Q6 13 16 10ZM10 5 13 1 15 2 14 3Q21 1 23 8Q16 9 13 4L12 5Z"/>
+  <g transform="rotate(-18 16 16)"><path fill-rule="evenodd" d="M9 17Q9 11.5 16 11.5T22.5 17Q22.5 22 16 22T9 17ZM10 16H13V13H15V16H17V13H19V16H21.5V18H19V21H17V18H15V21H13V18H10Z"/></g>
+</svg>

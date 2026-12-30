@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>八重山ミンサー織</title>
+  <rect fill="#3F6FA3" x="3" y="10" width="42" height="28" rx="1"/>
+  <path fill="#F0B23A" d="M3 13H45V15H3ZM3 33H45V35H3Z"/>
+  <path fill="#FBF3E3" d="M8 16h4v4h-4ZM18 16h4v4h-4ZM13.0 22h4v4h-4ZM8 28h4v4h-4ZM18 28h4v4h-4ZM28 18h4v4h-4ZM36 18h4v4h-4ZM28 26h4v4h-4ZM36 26h4v4h-4Z"/>
+  <path fill="#BFE0E6" d="M4 11H44V12H4ZM4 36H44V37H4Z"/>
+</svg>
