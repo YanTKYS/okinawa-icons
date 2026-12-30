@@ -25,6 +25,8 @@ def build():
             held.append(icon["name"]["ja"])
             continue
         item = {k: icon[k] for k in ("slug", "name", "category", "references", "unverified")}
+        if "keywords" in icon:
+            item["keywords"] = icon["keywords"]
         if "attribution" in icon:
             item["attribution"] = icon["attribution"]
         # 改行は LF にそろえる(Windows で取得しても結果が変わらないように)

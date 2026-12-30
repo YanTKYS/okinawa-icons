@@ -166,7 +166,7 @@ textarea { display: block; width: 100%; margin: 8px 0; padding: 10px; border: 1p
   html { scroll-padding-top: 66px; }
     header { padding-block: 12px 4px; }
   header p { font-size: 14px; }
-  header p a { margin-left: 0; }
+  header p a { margin: 0 14px 0 0; }
   h1 { font-size: 22px; }
   /* 狭い画面では、検索だけを上に残す */
   .bar { display: contents; }

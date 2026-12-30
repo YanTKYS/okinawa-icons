@@ -172,6 +172,9 @@
         "ja": "三線",
         "en": "Sanshin"
       },
+      "keywords": [
+        "さんしん"
+      ],
       "category": "culture",
       "status": "included",
       "styles": [
@@ -228,6 +231,10 @@
         "ja": "ハーレー舟",
         "en": "Itoman Haarei boat"
       },
+      "keywords": [
+        "はーれーぶね",
+        "ハーリー"
+      ],
       "category": "maritime",
       "status": "included",
       "styles": [
@@ -341,6 +348,9 @@
         "ja": "沖縄そば",
         "en": "Okinawa soba"
       },
+      "keywords": [
+        "おきなわそば"
+      ],
       "category": "food",
       "status": "included",
       "styles": [
@@ -414,6 +424,9 @@
         "ja": "赤瓦屋根",
         "en": "Akagawara roof (Okinawan red-tiled roof)"
       },
+      "keywords": [
+        "あかがわらやね"
+      ],
       "category": "architecture",
       "status": "included",
       "styles": [
@@ -442,6 +455,10 @@
         "ja": "石敢當",
         "en": "Ishiganto (warding stone)"
       },
+      "keywords": [
+        "いしがんとう",
+        "いしがんどう"
+      ],
       "category": "culture",
       "status": "included",
       "styles": [
@@ -498,6 +515,9 @@
         "ja": "糸満大綱引き",
         "en": "Itoman Great Tug-of-War"
       },
+      "keywords": [
+        "いとまんおおつなひき"
+      ],
       "category": "culture",
       "status": "included",
       "styles": [
@@ -522,7 +542,8 @@
       "unverified": [
         "綱の先の大きな輪と、雄綱・雌綱を合わせることは糸満大綱引きの資料で確認した。棒（カヌチ棒）を差し込む記述は、市内の与座大綱曳の資料による。輪の通し方と棒の向きは図案上の整理で、現地では確認していない。",
         "OutlineとSolidは輪を省略し、太い綱と中央の棒で表した。人数、綱の太さ、撚りの向きは実際と異なる。",
-        "衣装の色は南北の組を示す意図のない図案上の配色。組や地区との関係は確認していない。"
+        "衣装の色は南北の組を示す意図のない図案上の配色。組や地区との関係は確認していない。",
+        "OutlineとSolidは、小さなサイズでは綱引きと伝わりにくい。名称の併記を推奨。"
       ]
     },
     {
@@ -531,6 +552,9 @@
         "ja": "白銀堂",
         "en": "Hakugindo"
       },
+      "keywords": [
+        "はくぎんどう"
+      ],
       "category": "architecture",
       "status": "included",
       "styles": [
@@ -641,6 +665,9 @@
         "ja": "琉球ガラス",
         "en": "Ryukyu glass"
       },
+      "keywords": [
+        "りゅうきゅうがらす"
+      ],
       "category": "culture",
       "status": "included",
       "styles": [
@@ -695,6 +722,9 @@
         "ja": "紅いも",
         "en": "Okinawan purple sweet potato"
       },
+      "keywords": [
+        "べにいも"
+      ],
       "category": "food",
       "status": "included",
       "styles": [
@@ -718,6 +748,9 @@
         "ja": "海ぶどう",
         "en": "Sea grapes"
       },
+      "keywords": [
+        "うみぶどう"
+      ],
       "category": "food",
       "status": "included",
       "styles": [
@@ -741,6 +774,9 @@
         "ja": "泡盛",
         "en": "Awamori"
       },
+      "keywords": [
+        "あわもり"
+      ],
       "category": "food",
       "status": "included",
       "styles": [
@@ -768,6 +804,9 @@
         "ja": "紅型",
         "en": "Bingata dyed textile"
       },
+      "keywords": [
+        "びんがた"
+      ],
       "category": "culture",
       "status": "included",
       "styles": [
@@ -791,6 +830,10 @@
         "ja": "石垣（琉球石灰岩）",
         "en": "Ryukyu limestone wall"
       },
+      "keywords": [
+        "いしがき",
+        "りゅうきゅうせっかいがん"
+      ],
       "category": "architecture",
       "status": "included",
       "styles": [
@@ -818,6 +861,9 @@
         "ja": "琉球舞踊の花笠",
         "en": "Hanagasa (flower hat of Ryukyuan dance)"
       },
+      "keywords": [
+        "りゅうきゅうぶようのはながさ"
+      ],
       "category": "culture",
       "status": "included",
       "styles": [
@@ -880,6 +926,9 @@
         "ja": "首里城正殿",
         "en": "Shuri Castle Seiden (main hall)"
       },
+      "keywords": [
+        "しゅりじょうせいでん"
+      ],
       "category": "architecture",
       "status": "included",
       "styles": [
@@ -961,6 +1010,9 @@
         "ja": "月桃",
         "en": "Shell ginger"
       },
+      "keywords": [
+        "げっとう"
+      ],
       "category": "nature",
       "status": "included",
       "styles": [
@@ -1092,6 +1144,9 @@
         "ja": "花ブロック",
         "en": "Okinawan breeze block"
       },
+      "keywords": [
+        "はなぶろっく"
+      ],
       "category": "architecture",
       "status": "included",
       "styles": [
@@ -1115,6 +1170,9 @@
         "ja": "芭蕉布",
         "en": "Bashofu (banana fiber cloth)"
       },
+      "keywords": [
+        "ばしょうふ"
+      ],
       "category": "culture",
       "status": "included",
       "styles": [
@@ -1138,6 +1196,9 @@
         "ja": "八重山ミンサー織",
         "en": "Yaeyama minsa woven sash"
       },
+      "keywords": [
+        "やえやまみんさーおり"
+      ],
       "category": "culture",
       "status": "included",
       "styles": [
@@ -1156,7 +1217,8 @@
         }
       ],
       "unverified": [
-        "八重山の藍染めの木綿の細帯を横向きに示した。「いつ」「よ」にちなむ五つと四つのまとまりを拡大。絣のにじみ、縞の幅や色、実際の織り方は再現せず、特定の工房の図柄は使用していない。"
+        "八重山の藍染めの木綿の細帯を横向きに示した。「いつ」「よ」にちなむ五つと四つのまとまりを拡大。絣のにじみ、縞の幅や色、実際の織り方は再現せず、特定の工房の図柄は使用していない。",
+        "単色の小さな表示では、ほかの織物や模様と見分けにくい。名称の併記を推奨。"
       ]
     },
     {
@@ -1165,6 +1227,10 @@
         "ja": "旗頭（糸満の道ズネー）",
         "en": "Hatagashira festival banner (Itoman parade)"
       },
+      "keywords": [
+        "はたがしら",
+        "いとまんのみちずねー"
+      ],
       "category": "culture",
       "status": "included",
       "styles": [
@@ -1179,7 +1245,8 @@
         }
       ],
       "unverified": [
-        "糸満大綱引の前に行われる道ズネーの写真を参照。長い竿に下げた縦長の旗と上の葉飾りを残し、既存の綱の図と区別した。葉の数や吹き流しは簡略化し、実際の旗の文字や地区の意匠は入れていない。"
+        "糸満大綱引の前に行われる道ズネーの写真を参照。長い竿に下げた縦長の旗と上の葉飾りを残し、既存の綱の図と区別した。葉の数や吹き流しは簡略化し、実際の旗の文字や地区の意匠は入れていない。",
+        "単色の小さな表示では、文字や標識に見えることがある。名称の併記を推奨。"
       ]
     },
     {
@@ -1206,7 +1273,8 @@
         }
       ],
       "unverified": [
-        "写真に写る薄い手持ちの太鼓とばちに注目し、踊り手を描いたエイサーと区別した。市の写真に個々の楽器名の明記はなく、パーランクーと解釈した。鋲の数、胴の厚みやばちの配色は図案上のもの。"
+        "写真に写る薄い手持ちの太鼓とばちに注目し、踊り手を描いたエイサーと区別した。市の写真に個々の楽器名の明記はなく、パーランクーと解釈した。鋲の数、胴の厚みやばちの配色は図案上のもの。",
+        "単色の小さな表示では、虫眼鏡などに見えることがある。名称の併記を推奨。"
       ]
     },
     {
@@ -1215,6 +1283,9 @@
         "ja": "フクギの屋敷林",
         "en": "Fukugi windbreak"
       },
+      "keywords": [
+        "ふくぎのやしきりん"
+      ],
       "category": "nature",
       "status": "included",
       "styles": [
@@ -1261,6 +1332,10 @@
         "ja": "菊（電照菊）",
         "en": "Chrysanthemum grown under lights"
       },
+      "keywords": [
+        "きく",
+        "でんしょうぎく"
+      ],
       "category": "nature",
       "status": "included",
       "styles": [
@@ -1284,6 +1359,9 @@
         "ja": "ヤエヤマヒルギ",
         "en": "Yaeyama mangrove (Rhizophora stylosa)"
       },
+      "keywords": [
+        "マングローブ"
+      ],
       "category": "nature",
       "status": "included",
       "styles": [
@@ -1325,7 +1403,8 @@
         }
       ],
       "unverified": [
-        "糸満で水揚げされるマグロの一種。県の写真を参考に、紡錘形の胴、鎌形の尾びれ、黄色いひれを取り入れた。ひれを大きくし、小離鰭は一部だけをColorに描いた。糸満だけの魚ではない。"
+        "糸満で水揚げされるマグロの一種。県の写真を参考に、紡錘形の胴、鎌形の尾びれ、黄色いひれを取り入れた。ひれを大きくし、小離鰭は一部だけをColorに描いた。糸満だけの魚ではない。",
+        "単色の小さな表示では、グルクンなどほかの魚と見分けにくい。名称の併記を推奨。"
       ]
     },
     {
@@ -1352,7 +1431,8 @@
         }
       ],
       "unverified": [
-        "かまぼこにも使われる沖縄の食用魚として描いた。水揚げ後の写真で見える赤い体と暗い尾の先を採用し、横帯を強調した。生時の色の変化や鱗は表していない。県の標章や図案は使用していない。"
+        "かまぼこにも使われる沖縄の食用魚として描いた。水揚げ後の写真で見える赤い体と暗い尾の先を採用し、横帯を強調した。生時の色の変化や鱗は表していない。県の標章や図案は使用していない。",
+        "単色の小さな表示では、マグロなどほかの魚と見分けにくい。名称の併記を推奨。"
       ]
     },
     {
@@ -1429,7 +1509,8 @@
         }
       ],
       "unverified": [
-        "市が紹介する果物の断面から、厚い皮の内側と種を包むゼリー状の果肉を描いた。種の数を減らして間を空け、シークヮーサーの放射状の房と区別した。品種や糸満独自の栽培法は確認していない。"
+        "市が紹介する果物の断面から、厚い皮の内側と種を包むゼリー状の果肉を描いた。種の数を減らして間を空け、シークヮーサーの放射状の房と区別した。品種や糸満独自の栽培法は確認していない。",
+        "単色の小さな表示では、ボタンなどに見えることがある。名称の併記を推奨。"
       ]
     },
     {
