@@ -1,22 +1,14 @@
-# 収録 SVG の ZIP を作り、注釈付きタグと GitHub Release を作成する。手順は docs/release.md
+# 収録 SVG の ZIP を作り、VERSION の版で注釈付きタグと GitHub Release を作成する。手順は docs/release.md
 name: リリースを作成
 
 on:
   workflow_dispatch:
-    inputs:
-      version:
-        description: 版（例：v0.1.0）
-        required: true
-        type: string
 
 permissions: {}
 
 concurrency:
   group: release
   cancel-in-progress: false
-
-env:
-  VERSION: ${{ inputs.version }}
 
 jobs:
   build:
@@ -25,6 +17,8 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: read
+    outputs:
+      version: ${{ steps.version.outputs.version }}
     steps:
       - name: main から実行したか確かめる
         if: github.ref != 'refs/heads/main'
@@ -34,7 +28,21 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: VERSION から版を読み取る
+        id: version
+        shell: bash
+        run: |
+          stop() { echo "::error::$1"; exit 1; }
+          [ -f VERSION ] || stop "リポジトリの最上位に VERSION がありません。"
+          version=$(cat VERSION)
+          number='(0|[1-9][0-9]*)'
+          [[ $version =~ ^v$number\.$number\.$number$ ]] ||
+            stop "VERSION には、版を v1.2.3 の形で1行だけ書いてください（現在の内容：$(printf %q "$version")）。"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "版：$version"
       - name: 検証し、ZIPを作って原本と照合する
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
         run: |
           python3 tools/stage_release.py "$RUNNER_TEMP/release"
           python3 tools/package_release.py "$VERSION" "$RUNNER_TEMP/release"
@@ -54,6 +62,8 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: write
+    env:
+      VERSION: ${{ needs.build.outputs.version }}
     steps:
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
@@ -71,7 +81,7 @@ jobs:
           stop() { echo "::error::$1"; exit 1; }
 
           found=$(gh api "$repo/releases" --paginate --jq ".[] | select(.tag_name == \"$VERSION\") | .html_url")
-          [ -z "$found" ] || stop "$VERSION のリリースか下書きがすでにあります（$found）。上書きはしません。"
+          [ -z "$found" ] || stop "$VERSION のリリースか下書きがすでにあります（$found）。上書きはしません。新しく出すときは、VERSION を次の版にして main に入れてください。"
 
           tag=$(gh api "$repo/git/matching-refs/tags/$VERSION" --jq ".[] | select(.ref == \"refs/tags/$VERSION\") | .object.type + \" \" + .object.sha")
           if [ -z "$tag" ]; then
